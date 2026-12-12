@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="490" viewBox="0 0 1090 490" role="img" aria-labelledby="title">
+<title id="title">Shared-Depth comparison: 8 shared plus 4 private versus 10 shared plus 2 private</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#52718b"/></marker></defs>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#142e46}.title{font-size:27px;font-weight:700}.label{font-size:16px;font-weight:700}.small{font-size:13px}.flow{fill:none;stroke:#52718b;stroke-width:2;marker-end:url(#arrow)}.cross{stroke:#8b4ea5;stroke-dasharray:7 5}.cache{stroke:#207a67;stroke-dasharray:3 5}</style>
+<rect width="100%" height="100%" rx="18" fill="#f6f9fc"/>
+<text x="32" y="47" class="title">Shared-Depth · 8+4 versus 10+2</text>
+<text x="32" y="77" class="small">Each request uses the shared trunk, one private tail and its task-specific output head.</text>
+<text x="32" y="127" class="label">8+4</text>
+<path class="flow " d="M202 176H230"/>
+<path class="flow " d="M432 176H455V153H480"/>
+<path class="flow " d="M455 176V215H480"/>
+<path class="flow " d="M712 153H744V176H775"/>
+<path class="flow " d="M712 215H744V176"/>
+<rect x="88" y="148" width="114" height="55" rx="10" fill="#fff" stroke="#9eb5c8"/><text x="101" y="172" class="label">Tokens</text><text x="101" y="194" class="small">Byte embedding</text>
+<rect x="230" y="148" width="202" height="55" rx="10" fill="#e4f5ef" stroke="#9eb5c8"/><text x="243" y="172" class="label">8 shared blocks</text><text x="243" y="194" class="small">Shared by all tasks</text>
+<rect x="480" y="125" width="232" height="54" rx="10" fill="#e9f2fc" stroke="#9eb5c8"/><text x="493" y="149" class="label">4 private blocks · W0</text><text x="493" y="171" class="small">Text + Math</text>
+<rect x="480" y="188" width="232" height="54" rx="10" fill="#e9f2fc" stroke="#9eb5c8"/><text x="493" y="212" class="label">4 private blocks · W1</text><text x="493" y="234" class="small">Code</text>
+<rect x="775" y="148" width="276" height="55" rx="10" fill="#fff" stroke="#9eb5c8"/><text x="788" y="172" class="label">Task output head</text><text x="788" y="194" class="small">50.177M unique · 2.4193 BPC</text>
+<text x="88" y="250" class="small">Active path: 12 blocks · 37.502M active parameters · task embedding disabled</text>
+<text x="32" y="307" class="label">10+2</text>
+<path class="flow " d="M202 356H230"/>
+<path class="flow " d="M432 356H455V333H480"/>
+<path class="flow " d="M455 356V395H480"/>
+<path class="flow " d="M712 333H744V356H775"/>
+<path class="flow " d="M712 395H744V356"/>
+<rect x="88" y="328" width="114" height="55" rx="10" fill="#fff" stroke="#9eb5c8"/><text x="101" y="352" class="label">Tokens</text><text x="101" y="374" class="small">Byte embedding</text>
+<rect x="230" y="328" width="202" height="55" rx="10" fill="#e4f5ef" stroke="#9eb5c8"/><text x="243" y="352" class="label">10 shared blocks</text><text x="243" y="374" class="small">Shared by all tasks</text>
+<rect x="480" y="305" width="232" height="54" rx="10" fill="#e9f2fc" stroke="#9eb5c8"/><text x="493" y="329" class="label">2 private blocks · W0</text><text x="493" y="351" class="small">Text + Math</text>
+<rect x="480" y="368" width="232" height="54" rx="10" fill="#e9f2fc" stroke="#9eb5c8"/><text x="493" y="392" class="label">2 private blocks · W1</text><text x="493" y="414" class="small">Code</text>
+<rect x="775" y="328" width="276" height="55" rx="10" fill="#fff" stroke="#9eb5c8"/><text x="788" y="352" class="label">Task output head</text><text x="788" y="374" class="small">43.971M unique · 2.4351 BPC</text>
+<text x="88" y="430" class="small">Active path: 12 blocks · 37.502M active parameters · task embedding disabled</text>
+<text x="32" y="471" class="small">BPC is the three-domain mean at 900 steps over three paired seeds. Lower is better.</text>
+</svg>

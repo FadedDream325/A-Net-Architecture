@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research software or its experimental evidence, please cite the project and identify the commit you used."
+title: "A-Net v2: Workflow-based parameter sharing and result reuse"
+type: software
+authors:
+  - name: "A-Net Architecture contributors"
+repository-code: "https://github.com/FadedDream325/A-Net-Architecture"
+license: MIT
+keywords:
+  - multi-task learning
+  - parameter sharing
+  - workflow routing
+  - reproducible research

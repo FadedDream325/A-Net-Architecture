@@ -1,5 +1,7 @@
 # A-Net
 
+[English](README_EN.md)
+
 A-Net 是一个多任务模型架构研究项目。它用共享基础层和任务 workflow 组织参数，探索三个问题：不同任务能共享多少参数，重复调用能否复用结果，以及独立 workflow 能否在固定单次计算预算下扩展总参数。仓库包含 2D 合成任务、字节级语言 pilot 和扩展可行性分析。主要实验在单张 RTX 5060 Laptop GPU（8 GB）上完成。
 
 [三阶段研究报告](experiments/anet_v2/FINAL_RESEARCH_REPORT.md) · [项目贡献与证据](experiments/anet_v2/RESEARCH_CONTRIBUTIONS.md) · [本轮配置、逐 seed 数据和文件哈希](experiments/anet_v2/results/final_research/summary.json)
@@ -117,4 +119,4 @@ python experiments/anet_v2/scale2b/feasibility.py
 - 现有语言实验采用 byte-level tokenizer、有限语料和少量 seeds。独立的推理峰值显存、1B/2B 语言能力与更大规模训练仍待验证。
 - DDR5/NVMe 专家卸载、跨节点联合训练和 30B+ 扩展属于工程设想。2B 目录提供的是本机资源检查和方案。
 
-[实验总结 PDF](A-Net_Experiment_Summary.pdf) · [Word](A-Net_Experiment_Summary.docx) · [许可证](LICENSE)
+[历史 PDF 与 DOCX](archive/README.md) · [测试范围与版本](experiments/anet_v2/TEST_SCOPE.md) · [引用](CITATION.cff) · [许可证](LICENSE)
