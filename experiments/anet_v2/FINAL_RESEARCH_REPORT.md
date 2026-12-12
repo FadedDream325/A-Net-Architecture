@@ -90,7 +90,7 @@ A-Net 最初用共享 L1 和记有任务编号的专家实现多任务推理。v
 
 ![共享深度筛选、最终训练曲线与整文件结果](results/final_research/research_results.png)
 
-三阶段共完成 31 次训练。回归验收为 96 项通过，2 项 CUDA 测试在 CPU 单测中跳过。GPU 训练和推理测量使用单独的实验记录。[逐配置、逐 seed 和哈希](results/final_research/summary.json) · [原始记录和复现命令](results/final_research/runs)
+三阶段共完成 31 次训练。三阶段研究工作区的 CPU 单测为 96 项通过，2 项 CUDA 测试跳过。GPU 训练和推理测量使用单独的实验记录。[测试范围与版本](TEST_SCOPE.md) · [逐配置、逐 seed 和哈希](results/final_research/summary.json) · [原始记录和复现命令](results/final_research/runs)
 
 ## 失败尝试与适用边界
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="600" viewBox="0 0 1090 600" role="img" aria-labelledby="title">
+<title id="title">A-Net v2 explicit workflow graph, gradient boundaries and optional result cache</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#52718b"/></marker></defs>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#142e46}.title{font-size:27px;font-weight:700}.label{font-size:16px;font-weight:700}.small{font-size:13px}.flow{fill:none;stroke:#52718b;stroke-width:2;marker-end:url(#arrow)}.cross{stroke:#8b4ea5;stroke-dasharray:7 5}.cache{stroke:#207a67;stroke-dasharray:3 5}</style>
+<rect width="100%" height="100%" rx="18" fill="#f6f9fc"/>
+<text x="32" y="47" class="title">A-Net v2 · Workflow execution</text>
+<text x="32" y="77" class="small">Example: task 2 maps to workflow 0 in pair mode with two workflows.</text>
+<path class="flow " d="M204 251H236V179H269"/>
+<path class="flow " d="M204 251H236V332H269"/>
+<path class="flow " d="M489 179H782V242H823"/>
+<path class="flow " d="M489 332H782V267H823"/>
+<path class="flow cross" d="M489 326H576V211H395V209"/>
+<path class="flow cache" d="M678 124V106H395V148"/>
+<rect x="32" y="221" width="172" height="62" rx="10" fill="#e9f2fc" stroke="#9eb5c8"/><text x="45" y="245" class="label">PreL1</text><text x="45" y="267" class="small">Input + static task map</text>
+<rect x="269" y="147" width="220" height="62" rx="10" fill="#e9f2fc" stroke="#9eb5c8"/><text x="282" y="171" class="label">Primary workflow 0</text><text x="282" y="193" class="small">Owns the shared cross block</text>
+<rect x="269" y="301" width="220" height="62" rx="10" fill="#f0eaf8" stroke="#9eb5c8"/><text x="282" y="325" class="label">Auxiliary workflow 1</text><text x="282" y="347" class="small">Owns its private block</text>
+<rect x="604" y="124" width="166" height="62" rx="10" fill="#e4f5ef" stroke="#9eb5c8"/><text x="617" y="148" class="label">Result cache</text><text x="617" y="170" class="small">Optional block reuse</text>
+<rect x="823" y="217" width="230" height="72" rx="10" fill="#e9f2fc" stroke="#9eb5c8"/><text x="836" y="241" class="label">TerminalL1</text><text x="836" y="263" class="small">Combine active outputs → head</text>
+<text x="502" y="292" class="small">Granted cross-block call</text>
+<text x="32" y="406" class="label">OWNERSHIP &amp; GRADIENT BOUNDARIES</text>
+<text x="32" y="433" class="small">Registry records the owner and grants access. A caller uses the same parameter object.</text>
+<text x="32" y="460" class="small">detach_aux stops gradients from auxiliary outputs. detach_shared stops gradients through cross-block outputs.</text>
+<text x="32" y="484" class="small">detach_both applies both stops. none leaves both gradient paths open.</text>
+<text x="32" y="520" class="label">REUSE</text>
+<text x="32" y="546" class="small">Cache lookup uses the block, parameter version, input and execution configuration. Parameter updates invalidate stale results.</text>
+<text x="32" y="574" class="small">Solid: forward path     Purple dashed: cross-workflow call     Green dotted: optional cache access</text>
+</svg>
