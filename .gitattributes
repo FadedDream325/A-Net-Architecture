@@ -1,0 +1,7 @@
+# Byte-level input budgets depend on the original Windows corpus bytes.
+experiments/anet_v2/lang50m/data/** text eol=crlf
+# Portable checksums for research evidence, with automatic binary detection.
+experiments/anet_v2/results/bugfix_short_rerun/** text=auto eol=lf
+experiments/anet_v2/results/routing_depth_followup/** text=auto eol=lf
+experiments/anet_v2/results/routing_depth_extended/** text=auto eol=lf
+experiments/anet_v2/results/final_research/** text=auto eol=lf

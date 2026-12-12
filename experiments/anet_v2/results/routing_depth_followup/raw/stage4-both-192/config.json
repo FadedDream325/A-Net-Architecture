@@ -1,0 +1,56 @@
+{
+  "config": {
+    "widths": [
+      128
+    ],
+    "workflows": [
+      2
+    ],
+    "models": [
+      "anet_basic",
+      "anet_share",
+      "anet_reuse",
+      "anet_full"
+    ],
+    "active_mode": "pair",
+    "correlations": [
+      "medium"
+    ],
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "epochs": 8,
+    "train_size": 1024,
+    "val_size": 256,
+    "test_size": 256,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_isolation": "detach_both",
+    "min_free_vram_gb": 2.0,
+    "max_vram_fraction": 0.8,
+    "bench_batches": [
+      1
+    ],
+    "bench_repeats": 8,
+    "cache_eval": false,
+    "cache_eval_width": 2048,
+    "cache_eval_workflows": 3,
+    "cache_eval_correlation": "medium",
+    "cache_rates": [
+      0.0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "cache_batches": [
+      1,
+      256
+    ],
+    "cache_requests": 100,
+    "max_steps": 192
+  },
+  "config_hash": "9384628293ddb4f5c90c47938606b0ee03e63f42d70391da3223c3360fb786ad"
+}

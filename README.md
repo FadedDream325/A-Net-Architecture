@@ -2,12 +2,22 @@
 
 A-Net 是一个多任务模型架构研究项目。它用共享基础层和任务 workflow 组织参数，探索三个问题：不同任务能共享多少参数，重复调用能否复用结果，以及独立 workflow 能否在固定单次计算预算下扩展总参数。仓库包含 2D 合成任务、字节级语言 pilot 和扩展可行性分析。主要实验在单张 RTX 5060 Laptop GPU（8 GB）上完成。
 
+[三阶段研究报告](experiments/anet_v2/FINAL_RESEARCH_REPORT.md) · [项目贡献与证据](experiments/anet_v2/RESEARCH_CONTRIBUTIONS.md) · [本轮配置、逐 seed 数据和文件哈希](experiments/anet_v2/results/final_research/summary.json)
+
+[完整架构](experiments/anet_v2/ARCHITECTURE.md) · [实验复现指南](experiments/anet_v2/REPRODUCIBILITY.md) · [研究成果整合报告](experiments/anet_v2/INTEGRATION_REPORT.md)
+
+三阶段研究共完成 31 次训练。最终 900 步、三个 seed 的对照中，Shared-Depth 8+4、10+2 和 Transformer-12L 的三域平均分别为 2.419、2.435 和 2.525 BPC。8+4 在该组取得最低 BPC，10+2 相比 8+4 少 12.4% 唯一参数。两种 Shared-Depth 都有更多唯一参数与更高训练峰值显存，整文件泛化证据来自三个 CPython 源码文件。
+
 ## v2 修复与短跑复测
 
 - **梯度路由**。缓存和非缓存前向都用 `task_id % num_workflows` 确定主 workflow。3 个任务映射到 2 个 workflow 时，任务 2 的主路径是 workflow 0。回归测试覆盖四种梯度隔离模式以及缓存开关。
 - **50M 语料切分**。每域先按原始字节顺序做 90/10 切分，再分别扩充或截断训练集和验证集。默认预算仍是每域 1,350,000 训练字节和 150,000 验证字节。旧版先重复再切分，历史 BPC 受训练与验证语料重叠影响。
 
 两组短跑均用 seed 2026，在 RTX 5060 Laptop GPU 上完成。[复测配置、语料哈希与指标](experiments/anet_v2/results/bugfix_short_rerun/summary.json)
+
+后续使用 3 个 seeds 延长训练。Stage 4 双 workflow 在 192 步、`detach_both` 下，Share 和 Basic 的分类平均准确率为 81.90% 和 82.23%。语言组在 192 步时，Shared-Depth 与 Transformer-12L 的平均 BPC 为 3.181 和 3.246，差距随训练缩小。[Stage 4 复测](experiments/anet_v2/STAGE4_REPORT.md) · [语言曲线](experiments/anet_v2/lang50m/SHARED_DEPTH_REPORT.md)
+
+进一步延长到 768 步后，Shared-Depth 与 Transformer-12L 的平均 BPC 分别为 2.549 和 2.667。Stage 4 的近等存储对照中，三 workflow Share 在 `detach_aux` 下分类准确率高于双 workflow Basic，回归 MSE 也更高。[逐 seed 结果](experiments/anet_v2/results/routing_depth_extended/summary.json)
 
 | Stage 4 双 workflow，宽度 128，medium，18 步 | 测试集两项分类平均准确率 | 任务 2 准确率 | 回归 MSE |
 | --- | ---: | ---: | ---: |

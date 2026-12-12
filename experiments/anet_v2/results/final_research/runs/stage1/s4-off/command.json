@@ -1,0 +1,25 @@
+{
+  "name": "s4-off",
+  "python_args": [
+    "-m",
+    "experiments.anet_v2.lang50m.run",
+    "--archs",
+    "anet_shared_depth",
+    "--shared-blocks",
+    "4",
+    "--steps",
+    "144",
+    "--eval-steps",
+    "72",
+    "144",
+    "--paired-batches",
+    "--seeds",
+    "2026",
+    "--batch",
+    "16",
+    "--seq",
+    "128",
+    "--out-dir",
+    "."
+  ]
+}

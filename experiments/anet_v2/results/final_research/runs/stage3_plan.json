@@ -1,0 +1,156 @@
+{
+  "stage2_bpc_winner": "text-math",
+  "stage2_scores": {
+    "text-math": {
+      "config": [
+        6,
+        false,
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "bpc": 3.153479990171376,
+      "file_macro_bpc": 3.2066250169804533,
+      "unique": 56383392
+    },
+    "text-code": {
+      "config": [
+        6,
+        false,
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "bpc": 3.161738055320458,
+      "file_macro_bpc": 3.230640493765153,
+      "unique": 56383392
+    },
+    "code-math": {
+      "config": [
+        6,
+        false,
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "bpc": 3.1803536222665554,
+      "file_macro_bpc": 3.2524451400223597,
+      "unique": 56383392
+    },
+    "separate": {
+      "config": [
+        6,
+        false,
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "bpc": 3.1655557075728566,
+      "file_macro_bpc": 3.204338324905666,
+      "unique": 75002496
+    },
+    "screen-winner-embedding-toggle": {
+      "config": [
+        6,
+        true,
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "bpc": 3.159997536432553,
+      "file_macro_bpc": 3.2147934576706048,
+      "unique": 56384928
+    },
+    "current-shared-depth": {
+      "config": [
+        8,
+        false,
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "bpc": 3.179477273203574,
+      "file_macro_bpc": 3.2381968933463288,
+      "unique": 50177024
+    },
+    "high-sharing-efficiency": {
+      "config": [
+        10,
+        false,
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "bpc": 3.1670999182971227,
+      "file_macro_bpc": 3.217598643041213,
+      "unique": 43970656
+    }
+  },
+  "stage2_shortlist": [
+    "text-math",
+    "text-code",
+    "separate",
+    "screen-winner-embedding-toggle",
+    "high-sharing-efficiency"
+  ],
+  "chosen": "high-sharing-efficiency",
+  "finalists": [
+    [
+      "transformer12",
+      "transformer37",
+      null
+    ],
+    [
+      "current-shared-depth",
+      "anet_shared_depth",
+      [
+        8,
+        false,
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    ],
+    [
+      "selected-shared-depth",
+      "anet_shared_depth",
+      [
+        10,
+        false,
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    ]
+  ],
+  "heldout": [
+    "argparse.py",
+    "dataclasses.py",
+    "functools.py"
+  ],
+  "steps": 900,
+  "seeds": [
+    2031,
+    2032,
+    2033
+  ],
+  "selection": "Within 0.015 macro BPC and 0.030 file-macro BPC of macro-BPC leader, then minimize unique parameters."
+}
