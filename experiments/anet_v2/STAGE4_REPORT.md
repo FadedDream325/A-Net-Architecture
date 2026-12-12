@@ -7,6 +7,8 @@
 - 失败：0
 - 默认策略：gradient_isolation=detach_both；active_mode=pair；缓存键 identity
 
+> 历史结果说明：旧版 `detach_both` 用任务编号识别主 workflow。3 个任务映射到 2 个 workflow 时，任务 2 的主 workflow 输出被错误地停止梯度。已修复为使用 `task_id % num_workflows`，完成了[单 seed 短跑](results/bugfix_short_rerun/summary.json)。下文 2-workflow 结果仍需按原预算复测。
+
 ## 1. 因子设计
 
 2×2：

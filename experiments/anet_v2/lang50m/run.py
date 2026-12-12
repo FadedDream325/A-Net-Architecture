@@ -48,13 +48,20 @@ def repeat_to(data: bytes, n: int) -> bytes:
 
 
 def make_tasks(chars_per_task: int) -> dict[str, tuple[torch.Tensor, torch.Tensor]]:
-    raw = load_bytes()
+    train_size = int(chars_per_task * 0.9)
+    val_size = chars_per_task - train_size
     out = {}
-    for name, data in raw.items():
-        data = repeat_to(data, chars_per_task)
-        arr = torch.tensor(list(data), dtype=torch.uint8)
-        cut = int(arr.numel() * 0.9)
-        out[name] = (arr[:cut], arr[cut:])
+    for name, data in load_bytes().items():
+        if len(data) < 2:
+            raise ValueError(f"{name} corpus needs at least two bytes for a train/validation split")
+        # Split raw bytes before repeating, so neither split can repeat the other slice.
+        cut = len(data) * 9 // 10
+        train = repeat_to(data[:cut], train_size)
+        val = repeat_to(data[cut:], val_size)
+        out[name] = (
+            torch.tensor(list(train), dtype=torch.uint8),
+            torch.tensor(list(val), dtype=torch.uint8),
+        )
     return out
 
 

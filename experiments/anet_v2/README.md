@@ -121,8 +121,9 @@ gradient_isolation=detach_both:
 
 - shared cross-block outputs are detached for every caller (the block is a
   fixed shared feature, not a trained shared parameter);
-- only the primary task workflow contributes gradients; auxiliary pair/dense
-  workflows are detached;
+- the primary workflow is `task_id % num_workflows` in both cached and
+  uncached forwards. In `detach_aux` and `detach_both`, only its workflow
+  output carries gradients; auxiliary workflow outputs are detached;
 - storage sharing and the one-object/one-version identity checks are unchanged.
 
 Use --gradient-isolation none for the coupled baseline, or detach_aux to keep

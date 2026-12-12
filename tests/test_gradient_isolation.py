@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import pytest
 import torch
 
 from experiments.anet_v2.core.models import ANetModel
@@ -69,3 +70,36 @@ def test_isolation_does_not_change_forward_values():
         outputs.append(model(x, 0))
     for out in outputs[1:]:
         assert torch.allclose(outputs[0], out, atol=1e-6, rtol=1e-6)
+
+
+@pytest.mark.parametrize("cache_enabled", [False, True], ids=["uncached", "cached"])
+@pytest.mark.parametrize("share_mode", ["block", "adapter"])
+@pytest.mark.parametrize(
+    ("isolation", "aux_has_grad", "shared_has_grad"),
+    [
+        ("none", True, True),
+        ("detach_aux", False, True),
+        ("detach_shared", True, False),
+        ("detach_both", False, False),
+    ],
+)
+def test_gradient_isolation_for_wrapped_primary_workflow(
+    cache_enabled, share_mode, isolation, aux_has_grad, shared_has_grad
+):
+    torch.manual_seed(0)
+    model = ANetModel(
+        num_tasks=3, in_dim=6, hidden_dim=16, out_dims=[2, 1, 5],
+        num_workflows=2, share_mode=share_mode, cache_enabled=cache_enabled,
+        active_mode="pair", gradient_isolation=isolation,
+    )
+
+    model(torch.randn(5, 6), task_id=2).square().mean().backward()
+
+    assert model.last_active_ids == [0, 1]
+    assert bool(model.cache.stats["hits"]) == cache_enabled
+    primary_grad = model.registry.get(model.own_ids[0]).op[0].weight.grad
+    aux_grad = model.registry.get(model.own_ids[1]).op[0].weight.grad
+    shared_grad = model.registry.get(model.cross_ids[0]).op[0].weight.grad
+    assert primary_grad is not None and torch.count_nonzero(primary_grad) > 0
+    assert (aux_grad is not None) == aux_has_grad
+    assert (shared_grad is not None) == shared_has_grad

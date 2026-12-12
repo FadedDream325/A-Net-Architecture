@@ -277,8 +277,11 @@ class ANetModel(nn.Module):
         )
         return graph
 
+    def _primary_workflow(self, task_id: int) -> int:
+        return task_id % self.num_workflows
+
     def _make_active(self, task_id: int) -> tuple[int, ...]:
-        primary = task_id % self.num_workflows
+        primary = self._primary_workflow(task_id)
         if self.active_mode == "sparse":
             return (primary,)
         if self.active_mode == "pair":
@@ -373,6 +376,7 @@ class ANetModel(nn.Module):
         h0 = self._prel1_block(x)
         if track:
             self._record(self._prel1_block, "L1_pre", "prel1", executed=True, cached=False)
+        primary = self._primary_workflow(task_id)
         zs: list[torch.Tensor] = []
         if self._has_adapters:
             for w in active:
@@ -382,7 +386,7 @@ class ANetModel(nn.Module):
                 own = self._own_blocks[w](h0)
                 s = cross + self._adapter_blocks[w](cross)
                 z = own + s
-                if self._detach_aux and w != task_id:
+                if self._detach_aux and w != primary:
                     z = z.detach()
                 zs.append(z)
                 if track:
@@ -396,7 +400,7 @@ class ANetModel(nn.Module):
                     cross = cross.detach()
                 own = self._own_blocks[w](h0)
                 z = own + cross
-                if self._detach_aux and w != task_id:
+                if self._detach_aux and w != primary:
                     z = z.detach()
                 zs.append(z)
                 if track:
@@ -417,6 +421,7 @@ class ANetModel(nn.Module):
         if track:
             self.accounting.reset()
         h0 = self._call_cached(self._prel1_block, "L1_pre", "prel1", x, track)
+        primary = self._primary_workflow(task_id)
         zs: list[torch.Tensor] = []
         if self._has_adapters:
             for w in active:
@@ -426,7 +431,7 @@ class ANetModel(nn.Module):
                 own = self._call_cached(self._own_blocks[w], self._caller_names[w], "own", h0, track)
                 s = cross + self._call_cached(self._adapter_blocks[w], self._caller_names[w], "adapter", cross, track)
                 z = own + s
-                if self._detach_aux and w != task_id:
+                if self._detach_aux and w != primary:
                     z = z.detach()
                 zs.append(z)
         else:
@@ -436,7 +441,7 @@ class ANetModel(nn.Module):
                     cross = cross.detach()
                 own = self._call_cached(self._own_blocks[w], self._caller_names[w], "own", h0, track)
                 z = own + cross
-                if self._detach_aux and w != task_id:
+                if self._detach_aux and w != primary:
                     z = z.detach()
                 zs.append(z)
         logits = self.terminal(zs, task_id, active)
