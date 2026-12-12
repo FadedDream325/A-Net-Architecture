@@ -1,0 +1,255 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_gib": 7.933
+  },
+  "stage4": {
+    "config": {
+      "widths": [
+        128
+      ],
+      "workflows": [
+        2
+      ],
+      "models": [
+        "anet_basic",
+        "anet_share",
+        "anet_reuse",
+        "anet_full"
+      ],
+      "active_mode": "pair",
+      "correlations": [
+        "medium"
+      ],
+      "seeds": [
+        2026
+      ],
+      "epochs": 2,
+      "train_size": 1024,
+      "val_size": 256,
+      "test_size": 256,
+      "batch_size": 128,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "gradient_isolation": "detach_both",
+      "bench_batches": [
+        1
+      ],
+      "bench_repeats": 8,
+      "cache_eval": false,
+      "max_steps": 18
+    },
+    "runs": [
+      {
+        "model": "anet_basic",
+        "seed": 2026,
+        "steps": 18,
+        "status": "ok",
+        "test": {
+          "per_task": [
+            {
+              "accuracy": 0.8359375,
+              "precision": 0.7911392405063291,
+              "recall": 0.9328358208955224,
+              "f1": 0.8561643835616439,
+              "task_id": 0,
+              "task_key": "binary_nonlinear",
+              "task_type": "binary"
+            },
+            {
+              "mse": 0.4714721441268921,
+              "mae": 0.5908477902412415,
+              "r2": 0.20732290258477193,
+              "task_id": 1,
+              "task_key": "regression_nonlinear",
+              "task_type": "regression"
+            },
+            {
+              "accuracy": 0.2578125,
+              "macro_f1": 0.0908805031446541,
+              "task_id": 2,
+              "task_key": "multiclass_nonlinear",
+              "task_type": "multiclass"
+            }
+          ],
+          "mean": {
+            "accuracy": 0.546875,
+            "f1": 0.8561643835616439,
+            "macro_f1": 0.0908805031446541,
+            "mse": 0.4714721441268921,
+            "mae": 0.5908477902412415,
+            "r2": 0.20732290258477193
+          }
+        }
+      },
+      {
+        "model": "anet_share",
+        "seed": 2026,
+        "steps": 18,
+        "status": "ok",
+        "test": {
+          "per_task": [
+            {
+              "accuracy": 0.75390625,
+              "precision": 0.7100591715976331,
+              "recall": 0.8955223880597015,
+              "f1": 0.792079207920792,
+              "task_id": 0,
+              "task_key": "binary_nonlinear",
+              "task_type": "binary"
+            },
+            {
+              "mse": 0.5037700533866882,
+              "mae": 0.6034373044967651,
+              "r2": 0.15302104555343665,
+              "task_id": 1,
+              "task_key": "regression_nonlinear",
+              "task_type": "regression"
+            },
+            {
+              "accuracy": 0.20703125,
+              "macro_f1": 0.11858293075684381,
+              "task_id": 2,
+              "task_key": "multiclass_nonlinear",
+              "task_type": "multiclass"
+            }
+          ],
+          "mean": {
+            "accuracy": 0.48046875,
+            "f1": 0.792079207920792,
+            "macro_f1": 0.11858293075684381,
+            "mse": 0.5037700533866882,
+            "mae": 0.6034373044967651,
+            "r2": 0.15302104555343665
+          }
+        }
+      },
+      {
+        "model": "anet_reuse",
+        "seed": 2026,
+        "steps": 18,
+        "status": "ok",
+        "test": {
+          "per_task": [
+            {
+              "accuracy": 0.8359375,
+              "precision": 0.7911392405063291,
+              "recall": 0.9328358208955224,
+              "f1": 0.8561643835616439,
+              "task_id": 0,
+              "task_key": "binary_nonlinear",
+              "task_type": "binary"
+            },
+            {
+              "mse": 0.4714721441268921,
+              "mae": 0.5908477902412415,
+              "r2": 0.20732290258477193,
+              "task_id": 1,
+              "task_key": "regression_nonlinear",
+              "task_type": "regression"
+            },
+            {
+              "accuracy": 0.2578125,
+              "macro_f1": 0.0908805031446541,
+              "task_id": 2,
+              "task_key": "multiclass_nonlinear",
+              "task_type": "multiclass"
+            }
+          ],
+          "mean": {
+            "accuracy": 0.546875,
+            "f1": 0.8561643835616439,
+            "macro_f1": 0.0908805031446541,
+            "mse": 0.4714721441268921,
+            "mae": 0.5908477902412415,
+            "r2": 0.20732290258477193
+          }
+        }
+      },
+      {
+        "model": "anet_full",
+        "seed": 2026,
+        "steps": 18,
+        "status": "ok",
+        "test": {
+          "per_task": [
+            {
+              "accuracy": 0.75390625,
+              "precision": 0.7100591715976331,
+              "recall": 0.8955223880597015,
+              "f1": 0.792079207920792,
+              "task_id": 0,
+              "task_key": "binary_nonlinear",
+              "task_type": "binary"
+            },
+            {
+              "mse": 0.5037700533866882,
+              "mae": 0.6034373044967651,
+              "r2": 0.15302104555343665,
+              "task_id": 1,
+              "task_key": "regression_nonlinear",
+              "task_type": "regression"
+            },
+            {
+              "accuracy": 0.20703125,
+              "macro_f1": 0.11858293075684381,
+              "task_id": 2,
+              "task_key": "multiclass_nonlinear",
+              "task_type": "multiclass"
+            }
+          ],
+          "mean": {
+            "accuracy": 0.48046875,
+            "f1": 0.792079207920792,
+            "macro_f1": 0.11858293075684381,
+            "mse": 0.5037700533866882,
+            "mae": 0.6034373044967651,
+            "r2": 0.15302104555343665
+          }
+        }
+      }
+    ]
+  },
+  "lang50m": {
+    "train_bytes_per_domain": 1350000,
+    "validation_bytes_per_domain": 150000,
+    "source_sha256": {
+      "text": "a29d649defa42cc30feade39d794c74a4f54c23e7dac87b44ed9b9e3f20da95b",
+      "code": "43996bd56dd402e2f79fc67f003c2cdeae6db6b4a8b9601f1040041f0e5de070",
+      "math": "ba3672555ece0ad459e5f584eae7cfa9bd3dd2257677de8f12e9eb1128b7fcea"
+    },
+    "warmup_updates_per_run": 2,
+    "runs": [
+      {
+        "arch": "transformer37",
+        "seed": 2026,
+        "steps": 24,
+        "batch": 16,
+        "seq": 128,
+        "chars_per_task": 1500000,
+        "bits_per_byte": {
+          "text": 4.741578005441201,
+          "code": 4.442503030502781,
+          "math": 4.148736884824255
+        },
+        "bits_per_byte_mean": 4.444272640256079,
+        "peak_allocated_bytes": 1416132608
+      },
+      {
+        "arch": "anet_shared_depth",
+        "seed": 2026,
+        "steps": 24,
+        "batch": 16,
+        "seq": 128,
+        "chars_per_task": 1500000,
+        "bits_per_byte": {
+          "text": 4.087433152976254,
+          "code": 3.8261342188946452,
+          "math": 3.316349694556515
+        },
+        "bits_per_byte_mean": 3.743305688809138,
+        "peak_allocated_bytes": 1770491904
+      }
+    ]
+  }
+}

@@ -7,6 +7,8 @@
 - 结果：experiments/anet_v2/lang50m/results/phase0/phase0_results.json
 - 日志：experiments/anet_v2/lang50m/phase0.log
 
+> 本页记录历史 smoke。当前 `phase0.py` 沿用 `run.py` 的预处理，已改为先切分原始语料，再独立扩充训练集和验证集。
+
 ## 1. 门禁结果
 
 | 检查 | 结果 |

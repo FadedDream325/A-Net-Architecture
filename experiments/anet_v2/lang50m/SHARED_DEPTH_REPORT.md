@@ -1,5 +1,7 @@
 # 对照 C：共享深度 A-Net vs Transformer-12L
 
+> 历史指标说明：旧版 `run.py` 先重复原始语料再切分，默认预算下验证语料已出现在训练集中。修复后按原始字节顺序做 90/10 切分，再独立扩充或截断两个集合，保持原有 seeds 和字节预算。已完成[单 seed、24 步短跑](../results/bugfix_short_rerun/summary.json)，下文 BPC 与架构比较仍需按原预算复测。
+
 - 目的：修正之前“A-Net 只激活 2/3 workflow、有效深度 6 层”的结构混淆。
 - 设计：每个任务路径固定 12 层：8 个共享 block + 4 个 workflow 专属 block。
 - 对照：Transformer-12L，同样 12 层、同样激活参数/FLOPs。
@@ -54,7 +56,7 @@ embedding -> 8 shared blocks -> 4 task-workflow blocks -> task head
 - 峰值显存略高（唯一参数 50M vs 37.5M）。
 - 这里也不是“A-Net 计算更少”：激活参数和深度都匹配，差异主要来自共享结构和实现路径。
 
-## 4. 这说明什么
+## 4. 历史结果与待验证假设
 
 1. **之前 A-Net 更差，很大程度上是因为 sparse A-Net 把有效深度从 12 层降到了 6 层。**
 2. 把参数组织成“共享深度 trunk + 任务专属 tail”，在相同深度/激活参数下，A-Net 可以**不弱于甚至优于** Transformer-12L。
@@ -85,9 +87,7 @@ embedding -> 8 shared blocks -> 4 task-workflow blocks -> task head
 
 ## 7. 结论
 
-**对照 C 支持“参数共享可以在不牺牲深度/激活计算的情况下保持能力”**，并且在这个 50M pilot 中，A-Net Shared-Depth 略优于同深度、同激活参数的 Transformer-12L。
-
-但它仍是 pilot：
+对照 C 的架构实现对齐了有效深度与激活计算。Shared-Depth 是否具有独立验证集上的 BPC 优势，仍需用修正的数据切分复测。该 pilot 的适用范围包括以下限制：
 
 - 不能外推到 1B/2B；
 - 不能宣称 MMLU/GSM8K/HumanEval 能力；

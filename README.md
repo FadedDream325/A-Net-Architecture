@@ -2,13 +2,31 @@
 
 A-Net 是一个多任务模型架构研究项目。它用共享基础层和任务 workflow 组织参数，探索三个问题：不同任务能共享多少参数，重复调用能否复用结果，以及独立 workflow 能否在固定单次计算预算下扩展总参数。仓库包含 2D 合成任务、字节级语言 pilot 和扩展可行性分析。主要实验在单张 RTX 5060 Laptop GPU（8 GB）上完成。
 
-## 当前结果
+## v2 修复与短跑复测
+
+- **梯度路由**。缓存和非缓存前向都用 `task_id % num_workflows` 确定主 workflow。3 个任务映射到 2 个 workflow 时，任务 2 的主路径是 workflow 0。回归测试覆盖四种梯度隔离模式以及缓存开关。
+- **50M 语料切分**。每域先按原始字节顺序做 90/10 切分，再分别扩充或截断训练集和验证集。默认预算仍是每域 1,350,000 训练字节和 150,000 验证字节。旧版先重复再切分，历史 BPC 受训练与验证语料重叠影响。
+
+两组短跑均用 seed 2026，在 RTX 5060 Laptop GPU 上完成。[复测配置、语料哈希与指标](experiments/anet_v2/results/bugfix_short_rerun/summary.json)
+
+| Stage 4 双 workflow，宽度 128，medium，18 步 | 测试集两项分类平均准确率 | 任务 2 准确率 | 回归 MSE |
+| --- | ---: | ---: | ---: |
+| Basic / Reuse | 54.69% | 25.78% | 0.471 |
+| Share / Full | 48.05% | 20.70% | 0.504 |
+
+| 50M 对照，24 步 | 文本 BPC | 代码 BPC | 数学 BPC | 平均 BPC |
+| --- | ---: | ---: | ---: | ---: |
+| Transformer-12L | 4.742 | 4.442 | 4.149 | 4.444 |
+| Shared-Depth A-Net | 4.087 | 3.826 | 3.316 | 3.743 |
+
+短跑验证了修复后的训练和评测路径。Stage 4 的历史双 workflow 组和 50M 语言对照仍需按原预算做多 seed 复测。
+
+## 其他实验结果
 
 | 实验 | 观察 |
 | --- | --- |
 | v2 参数共享 | 在 Stage 1 的 2D 合成任务中，Full 的唯一参数是 Independent 的 0.651×，平均准确率低 0.216 个百分点。batch=1 P50 延迟是 4.75×，大 batch 吞吐是 0.47×。[Stage 1 报告](experiments/anet_v2/STAGE1_REPORT.md) |
 | v2 结果复用 | 缓存开关的最大输出差为 0，参数更新后的失效检查全部通过。宽度 2048、batch=256、75% 输入重复的缓存对照中，Reuse 和 Full 的 P50 分别为关闭缓存时的 0.68× 和 0.67×。同一对照的 batch=1 各组均变慢。[正确性测量](experiments/anet_v2/STAGE3_REPORT.md) · [缓存开关对照](experiments/anet_v2/STAGE4_REPORT.md#4-缓存正确性与收益边界) |
-| Shared-Depth 语言 pilot | 在 12 层、约 37.50M 激活参数及相同 FLOPs 的设置下，平均 bits per byte 为 1.933，Transformer-12L 为 1.991。文本和代码有所改善，数学接近。每个 seed 约 3M tokens，只有 3 个 seeds，原报告的 Welch 检验 p≈0.046，仍属探索性结果。[匹配对照报告](experiments/anet_v2/lang50m/SHARED_DEPTH_REPORT.md) |
 | Isolated 纯域评测 | 在匹配深度和 FLOPs 的 12M-token 纯域实验中，数学 Exact Match 为 0.500 对 0.517，代码语法 Pass@1 为 0.220 对 0.247（A-Net 对 Transformer-12L）。每域 3 个 seeds，区间较宽，当前数据不足以判断两者等效。[纯域隔离报告](experiments/anet_v2/lang50m/PHASE1_ISOLATED_REPORT.md) |
 
 ### Isolated 的资源开销
@@ -49,7 +67,7 @@ A-Net 是一个多任务模型架构研究项目。它用共享基础层和任�
 
 旧版 Scaling 在复杂合成任务中接近 Independent 的准确率，唯一参数约为其一半。跨层调用原型增加了激活计算，精度收益随规模和任务变化。v2 Stage 1 的比率来自另一套模型和任务矩阵。
 
-v2 Stage 4 共运行 540 次训练（5 个 seeds）。在 medium 相关性、3 个 workflow 的设置中，Share 的唯一参数约为 Basic 的 0.67×，准确率变化为 −0.16 到 +0.15 个百分点。调试与小规模试跑记录可在 [v2 结果目录](experiments/anet_v2/results) 查阅。
+v2 Stage 4 共运行 540 次训练（5 个 seeds）。在 medium 相关性、3 个 workflow 的设置中，Share 的唯一参数约为 Basic 的 0.67×，准确率变化为 −0.16 到 +0.15 个百分点。历史 2-workflow 组受主 workflow 梯度路由错误影响，待复测。调试与小规模试跑记录可在 [v2 结果目录](experiments/anet_v2/results) 查阅。
 
 ### 字节级语言实验与规模分析
 
@@ -73,11 +91,13 @@ python -m pytest -q
 ```
 
 - **Scaling 与 v2** 使用各报告的复现命令及 `results/<实验>/config.json` 还原参数。全量运行指定新的 `--out-dir`，例如 `runs/...`，避免把新测量写入仓库的历史结果目录。[v2 入口说明](experiments/anet_v2/README.md)
-- **语言 pilot** 使用 CUDA。运行 Shared-Depth 匹配对照可执行下列命令。期望预算为每架构每 seed 1500 步，batch=16、seq=128。
+- **修复后短跑** 使用 CUDA。以下两条命令重跑上方的两组复测。重复执行时给 `--out-dir` 指定新目录。
+- **语言 pilot** 的原预算为每架构每 seed 1500 步，batch=16、seq=128。按原预算复测时，给语言命令传入 `--steps 1500 --seeds 2026 2027 2028`。
 - **语言 Phase 1** 先把 [数据生成脚本](experiments/anet_v2/lang50m/phase1_data.py) 中的 Windows 绝对路径改为本机语料路径，再生成 `data60m` 的二进制数据池。官方记录中的代码语料来自本地 CPython/Anaconda，复现时以 [manifest](experiments/anet_v2/lang50m/data60m/manifest.json) 中的哈希比对数据。评测依赖以 `--save-checkpoints` 重新训练得到的 checkpoint，GitHub 已提供原始指标和配置。
 
 ```bash
-python -m experiments.anet_v2.lang50m.run --archs transformer37 anet_shared_depth --steps 1500 --seeds 2026 2027 2028 --out-dir runs/lang50m-depth
+python -m experiments.anet_v2.runners.run_stage4 --widths 128 --workflows 2 --models anet_basic anet_share anet_reuse anet_full --correlations medium --seeds 2026 --epochs 2 --max-steps 18 --train-size 1024 --val-size 256 --test-size 256 --batch-size 128 --bench-batches 1 --bench-repeats 8 --no-cache-eval --out-dir runs/stage4-short
+python -m experiments.anet_v2.lang50m.run --archs transformer37 anet_shared_depth --steps 24 --seeds 2026 --out-dir runs/lang50m-short
 python experiments/anet_v2/scale2b/feasibility.py
 ```
 

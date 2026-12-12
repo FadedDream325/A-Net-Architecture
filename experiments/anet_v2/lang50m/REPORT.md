@@ -1,5 +1,7 @@
 # 50M 三架构语言模型 pilot 报告
 
+> 历史指标说明：旧版 `run.py` 先重复原始语料再切分，默认预算下验证语料已出现在训练集中。下文 BPC 与由此计算的架构比较待复测。修复后按原始字节顺序做 90/10 切分，再独立扩充或截断两个集合。原有 seeds 和各集合字节预算保持一致。
+
 - 目的：在 50M 唯一参数预算下，比较 Transformer、Shared Backbone、A-Net。
 - 性质：**pilot / 代理实验**，不是 MMLU/GSM8K/HumanEval 能力结论。
 - 数据：Tiny Shakespeare（GitHub）、CPython 源码（GitHub）、本地生成四则运算/括号表达式。
