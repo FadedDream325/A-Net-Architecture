@@ -1,0 +1,22 @@
+{
+  "train_files": [
+    "argparse.py",
+    "asyncio_tasks.py",
+    "base_events.py",
+    "collections_init.py",
+    "contextlib.py",
+    "dataclasses.py",
+    "functools.py",
+    "json_encoder.py",
+    "typing.py"
+  ],
+  "validation_files": [
+    "unittest_case.py"
+  ],
+  "raw_train_bytes": 611860,
+  "raw_validation_bytes": 66942,
+  "sha256_train_source": "deaa38592b98256804327f1a64eb72e9ea4646ef96b187d1b4d93c82aca6d84c",
+  "sha256_validation_source": "7ddb6a190ada142bf09b2f9d38ff8fd2dc3039f6b2fc549179cacd0843423d14",
+  "train_bytes": 1350000,
+  "validation_bytes": 150000
+}

@@ -1,0 +1,410 @@
+[
+  {
+    "model": "anet_share",
+    "isolation": "none",
+    "task_id": 0,
+    "primary": 0,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.09698101878166199,
+      "auxiliary": 0.10066582262516022,
+      "shared": 0.19331245124340057
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "none",
+    "task_id": 1,
+    "primary": 1,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.39621075987815857,
+      "auxiliary": 0.35229265689849854,
+      "shared": 0.7470088601112366
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "none",
+    "task_id": 2,
+    "primary": 0,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.09743615239858627,
+      "auxiliary": 0.09867016971111298,
+      "shared": 0.17796656489372253
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "detach_aux",
+    "task_id": 0,
+    "primary": 0,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.09698101878166199,
+      "auxiliary": null,
+      "shared": 0.09665622562170029
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "detach_aux",
+    "task_id": 1,
+    "primary": 1,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.39882445335388184,
+      "auxiliary": null,
+      "shared": 0.3735387921333313
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "detach_aux",
+    "task_id": 2,
+    "primary": 0,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.09572218358516693,
+      "auxiliary": null,
+      "shared": 0.08909924328327179
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "detach_shared",
+    "task_id": 0,
+    "primary": 0,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.09698101878166199,
+      "auxiliary": 0.10066582262516022,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "detach_shared",
+    "task_id": 1,
+    "primary": 1,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.39571475982666016,
+      "auxiliary": 0.35265102982521057,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "detach_shared",
+    "task_id": 2,
+    "primary": 0,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.09758085012435913,
+      "auxiliary": 0.09904441237449646,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "detach_both",
+    "task_id": 0,
+    "primary": 0,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.09698101878166199,
+      "auxiliary": null,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "detach_both",
+    "task_id": 1,
+    "primary": 1,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.3986396789550781,
+      "auxiliary": null,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_share",
+    "isolation": "detach_both",
+    "task_id": 2,
+    "primary": 0,
+    "cache_hits": 0,
+    "gradient_norms": {
+      "primary": 0.09601849317550659,
+      "auxiliary": null,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "none",
+    "task_id": 0,
+    "primary": 0,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.09698101878166199,
+      "auxiliary": 0.10066582262516022,
+      "shared": 0.19331245124340057
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "none",
+    "task_id": 1,
+    "primary": 1,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.39621075987815857,
+      "auxiliary": 0.35229265689849854,
+      "shared": 0.7470088601112366
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "none",
+    "task_id": 2,
+    "primary": 0,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.09743615984916687,
+      "auxiliary": 0.09867016971111298,
+      "shared": 0.17796654999256134
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "detach_aux",
+    "task_id": 0,
+    "primary": 0,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.09698101878166199,
+      "auxiliary": null,
+      "shared": 0.09665622562170029
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "detach_aux",
+    "task_id": 1,
+    "primary": 1,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.39882445335388184,
+      "auxiliary": null,
+      "shared": 0.3735387921333313
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "detach_aux",
+    "task_id": 2,
+    "primary": 0,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.09572218358516693,
+      "auxiliary": null,
+      "shared": 0.08909924328327179
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": true
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "detach_shared",
+    "task_id": 0,
+    "primary": 0,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.09698101878166199,
+      "auxiliary": 0.10066582262516022,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "detach_shared",
+    "task_id": 1,
+    "primary": 1,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.39571475982666016,
+      "auxiliary": 0.35265102982521057,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "detach_shared",
+    "task_id": 2,
+    "primary": 0,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.09758085012435913,
+      "auxiliary": 0.09904441237449646,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": true,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "detach_both",
+    "task_id": 0,
+    "primary": 0,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.09698101878166199,
+      "auxiliary": null,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "detach_both",
+    "task_id": 1,
+    "primary": 1,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.3986396789550781,
+      "auxiliary": null,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": false
+    }
+  },
+  {
+    "model": "anet_full",
+    "isolation": "detach_both",
+    "task_id": 2,
+    "primary": 0,
+    "cache_hits": 1,
+    "gradient_norms": {
+      "primary": 0.09601849317550659,
+      "auxiliary": null,
+      "shared": null
+    },
+    "weights_updated": {
+      "primary": true,
+      "auxiliary": false,
+      "shared": false
+    }
+  }
+]

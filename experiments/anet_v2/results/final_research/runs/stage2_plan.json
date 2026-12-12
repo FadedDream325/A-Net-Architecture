@@ -1,0 +1,78 @@
+{
+  "stage1_winner": "s6-off",
+  "stage1_winner_bpc": 3.2089425849572315,
+  "configs": {
+    "text-math": [
+      6,
+      false,
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "text-code": [
+      6,
+      false,
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "code-math": [
+      6,
+      false,
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "separate": [
+      6,
+      false,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "screen-winner-embedding-toggle": [
+      6,
+      true,
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "current-shared-depth": [
+      8,
+      false,
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "high-sharing-efficiency": [
+      10,
+      false,
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "heldout": [
+    "json_encoder.py",
+    "unittest_case.py"
+  ],
+  "steps": 192,
+  "seeds": [
+    2026,
+    2027
+  ]
+}

@@ -135,8 +135,13 @@ class SharedDepthANetLM(nn.Module):
     """
 
     def __init__(self, vocab: int = 256, d: int = 512, heads: int = 8, ffn: int = 2000,
-                 shared_blocks: int = 8, workflows: int = 2, own_blocks: int = 4, tasks: int = 3):
+                 shared_blocks: int = 8, workflows: int = 2, own_blocks: int = 4, tasks: int = 3,
+                 workflow_map: tuple[int, ...] | None = None, task_embedding: bool = False):
         super().__init__()
+        if workflow_map is None:
+            workflow_map = tuple(task % workflows for task in range(tasks))
+        elif len(workflow_map) != tasks or set(workflow_map) != set(range(workflows)):
+            raise ValueError("workflow_map must assign every task and use every workflow")
         self.embed = nn.Embedding(vocab, d)
         self.shared = nn.ModuleList([CausalBlock(d, heads, ffn) for _ in range(shared_blocks)])
         self.workflows = nn.ModuleList([
@@ -146,6 +151,8 @@ class SharedDepthANetLM(nn.Module):
         self.ln_f = nn.LayerNorm(d)
         self.heads = nn.ModuleList([nn.Linear(d, vocab) for _ in range(tasks)])
         self.workflows_n = workflows
+        self.workflow_map = workflow_map
+        self.task_embedding = nn.Parameter(torch.zeros(tasks, d)) if task_embedding else None
         self.mask = None
 
     def _mask(self, T: int, device):
@@ -155,10 +162,12 @@ class SharedDepthANetLM(nn.Module):
 
     def forward(self, x: torch.Tensor, task: int) -> torch.Tensor:
         h = self.embed(x)
+        if self.task_embedding is not None:
+            h = h + self.task_embedding[task]
         m = self._mask(x.size(1), x.device)
         for block in self.shared:
             h = block(h, m)
-        w = task % self.workflows_n
+        w = self.workflow_map[task]
         for block in self.workflows[w]:
             h = block(h, m)
         return self.heads[task](self.ln_f(h))
@@ -336,7 +345,9 @@ def parameter_counts(model: nn.Module) -> dict:
         active += shared_params
         active += sum(p.numel() for b in model.workflows[0] for p in b.parameters())
         active += sum(p.numel() for p in model.heads[0].parameters()) + model.ln_f.weight.numel() * 2
-        reference = unique + shared_params  # shared stack referenced by both workflows
+        if model.task_embedding is not None:
+            active += model.task_embedding.shape[1]
+        reference = unique + shared_params * (len(model.workflows) - 1)
     elif isinstance(model, SharedBackboneLM):
         reference = unique
     return {

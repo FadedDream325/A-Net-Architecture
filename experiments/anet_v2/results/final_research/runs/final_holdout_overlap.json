@@ -1,0 +1,44 @@
+{
+  "64": {
+    "argparse.py": {
+      "overlapping_windows": 23,
+      "total_windows": 117262
+    },
+    "dataclasses.py": {
+      "overlapping_windows": 216,
+      "total_windows": 73566
+    },
+    "functools.py": {
+      "overlapping_windows": 639,
+      "total_windows": 45448
+    }
+  },
+  "128": {
+    "argparse.py": {
+      "overlapping_windows": 0,
+      "total_windows": 117198
+    },
+    "dataclasses.py": {
+      "overlapping_windows": 37,
+      "total_windows": 73502
+    },
+    "functools.py": {
+      "overlapping_windows": 0,
+      "total_windows": 45384
+    }
+  },
+  "256": {
+    "argparse.py": {
+      "overlapping_windows": 0,
+      "total_windows": 117070
+    },
+    "dataclasses.py": {
+      "overlapping_windows": 0,
+      "total_windows": 73374
+    },
+    "functools.py": {
+      "overlapping_windows": 0,
+      "total_windows": 45256
+    }
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "archives": {
+    "anet-v2-followup-20261212.zip": {
+      "sha256": "54e7faadf96a53dde3eb0f6b930f44cca59debb53ef37b39d9a0c2e11184db46",
+      "entries": 14
+    },
+    "anet-v2-extended-20261212.zip": {
+      "sha256": "cf6e6970cfff1e7edd0e1de179242aa3d7000e1a1c4a4e8312f545f6d80eea76",
+      "entries": 14
+    },
+    "anet-v2-research.zip": {
+      "sha256": "5aab0c0f0201d5c1ef008ee223fd543a73a729e21536ffb397b4764ddf05aa14",
+      "entries": 69
+    }
+  },
+  "local_path_normalizations": [
+    {
+      "path": "experiments/anet_v2/results/routing_depth_followup/raw/stage4-aux-192/environment.json",
+      "original_sha256": "91072200792f6e11fe070885df16c1c6a223384db8093764f6600cf4274a00d5",
+      "retained_sha256": "889cfcef3d8951ea465eedb6d245386e30c7a4428833eb73493a1bcbe8be87ba"
+    },
+    {
+      "path": "experiments/anet_v2/results/routing_depth_followup/raw/stage4-both-192/environment.json",
+      "original_sha256": "7dd6db0744fb94f24350f534abfec1dcdd39b2eb64cf971c2a564eb8d791ea1c",
+      "retained_sha256": "6549218676c3100c19c3e3e59c5bd094dda4f8e4e73100fded9055a13d257cf4"
+    },
+    {
+      "path": "experiments/anet_v2/results/routing_depth_followup/raw/stage4-both-72/environment.json",
+      "original_sha256": "b1e182b585129231643340f1780b0d055956b9074ad366b6d379d0cd2ee284ea",
+      "retained_sha256": "2a3fc510826d2b9e1339d3fa07e31c1757629fa4660f9edd4205b8010d47b7bc"
+    },
+    {
+      "path": "experiments/anet_v2/results/routing_depth_extended/raw/stage4-w3-detach_aux/environment.json",
+      "original_sha256": "8de42f93d3487e7e98c91858953e757aff811cf2c9b3d5dfacebe2b67fdd2abb",
+      "retained_sha256": "953af4b6cde476e5d274601f621a406eca3e76a0c42c95e7f4bc3a0ed2338046"
+    },
+    {
+      "path": "experiments/anet_v2/results/routing_depth_extended/raw/stage4-w3-detach_both/environment.json",
+      "original_sha256": "9152ed83ef112f64198da7b991f98163cd26ad365dae12a61f1594796a453588",
+      "retained_sha256": "17832253d6ad96d86efba30c3fb8112a582bbf391ed055080c62807473326104"
+    },
+    {
+      "path": "experiments/anet_v2/results/bugfix_short_rerun/raw/stage4/environment.json",
+      "original_sha256": "2fed1bda4aa44cc7ba50773185ba221056608c81efd019c14a59a3c7a1c9e708",
+      "retained_sha256": "18626ad75507474f35ae87a12035dca8f77a080c15dc61ae333ac3fdcfb5f504"
+    }
+  ],
+  "text_canonicalization": {
+    "experiments/anet_v2/results/bugfix_short_rerun/raw/lang50m/raw_runs.jsonl": [
+      "35ee44144614ffd5b560e4aaecc827a05ea255c119a7a7cf1eed305cd26f03ac",
+      "5a1ce136b2af72bfb9f6b95c712242ae1557d2afa3d794be6a662d6be7120b9c"
+    ],
+    "experiments/anet_v2/results/bugfix_short_rerun/raw/stage4/config.json": [
+      "33985959031173b8f0d752f401485704dfd2e01aec2754da3fc56271e417a378",
+      "e0255f850cd7a4b97bf72e54c21dd5c5737dc3a5a91291d69a45747249627b8a"
+    ],
+    "experiments/anet_v2/results/bugfix_short_rerun/raw/stage4/environment.json": [
+      "18626ad75507474f35ae87a12035dca8f77a080c15dc61ae333ac3fdcfb5f504",
+      "0b64d9b7fea3298b6f9136745b5d7c0f459a21a2f272a30707f48b409bd1b5db"
+    ],
+    "experiments/anet_v2/results/bugfix_short_rerun/raw/stage4/raw_runs.jsonl": [
+      "64a552073b057e4ce10b588c71ecb7109e61e9906481916b0bf5f2b33fd2126b",
+      "f9e8cb32b4412b762c992809a2fc360920b37455b30c3feb5dd9031e471c653f"
+    ],
+    "experiments/anet_v2/results/bugfix_short_rerun/summary.json": [
+      "d1bce72cd8a6b0d35d14d279c4d23c27dea0e2928584633d514043117b438521",
+      "fdde85f45ec1a70f153da7d00ea00f772a53ed26151e28f7dea70b31a6ee6b9d"
+    ],
+    "experiments/anet_v2/results/final_research/audit_holdout.py": [
+      "e7c908ae1cd90d0ca91410692d864d03ba442ae192b7eb543d83006c8d112969",
+      "19c3615111a5cc2f14612c59dd0f0ed34dbc11b2bbdf03abdc353efea9f23136"
+    ],
+    "experiments/anet_v2/results/final_research/draw_curves.py": [
+      "3699015d9ea3cd3d6f44e9e64b37f5d299dadfa5c10ae6bd652831f6a7032fba",
+      "6b1f00dfe514f62932882a26ff1df1fefbfad29123fa5fe60eb671d74786927b"
+    ],
+    "experiments/anet_v2/results/final_research/reproduce_stages.py": [
+      "ceabacbefe739590bd940136646256b5c4da76b48797359a561fc00545865b1c",
+      "f865bf3c548239200d59bd9da46dca5bc717c5866f5fd47568732226937277b8"
+    ],
+    "experiments/anet_v2/results/final_research/runs/final_holdout_overlap.json": [
+      "f1102fea1eb4b0596b1d21488438cc56955709ad1e2128c221a0b49b53396ac8",
+      "811ab80d4346525818019bb200585da9ae64904d27ac1a871391c922dda1484d"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s10-off/command.json": [
+      "62b1489e1b50553d6a3f87f312867003e6bf26bda27601d2b6b172c7c3470949",
+      "75be3a0e0049e7c5a1be3ae1b7a463146ca6933fd79de5262c89b61dfc203aaf"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s10-off/raw_runs.jsonl": [
+      "39281603d5201bb28cd9d6419bad86093019006b015d06388a40c54c24044eb0",
+      "0a103fd488e508efbe94981a3ff68b79b6ef145ab80554d975ee0f602e3954b7"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s10-on/command.json": [
+      "de26994cf53d11c7569ea8237cb62f91620ac774378392c69ae8df57c123c258",
+      "b75367b4837aa4aab7fe827b0b079600f08fcc01b09426053d97e9306576ce3a"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s10-on/raw_runs.jsonl": [
+      "5e85487fc64709596d64140d40df1bf709704595c65acaedc9196c6efe7f9ecb",
+      "a8faa594733a30f58f6086b9dbbcb2c0ee2735de108bbf05bc8599706a735cfa"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s4-off/command.json": [
+      "03951d8e93e2ce07c3181ff1d5731aa346b7ec1916037578fb9c69aa0d186020",
+      "dae91453cc38137c92adbc6993b9f941e8cff944b68288d39620a958b60b7c3d"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s4-off/raw_runs.jsonl": [
+      "8b59e5774a9a2567a8b0b0b7ebef18e801bbbb9a8da5c3c594dbac771a715f12",
+      "fe1a7b1f3fcc19315e7260ee5fc7afd716acf55b55832ee1ade80e6f457ba710"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s4-on/command.json": [
+      "dc79db24a9b35f7e5ea42ee58bf5bf04f397f0064ebd95b048eee22a33cf5e86",
+      "ec70c6830b028eef2370ea8b8353b499efc9fa35b8d0024f87b1816ab62db27c"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s4-on/raw_runs.jsonl": [
+      "57e1bbc10a1f1a3b3727feac062cd299a37c661386b1d0360b05e5d6ae31a1ec",
+      "eea65fa98fda81a79761ffa9a21fd0f519e583eb3ebebea3cfaf58f2ca4e34a6"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s6-off/command.json": [
+      "b0f64090b9e1d9888ec6bfaf452eec0b7f4e7200995d8efc8098d055c6c6f33e",
+      "cef98ac6bef7dd27e78b6041c4dae3f130deb98136018791d905200553f8f134"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s6-off/raw_runs.jsonl": [
+      "4eb7ad0e41fa8c8840da9739da8df673de23c8644736bf399e54bad374aa3442",
+      "522cb697492039b09d0e2381668c83f1fc115b580a004daf16d992ee1e192451"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s6-on/command.json": [
+      "0b169cca962302b3aee9b2f2627acac55cfac8e904bfcbe3f58fc3d62607030c",
+      "5a08aec12d0bf61b25d9cad079ec8fc2af61182fa8eb78b61d6f18932f741212"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s6-on/raw_runs.jsonl": [
+      "b277754324af49a7f86926fe880c1139051bc5da933153fa02895115d5312db2",
+      "52e36e298a4b59357b82da1869b0996cbf375312873b1562d7c954ac6940a728"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s8-off/command.json": [
+      "16c0770a0f4c578628565d69697b1f68e140f1f0be892de3b3aa7968036a8ff1",
+      "bc7bc89c4f9272228e8e7491f0c5e849117da6f09aa753b3d9fbe31297eac681"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s8-off/raw_runs.jsonl": [
+      "0e3c6adc0474e4162033d70232ad72ebc8e05bcfb1c2273296faf7c8a5729d9d",
+      "e83a35a28c3ad27a1eebbcaf86d8318f343a8e7535bb1e97f88426aeadca2392"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s8-on/command.json": [
+      "a13cb38fe8a9b72cdb81f817ad8b4c8f5858e8bce3c8db410a4e42d0a5058349",
+      "6e00e193d0a9207e076f69d80de0734eb3d9734c313c9d62db44cad4f29c1cf2"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage1/s8-on/raw_runs.jsonl": [
+      "bc939c540ce68599cba0142cb0e717b860df7d937663d5db5d80cda0461414b0",
+      "a5d2e1937b87df292c15f7897b6c25d1006633e8c64892085364d1a6b8026779"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/code-math/command.json": [
+      "72b59114f5eac117976150b7b7812eff04eb254a6c4664cde12abb73a628b607",
+      "94ab90eeec3ae0b5793da616dcc6c6299fdcf068cca5425d151cc865b150951d"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/code-math/raw_runs.jsonl": [
+      "9fc50b51c674b39402f44adaeb17e01a5c0ccd30b490943bcca835f4c8b39440",
+      "e2829f60394986f1fdbdfe9521a12581180c1df092ff7c95fafd707b207033ff"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/current-shared-depth/command.json": [
+      "068880552a7304b3c6a35536b519317c4632d19ff31c35e602fde6e0455a8b93",
+      "13736caf0bd2db5585abc1106e7b90904e58e1fa682cc9644efe00172257473b"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/current-shared-depth/raw_runs.jsonl": [
+      "ebb99cd45c487475b472ffc689f7a5d6540da0a89c21089a6a923db053799b15",
+      "f576bcf6a69549b50e550943e3c3a233e980a16d3707ae1762ccb83297c5a643"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/high-sharing-efficiency/command.json": [
+      "f838a135279b671cd429320088a1330fbe08ce606d5ba603f13e6c91afaf13fa",
+      "c8b1f2765555f2a975f69913c84ea84bbbd502051aed8ffdd627e0de60d31711"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/high-sharing-efficiency/raw_runs.jsonl": [
+      "4e710f4e2f5656d486e611b6a588e8762ccc4020f461536b23edeeea343ce3c8",
+      "a701562806167b1c3dbc5d8723f37a44443d489c57b366ad62e286c3859de661"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/screen-winner-embedding-toggle/command.json": [
+      "1f65ba05290bc7a1a2b0d58c921b1366042ba75bff851039e55d9f7727f796df",
+      "3f465d423c5604347c0721b0796f044eec633a06ec658a13be46984043a4782a"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/screen-winner-embedding-toggle/raw_runs.jsonl": [
+      "917530f9d9079e02fffbd497d2d78cccddc437abfec3c0b8a51dbb8d9d43b9fb",
+      "cb9ee4fb3ba7e121274603746860de116805c9f4217aa63c4981e0040b61e6cd"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/separate/command.json": [
+      "65dcba31a6fe9abaaa42151662168e8f4ffb4e5465776d8f3f35072158d72400",
+      "8a986b5c3a2bac3cdab957ef7fd52fbc3b1109e74a617e0cfea0194e786612d0"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/separate/raw_runs.jsonl": [
+      "2f3c025df5b6eaff7e592e3e501db5406aed4d32ac8dd00f89bda05bf3cbc09d",
+      "df32fdf92dd11365416c9d760cb01d25a6c8cfc7fed07902da06bb1225ff031d"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/text-code/command.json": [
+      "326bda6b2d0695605a850f3bbefed985eb197f57712e3aeb49c7b016afff75f5",
+      "ff3ae943da7ec3dd8a5f3226f4b970b2504693bbac5b225a9fb11542d0021b79"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/text-code/raw_runs.jsonl": [
+      "c97cac53b25137ab07ca88e65df96912bcd2e920a87154de6500580f26f8038b",
+      "569ab999b94df57ecbc21d68128e3310a7db28597d18a9a95c8a4512fdf99c92"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/text-math/command.json": [
+      "8aa84257961717230c326a5c309f5680ceb4423e6a665236d5c3a6d5cb07db35",
+      "3c65a9328c0344c8e2a34000f35fa32939eb0ffe319ff5d1bccc56b056312ab0"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2/text-math/raw_runs.jsonl": [
+      "4e0360e837b4b3633b179fcf637b76aa2ee2d7324bdf42323f7c3f0697f05c2f",
+      "db662fd707b897939200a9dcea7b069603b8b35eb20d32ab5165d334a37ee842"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage2_plan.json": [
+      "98a8033c3f561ac625002d57c16cf415ca219ba304ae4d27727afde33d630aca",
+      "75f0d1316ed47021c23a0cad46ebeccc631377a49ece808d53ce51ce1616d36e"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/current-shared-depth-s2031/command.json": [
+      "ca63ae88382399213b4ffba38153e6055030490b92b7fbeb0f670d7a489f0a99",
+      "94e50b1cc8245e85b2403920b40085cd54b57fdbae673c2e32e23b59478d4204"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/current-shared-depth-s2031/raw_runs.jsonl": [
+      "27021d4c2e3c64173c423cb4affef3b3abaed9f1c5ea8d82e9e872941f04c658",
+      "2b77b5b335b9fda7182e6f026105cf11f8c84f5fe19d8bce689fb034caf86a31"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/current-shared-depth-s2032/command.json": [
+      "405d682a8dc3ae3272ebf5e5b0681aa4aa7fd1cb6fe05aa6c30a3a21c1a0577c",
+      "d0882e2d7ba2797004195f7ee7af19ab3e59595b10f872e562b189b044cd4c7f"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/current-shared-depth-s2032/raw_runs.jsonl": [
+      "e917ecd38614b197fb145de338ff0acd97c34d2ed4760a4170cb5206b9575133",
+      "4435cd4c7f55080fc81a37ec29eef406cbc0c83ef26ab2974c2e6ee03faee98e"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/current-shared-depth-s2033/command.json": [
+      "03f7d40de01b864fd9083b71cb412f3bc9a03a4f2fafcd62901490d252d2d771",
+      "dc03120b70ee71c88aecba031512d114845e22a2b329eceb25dd38e4fff7acdf"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/current-shared-depth-s2033/raw_runs.jsonl": [
+      "1101cec9b3f1456d145e46291a86c50e9c29e7e7d7387292130281bb4ac9120a",
+      "9995581c4ee114742d609a070f860317d85a13c35fb688221213008e3222a86a"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/selected-shared-depth-s2031/command.json": [
+      "5be8984d07d314203e5ab6e6dfc02d356b4acc1208f38ecd520d8b91c0108221",
+      "0e4fec4ceaae84d930873b6c1ca696f97da9297162469991cee7384c735e29b7"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/selected-shared-depth-s2031/raw_runs.jsonl": [
+      "0295a386b236e582617605f57ad90aac9e59d8c1cb33e1300f79f0b5805800c4",
+      "e663908c86bdfc07eec548b44b91e616b2e9a556c4943b207cfb42186b87e8ef"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/selected-shared-depth-s2032/command.json": [
+      "4815229f138ba458dd30f0ae95ebe96bc8253e048687defd1bf8b04c3b44ea7c",
+      "895462706581283387125088cfe5c9cd6de9dcd3893e992294306f53d3907f52"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/selected-shared-depth-s2032/raw_runs.jsonl": [
+      "3d38294dd1dc9771424b0f8f8aeebc156bdd970bd69054f78438f38e3083f2f1",
+      "7f79d527db6ff9a62424f976a7e358f117270863477e7de7cae82ad88e306373"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/selected-shared-depth-s2033/command.json": [
+      "eccf79583f7b31f069f5b1af5210957c69cd34c7109b7cd40d909dddb580fc06",
+      "dd966c8b30d7668e5f1f49527db6933a53e3474fc1a5ff5d58750133d25b4b04"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/selected-shared-depth-s2033/raw_runs.jsonl": [
+      "216c165101f0d49a081b33e98d5da9c2760782d579addc241103ece355d5633f",
+      "777fc1c85a9e618dafa7292bda950bddf87bd7d0505467a0d1974a8c02f3ac1c"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/transformer12-s2031/command.json": [
+      "c0d81d1760f7a3a3ab03af48aea9eb064a37e096a44acfd367a516f14b8e1697",
+      "702dd7bf0d1f435f79195761755348b8af88ff17253f525c170e19d1095fc831"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/transformer12-s2031/raw_runs.jsonl": [
+      "afae63e9b8dfa7c341e847362ca1dbbbd1d58705a226766d4ef354b23bcd8469",
+      "9f111b5cf5de78d095a0348a27af6ed242a1e6352df8313a21636a8d7f5ff88a"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/transformer12-s2032/command.json": [
+      "9b1042fa00b6ad1b6fd4a1ce3277aad4d96b536591bd93cc6190965c6e7a01ab",
+      "07d5a3022206d4e71a0b94fdfa09fd19353bf58675c89f0d4060d85f89ee4ba7"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/transformer12-s2032/raw_runs.jsonl": [
+      "e52a9a62be3c283168d4c5db6fb387f383c4d16075943902bad052be7ea62bad",
+      "cf99260d62a02b4c9a61c40012eccc907cd13264ca26da6e9ca54548351655db"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/transformer12-s2033/command.json": [
+      "3bfe090b7bee47445855ef41d108f614c251b7ac5c74060db57f21a530882fe1",
+      "cdd9fa4c9bfb0a5eb05ee948228c6d360d8365e0fe49c3a3608930ce639ce6c4"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3/transformer12-s2033/raw_runs.jsonl": [
+      "99633bbc439fbbc60818ef58ddf0c6ca73d20e9b8f4731e077d7f652a4463140",
+      "4c57d52c9f3bd84493cec2cac610730bc63d05beb5a3050827d4efdbc5533220"
+    ],
+    "experiments/anet_v2/results/final_research/runs/stage3_plan.json": [
+      "4579bd1dc8fb0f4e83440428cd6c509d7f32edb7cb5c7682665773a4dee629e9",
+      "abac24676bfd539823a5af625087b66def8f0d16bbdd7c881895c9658e91601d"
+    ],
+    "experiments/anet_v2/results/final_research/summarize_study.py": [
+      "80201058fdfbfcc2e2f11ad5436631833c9b5dca56f1440c5e324bec2768af1b",
+      "dd64f2e96360f54d2abd916032ee81165bafd9ac8a2b765b30452d7638c770c1"
+    ],
+    "experiments/anet_v2/results/final_research/summary.json": [
+      "86b24720162486a25a3b969860bddb5ae8df48c2c2de8cc35b772e53fe897883",
+      "38601c67c593e11fa5214119603a5387b962eecab11c30b51d0596459ed2f770"
+    ],
+    "experiments/anet_v2/results/final_research/verify_evidence.py": [
+      "1d76bcdb82834c4a9938b4ce9c11487e94f44e1ea05aa61158d991743e70a8e4",
+      "64a97e83246ac4b685a86006d00531b8e05f906f2c87a805c26a380143b28473"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/raw/code_file_split.json": [
+      "4aafd4d7a9a0fc3eae120069aa27125651ffc9f5ca1cfcc8d0f54e58f662f2de",
+      "e03d8360a70ff6bda19685b5bab95cc822cb13106030daf7889a60e756450562"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/raw/lang50m-768/raw_runs.jsonl": [
+      "086019b33a48d24cb0ff5de127d51a288c11c710a2b7223f96589d2076d039ca",
+      "ae478d0c412b033e9c195130a2e03f8909be2f9cc948e2a64f2886b5b1aba15e"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/raw/lang50m-code-file-192/raw_runs.jsonl": [
+      "4fb4583f15e8f93ed7c5486da414d0a3334f35cb31ac5fb7a82cdd246c9cd22e",
+      "5217c60e6dafc68bbefabc2cc68d4a772cd642ff211a3e16b08512cd5e6baa07"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/raw/stage4-w3-detach_aux/config.json": [
+      "da615b99adf2b294d193e8557c9fccd555346c6758902f53a93f771431e07d45",
+      "4a41a23d9f686af849bc385e4d9f2dbe4712fd7b540e7274bd0f8ea52184aa7b"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/raw/stage4-w3-detach_aux/environment.json": [
+      "953af4b6cde476e5d274601f621a406eca3e76a0c42c95e7f4bc3a0ed2338046",
+      "d5c03c48162a2d2ef929962af55426c980a4e4a3fb20f1df55a2be852af4f3be"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/raw/stage4-w3-detach_aux/raw_runs.jsonl": [
+      "723cf6a957ac9561cdded60f3b57de7f0f4c2213230debb875162907cb207182",
+      "bac525d79c3ed6f9306f468b7987a341b0ab7d3a54f7a8610d29f3f60a74d4d7"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/raw/stage4-w3-detach_both/config.json": [
+      "4c0fe5232b796b83907f19ced94e110828824cc259e49db3f8958d5cf5d11a2b",
+      "a0c919e39ab3c2a9cb6104017638e4a2d493c5990abee2b398bd6586686ad19f"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/raw/stage4-w3-detach_both/environment.json": [
+      "17832253d6ad96d86efba30c3fb8112a582bbf391ed055080c62807473326104",
+      "53d910dc4f6071751dbd2bc9c2b9771d4a2c70c7327530ef5fe8ee89ba4730f2"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/raw/stage4-w3-detach_both/raw_runs.jsonl": [
+      "ef3242a133843d47f2451a0a8a3d9cb64341fb8586786c92be50f9bf7dcdcbf2",
+      "636cafd3356be80958223de9a9dd86ab41322935d57e08f67289028e207867c9"
+    ],
+    "experiments/anet_v2/results/routing_depth_extended/summary.json": [
+      "55dbc205f106eea4e6ea1c69ed5b075b4e832362084aad9eb7a8a0f5fea40a83",
+      "21aa0a84088b81822f19c395a6fb566e85d612d45228c57a4b25e04259b97283"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/gradient_audit.json": [
+      "98029c59f5c9e4bfb1f74ea3fd245eb88a47adaf020745717bee1a5619363fea",
+      "9db4cdc10d46b76c71eae4794ba5d7fcef1fd8c3e5a81ccd23c474aceef3c471"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/lang50m/raw_runs.jsonl": [
+      "c2c89cd8d13dd30d1947221b5be3903309f71c09589e5c5c64a9f126bf555f1c",
+      "2c4c534666ae151e56352a13d04bcf45b43784e36de9b6b2c8dffa54520d50ff"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/stage4-aux-192/config.json": [
+      "0d8ba162fe4dfac451b02da08b2b24fb174d8e1d38d87d28b68ad6b78eb86355",
+      "8183d5dfe56a220bf4f38ca80430a11d8f247be7055f9574a786e0d68d5be315"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/stage4-aux-192/environment.json": [
+      "889cfcef3d8951ea465eedb6d245386e30c7a4428833eb73493a1bcbe8be87ba",
+      "9b9c16fbcd335567d7565e5e4ce21ca25ea10ad29c16e0e56e30683ab820cbb8"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/stage4-aux-192/raw_runs.jsonl": [
+      "c4da69c65aa6d74e87c890377934213f16260bf461d0a9cd2f1fda6b7ee67cfd",
+      "5768e06b2791ccaf57a9c1d167ef659ae2d61895780aad285de9d88a98c1f81e"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/stage4-both-192/config.json": [
+      "037e18c3c30e74ba5689e306e825baf1e6ee7eea9ae3a60d5b3ff930bd117d91",
+      "b855e2844bfd92517eb807088827023848bf3cf2a2e88ab8c1bebd6800353a07"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/stage4-both-192/environment.json": [
+      "6549218676c3100c19c3e3e59c5bd094dda4f8e4e73100fded9055a13d257cf4",
+      "f6a6cfda83d0570701f3bf0778bd45fbb7c6d0552f8f0815e48370c054c4fd83"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/stage4-both-192/raw_runs.jsonl": [
+      "13b251f29df81ecc9236762d62d9636d4bdd9810bbcd03bc0beb4210d5105383",
+      "d994c3c5782eeaa970ccff8128d9a97564347a026610cbf18b8ae5d12e313ceb"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/stage4-both-72/config.json": [
+      "fe9569d446c271f81c43c4ef5fdc7f96b96a47b116b68b65d8d1dd0a880ee333",
+      "b0df55573eeb682c156ab53f12a3589f2457134dba7521bb1e8576c16debcdb5"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/stage4-both-72/environment.json": [
+      "2a3fc510826d2b9e1339d3fa07e31c1757629fa4660f9edd4205b8010d47b7bc",
+      "9a0402222e907833be463b2c3e7f37470897383aabfd0c99b3367cb6756f9f14"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/raw/stage4-both-72/raw_runs.jsonl": [
+      "9bcb67df36fca9e55e0815d5d9707d16aa6776ec8b6f177205b80171739ff3ef",
+      "2563d0ef69cbe29248b135c76d6da3f0c8e3f3a4ceb51885a9dcdce1ce4326f6"
+    ],
+    "experiments/anet_v2/results/routing_depth_followup/summary.json": [
+      "bc4a37e5f549bf57c11851f90ec7e226c4c4c2f68d6c772d9cc17c098a81c136",
+      "22cadd4790ee338efa9334e1c7e359b66cc1aa73e8ac0842df58c776b81b9fec"
+    ]
+  }
+}
