@@ -1,0 +1,178 @@
+{
+  "phase": "smoke",
+  "width": 768,
+  "ffn": 3000,
+  "windows_per_domain_train": 1024,
+  "architecture": "T",
+  "bytes_per_domain_train": 132096,
+  "params": {
+    "unique_trainable": 84123808,
+    "active_parameters_one_forward": 84123808,
+    "reference_parameters": 84123808,
+    "shared_parameter_elements": 0,
+    "storage_bytes_fp32": 336495232,
+    "dense_forward_mac_per_sequence": 11028922368,
+    "active_elements_accessed_one_task": 84122272,
+    "serial_depth": 12
+  },
+  "round": 4,
+  "schema_version": 1,
+  "seed": 2191,
+  "config": {
+    "steps": 2,
+    "warmup_updates": 2,
+    "batch": 16,
+    "seq": 128,
+    "windows_per_domain": 4,
+    "eval_batch": 2,
+    "vocab": 256,
+    "heads": 8,
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "dtype": "float32",
+    "amp": false,
+    "train_task_order": [
+      "text",
+      "code",
+      "math"
+    ],
+    "warmup_domain": "text",
+    "eval_domain_weights": {
+      "text": 0.3333333333333333,
+      "code": 0.3333333333333333,
+      "math": 0.3333333333333333
+    },
+    "serial_depth": 12,
+    "train_sampling": "uniform_complete_window_with_replacement",
+    "checkpoints": [
+      2
+    ]
+  },
+  "provenance": {
+    "source_commit": "98433df7c86d8c70b2421fd9debefd87615ca590",
+    "source_archive_sha256": "4699cdb7a2ef2612df0284fd16222f583949f65e11bbc003a215c83f061e146b",
+    "model_sha256": "196c9957a9347e6d2f53e2f5ee9a2e29e036b2f699bad96699cb80a06bab4007",
+    "trainer_sha256": "5875cf6de738b6f37deb0202644645e1e11baa89c82e6aaf6e94813c4055d039",
+    "r2_trainer_sha256": "a6f826af3bd595008ecc185a6fb1ac243d90bfaae11f9ff8b88062a87c99a054",
+    "r3_helper_sha256": "16ae5a9f0ffc4f429c98d9338b9c3a70b42ef11709ad5ce892da44a023cfac58",
+    "design_sha256": "16d319f512eaf3af21a0397190bff6c059fc14a250e195708db10eda26f7bc87",
+    "data_kind": "synthetic_smoke_only",
+    "data_files": {
+      "m1024_text.bin": "7e6d033f709982d2977001179e2efe4d1d40245357fd285fbd1b84627fdebebc",
+      "m1024_code.bin": "66ec49c061fa00618ee8958e029749a21d3788cd0311335b31af7488e82d2d3b",
+      "m1024_math.bin": "ba1e71edea6bfacff69e1ca7f628a54c08f65f53f7d19c238be16f95cd505545",
+      "eval_text.bin": "5081fda3f8c04242a0f7f5cfdbb5cc2002e17dfaec325dae916e8b73a3106150",
+      "eval_code.bin": "c07312fc3fca36a280cef9b56fe652643303d7738d68ad4b4ff3287c29e3cd4d",
+      "eval_math.bin": "7f9acdb6f2f02f0faca021a57ace08b01568b2c3feef42d20481d4b9166bbe4e"
+    }
+  },
+  "environment": {
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_compute_capability": [
+      12,
+      0
+    ],
+    "gpu_total_memory_bytes": 8518369280,
+    "python": "3.12.10",
+    "os": "Windows-11-10.0.26300-SP0",
+    "torch": "2.9.1+cu130",
+    "cuda": "13.0",
+    "cudnn": 91200,
+    "cpu_threads": 1,
+    "float32_matmul_precision": "high",
+    "cuda_matmul_allow_tf32": true,
+    "cudnn_allow_tf32": true
+  },
+  "train_starts_sha256": "594e8dcff160537afa51dd8f15cd36441ed041bf66000120dfd8abdf49bb749f",
+  "initial_weight_sha256": "5377d540f9962857043214a4afbd8dc7a556314b4ab07554eb88fe2f2dff5afe",
+  "checkpoints": {
+    "2": {
+      "evaluation": {
+        "text": [
+          8.24273220782683,
+          8.209959193878413,
+          8.19039031993264,
+          8.229163464604358
+        ],
+        "code": [
+          8.128388510504786,
+          8.100596114125358,
+          8.10457923231934,
+          8.231013309997039
+        ],
+        "math": [
+          8.204917350485719,
+          8.167739516883405,
+          8.273435238589462,
+          8.239157720411297
+        ]
+      },
+      "evaluation_mean_bpc": {
+        "domains": {
+          "text": 8.218060952595259,
+          "code": 8.14114446371928,
+          "math": 8.221312800557772
+        },
+        "macro": 8.19350607229077
+      },
+      "weight_sha256": "267636b84840967d5c27766d3ec706743708cb7dba653f045766a56e8dba09a9",
+      "weight_sha256_after_eval": "267636b84840967d5c27766d3ec706743708cb7dba653f045766a56e8dba09a9",
+      "state_dict": null,
+      "train_seen_positions": 4096
+    }
+  },
+  "warmup_loss": [
+    {
+      "step": -1,
+      "domain": "text",
+      "loss": 5.689211368560791
+    },
+    {
+      "step": 0,
+      "domain": "text",
+      "loss": 5.903762340545654
+    }
+  ],
+  "training_loss": [
+    {
+      "step": 1,
+      "domain": "text",
+      "loss": 5.70631742477417
+    },
+    {
+      "step": 2,
+      "domain": "code",
+      "loss": 5.733152389526367
+    }
+  ],
+  "warmup_seen_positions": 4096,
+  "timing_seconds": {
+    "initialize": 0.41613120000693016,
+    "warmup": 0.2876555999973789,
+    "train_to_2": 0.2829976000066381,
+    "eval_2": 0.03364999999757856
+  },
+  "memory": {
+    "initialize": {
+      "peak_allocated_bytes": 356364288,
+      "peak_reserved_bytes": 402653184
+    },
+    "warmup": {
+      "peak_allocated_bytes": 2383355904,
+      "peak_reserved_bytes": 2506096640
+    },
+    "train_to_2": {
+      "peak_allocated_bytes": 2383355904,
+      "peak_reserved_bytes": 2506096640
+    },
+    "eval_2": {
+      "peak_allocated_bytes": 1391361536,
+      "peak_reserved_bytes": 2510290944
+    }
+  },
+  "train_seconds": 0.2829976000066381,
+  "train_positions_per_second": 14473.620977364906
+}

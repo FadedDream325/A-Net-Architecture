@@ -1,0 +1,1437 @@
+{
+  "trials_per_size": 50000,
+  "seed": 20261214,
+  "rng": "PCG64",
+  "numpy_version": "2.2.6",
+  "delta": [
+    0.0,
+    0.125,
+    0.25,
+    0.5
+  ],
+  "cap": 2,
+  "four_coordinate_comparisons": [
+    {
+      "n": 8,
+      "strategies": {
+        "shared": {
+          "risk": {
+            "mean": 0.3322830453097196,
+            "se": 0.0007949527225827088
+          },
+          "difference_from_oracle": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "selection": {
+            "coordinate_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coordinate_frequencies": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "split_count_distribution": [
+              50000,
+              0,
+              0,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "fixed": {
+          "risk": {
+            "mean": 0.44202689589688465,
+            "se": 0.0009761899303098416
+          },
+          "difference_from_oracle": {
+            "mean": 0.10974385058716507,
+            "se": 0.0005627982333199928
+          },
+          "selection": {
+            "coordinate_counts": [
+              50000,
+              0,
+              50000,
+              0
+            ],
+            "coordinate_frequencies": [
+              1.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "split_count_distribution": [
+              0,
+              0,
+              50000,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "oracle": {
+          "risk": {
+            "mean": 0.3322830453097196,
+            "se": 0.0007949527225827088
+          },
+          "difference_from_oracle": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "selection": {
+            "coordinate_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coordinate_frequencies": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "split_count_distribution": [
+              50000,
+              0,
+              0,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "same_batch": {
+          "risk": {
+            "mean": 0.4447573270311747,
+            "se": 0.0010844288771743298
+          },
+          "difference_from_oracle": {
+            "mean": 0.11247428172145517,
+            "se": 0.0007317697954411296
+          },
+          "selection": {
+            "coordinate_counts": [
+              7422,
+              7914,
+              10029,
+              16974
+            ],
+            "coordinate_frequencies": [
+              0.14844,
+              0.15828,
+              0.20058,
+              0.33948
+            ],
+            "split_count_distribution": [
+              18176,
+              21309,
+              10515,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "pilot": {
+          "risk": {
+            "mean": 0.47636035728776566,
+            "se": 0.0012120834026913432
+          },
+          "difference_from_oracle": {
+            "mean": 0.14407731197804607,
+            "se": 0.000906685409185183
+          },
+          "selection": {
+            "coordinate_counts": [
+              11575,
+              11696,
+              12253,
+              14513
+            ],
+            "coordinate_frequencies": [
+              0.2315,
+              0.23392,
+              0.24506,
+              0.29026
+            ],
+            "split_count_distribution": [
+              14506,
+              20951,
+              14543,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "crossfit": {
+          "risk": {
+            "mean": 0.36584642227763087,
+            "se": 0.0009357008628292044
+          },
+          "difference_from_oracle": {
+            "mean": 0.033563376967911195,
+            "se": 0.0004908257313764367
+          },
+          "selection": {
+            "coordinate_counts": [
+              14100,
+              14340,
+              16095,
+              21986
+            ],
+            "coordinate_frequencies": [
+              0.282,
+              0.2868,
+              0.3219,
+              0.43972
+            ],
+            "split_count_distribution": [
+              9164,
+              19682,
+              16822,
+              4133,
+              199
+            ],
+            "over_cap_count": 4332,
+            "over_cap_frequency": 0.08664
+          },
+          "fold_selection": {
+            "fit_first_half": {
+              "coordinate_counts": [
+                7674,
+                7782,
+                8787,
+                12519
+              ],
+              "coordinate_frequencies": [
+                0.15348,
+                0.15564,
+                0.17574,
+                0.25038
+              ],
+              "split_count_distribution": [
+                21435,
+                20368,
+                8197,
+                0,
+                0
+              ],
+              "over_cap_count": 0,
+              "over_cap_frequency": 0.0
+            },
+            "fit_second_half": {
+              "coordinate_counts": [
+                7626,
+                7800,
+                8909,
+                12614
+              ],
+              "coordinate_frequencies": [
+                0.15252,
+                0.156,
+                0.17818,
+                0.25228
+              ],
+              "split_count_distribution": [
+                21320,
+                20411,
+                8269,
+                0,
+                0
+              ],
+              "over_cap_count": 0,
+              "over_cap_frequency": 0.0
+            }
+          }
+        }
+      },
+      "same_minus_pilot": {
+        "mean": -0.03160303025659091,
+        "se": 0.0009905372582439832,
+        "interval_3se": [
+          -0.034574642031322864,
+          -0.02863141848185896
+        ]
+      },
+      "validations": {
+        "shared_risk": {
+          "theory": 0.33203125,
+          "se": 0.0007949527225827088,
+          "absolute_z": 0.3167424962097479,
+          "passed": true
+        },
+        "fixed_risk": {
+          "theory": 0.44140625,
+          "se": 0.0009761899303098416,
+          "absolute_z": 0.6357839572137981,
+          "passed": true
+        },
+        "fixed_minus_shared": {
+          "theory": 0.109375,
+          "se": 0.0005627982333199928,
+          "absolute_z": 0.6553868959203918,
+          "passed": true
+        },
+        "oracle_risk": {
+          "theory": 0.33203125,
+          "se": 0.0007949527225827088,
+          "absolute_z": 0.3167424962097479,
+          "passed": true
+        },
+        "oracle_minus_shared": {
+          "theory": 0.0,
+          "se": 0.0,
+          "absolute_z": null,
+          "passed": true
+        }
+      }
+    },
+    {
+      "n": 32,
+      "strategies": {
+        "shared": {
+          "risk": {
+            "mean": 0.14438842899887747,
+            "se": 0.00019723070916640467
+          },
+          "difference_from_oracle": {
+            "mean": 0.046983234362147096,
+            "se": 9.822557972018694e-05
+          },
+          "selection": {
+            "coordinate_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coordinate_frequencies": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "split_count_distribution": [
+              50000,
+              0,
+              0,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "fixed": {
+          "risk": {
+            "mean": 0.15998543467434226,
+            "se": 0.00024310581771594937
+          },
+          "difference_from_oracle": {
+            "mean": 0.06258024003761183,
+            "se": 0.00017210788226323917
+          },
+          "selection": {
+            "coordinate_counts": [
+              50000,
+              0,
+              50000,
+              0
+            ],
+            "coordinate_frequencies": [
+              1.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "split_count_distribution": [
+              0,
+              0,
+              50000,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "oracle": {
+          "risk": {
+            "mean": 0.0974051946367304,
+            "se": 0.00022029463938209968
+          },
+          "difference_from_oracle": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "selection": {
+            "coordinate_counts": [
+              0,
+              0,
+              0,
+              50000
+            ],
+            "coordinate_frequencies": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "split_count_distribution": [
+              0,
+              50000,
+              0,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "same_batch": {
+          "risk": {
+            "mean": 0.12657489387300688,
+            "se": 0.00028525139732744404
+          },
+          "difference_from_oracle": {
+            "mean": 0.029169699236276474,
+            "se": 0.00018691563466963391
+          },
+          "selection": {
+            "coordinate_counts": [
+              6266,
+              8786,
+              15852,
+              35330
+            ],
+            "coordinate_frequencies": [
+              0.12532,
+              0.17572,
+              0.31704,
+              0.7066
+            ],
+            "split_count_distribution": [
+              6005,
+              21756,
+              22239,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "pilot": {
+          "risk": {
+            "mean": 0.15717419039341082,
+            "se": 0.00031944215809795034
+          },
+          "difference_from_oracle": {
+            "mean": 0.059768995756680404,
+            "se": 0.0002550996862701231
+          },
+          "selection": {
+            "coordinate_counts": [
+              10982,
+              11983,
+              13918,
+              21862
+            ],
+            "coordinate_frequencies": [
+              0.21964,
+              0.23966,
+              0.27836,
+              0.43724
+            ],
+            "split_count_distribution": [
+              10346,
+              20563,
+              19091,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "crossfit": {
+          "risk": {
+            "mean": 0.12982622879332778,
+            "se": 0.00025006756603100004
+          },
+          "difference_from_oracle": {
+            "mean": 0.03242103415659739,
+            "se": 0.0001572172065275669
+          },
+          "selection": {
+            "coordinate_counts": [
+              13085,
+              15281,
+              21239,
+              37218
+            ],
+            "coordinate_frequencies": [
+              0.2617,
+              0.30562,
+              0.42478,
+              0.74436
+            ],
+            "split_count_distribution": [
+              3211,
+              15383,
+              23193,
+              7798,
+              415
+            ],
+            "over_cap_count": 8213,
+            "over_cap_frequency": 0.16426
+          },
+          "fold_selection": {
+            "fit_first_half": {
+              "coordinate_counts": [
+                7093,
+                8278,
+                12112,
+                24584
+              ],
+              "coordinate_frequencies": [
+                0.14186,
+                0.16556,
+                0.24224,
+                0.49168
+              ],
+              "split_count_distribution": [
+                12732,
+                22469,
+                14799,
+                0,
+                0
+              ],
+              "over_cap_count": 0,
+              "over_cap_frequency": 0.0
+            },
+            "fit_second_half": {
+              "coordinate_counts": [
+                7038,
+                8371,
+                11970,
+                24685
+              ],
+              "coordinate_frequencies": [
+                0.14076,
+                0.16742,
+                0.2394,
+                0.4937
+              ],
+              "split_count_distribution": [
+                12754,
+                22428,
+                14818,
+                0,
+                0
+              ],
+              "over_cap_count": 0,
+              "over_cap_frequency": 0.0
+            }
+          }
+        }
+      },
+      "same_minus_pilot": {
+        "mean": -0.030599296520403937,
+        "se": 0.00027422330241886266,
+        "interval_3se": [
+          -0.03142196642766053,
+          -0.02977662661314735
+        ]
+      },
+      "validations": {
+        "shared_risk": {
+          "theory": 0.14453125,
+          "se": 0.00019723070916640467,
+          "absolute_z": 0.7241316614748621,
+          "passed": true
+        },
+        "fixed_risk": {
+          "theory": 0.16015625,
+          "se": 0.00024310581771594937,
+          "absolute_z": 0.702637753644079,
+          "passed": true
+        },
+        "fixed_minus_shared": {
+          "theory": 0.015625,
+          "se": 0.00014147395398292023,
+          "absolute_z": 0.19787617258962825,
+          "passed": true
+        },
+        "oracle_risk": {
+          "theory": 0.09765625,
+          "se": 0.00022029463938209968,
+          "absolute_z": 1.1396344639786764,
+          "passed": true
+        },
+        "oracle_minus_shared": {
+          "theory": -0.046875,
+          "se": 9.822557972018694e-05,
+          "absolute_z": 1.1018958855261594,
+          "passed": true
+        }
+      }
+    },
+    {
+      "n": 128,
+      "strategies": {
+        "shared": {
+          "risk": {
+            "mean": 0.09763344093031424,
+            "se": 4.961126134139009e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.07028301729626925,
+            "se": 3.488151130780602e-05
+          },
+          "selection": {
+            "coordinate_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coordinate_frequencies": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "split_count_distribution": [
+              50000,
+              0,
+              0,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "fixed": {
+          "risk": {
+            "mean": 0.08981421096616077,
+            "se": 6.0651801935691036e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.06246378733211577,
+            "se": 3.477296668480262e-05
+          },
+          "selection": {
+            "coordinate_counts": [
+              50000,
+              0,
+              50000,
+              0
+            ],
+            "coordinate_frequencies": [
+              1.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "split_count_distribution": [
+              0,
+              0,
+              50000,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "oracle": {
+          "risk": {
+            "mean": 0.027350423634045,
+            "se": 6.0752936028306205e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "selection": {
+            "coordinate_counts": [
+              0,
+              0,
+              50000,
+              50000
+            ],
+            "coordinate_frequencies": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "split_count_distribution": [
+              0,
+              0,
+              50000,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "same_batch": {
+          "risk": {
+            "mean": 0.033620618875231066,
+            "se": 7.822262668241971e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.0062701952411860625,
+            "se": 4.966036798430192e-05
+          },
+          "selection": {
+            "coordinate_counts": [
+              2840,
+              8933,
+              30998,
+              49384
+            ],
+            "coordinate_frequencies": [
+              0.0568,
+              0.17866,
+              0.61996,
+              0.98768
+            ],
+            "split_count_distribution": [
+              47,
+              7751,
+              42202,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "pilot": {
+          "risk": {
+            "mean": 0.05592609123077312,
+            "se": 0.0001352816567511777
+          },
+          "difference_from_oracle": {
+            "mean": 0.028575667596728114,
+            "se": 0.0001232192116316057
+          },
+          "selection": {
+            "coordinate_counts": [
+              8775,
+              11638,
+              19753,
+              38340
+            ],
+            "coordinate_frequencies": [
+              0.1755,
+              0.23276,
+              0.39506,
+              0.7668
+            ],
+            "split_count_distribution": [
+              2844,
+              15806,
+              31350,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "crossfit": {
+          "risk": {
+            "mean": 0.04108023603492626,
+            "se": 9.451823518990948e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.013729812400881265,
+            "se": 7.157906353811504e-05
+          },
+          "selection": {
+            "coordinate_counts": [
+              9237,
+              16544,
+              34544,
+              49528
+            ],
+            "coordinate_frequencies": [
+              0.18474,
+              0.33088,
+              0.69088,
+              0.99056
+            ],
+            "split_count_distribution": [
+              32,
+              4887,
+              30694,
+              13970,
+              417
+            ],
+            "over_cap_count": 14387,
+            "over_cap_frequency": 0.28774
+          },
+          "fold_selection": {
+            "fit_first_half": {
+              "coordinate_counts": [
+                4893,
+                9025,
+                22085,
+                45184
+              ],
+              "coordinate_frequencies": [
+                0.09786,
+                0.1805,
+                0.4417,
+                0.90368
+              ],
+              "split_count_distribution": [
+                1246,
+                16321,
+                32433,
+                0,
+                0
+              ],
+              "over_cap_count": 0,
+              "over_cap_frequency": 0.0
+            },
+            "fit_second_half": {
+              "coordinate_counts": [
+                4807,
+                9104,
+                22357,
+                45170
+              ],
+              "coordinate_frequencies": [
+                0.09614,
+                0.18208,
+                0.44714,
+                0.9034
+              ],
+              "split_count_distribution": [
+                1246,
+                16070,
+                32684,
+                0,
+                0
+              ],
+              "over_cap_count": 0,
+              "over_cap_frequency": 0.0
+            }
+          }
+        }
+      },
+      "same_minus_pilot": {
+        "mean": -0.022305472355542047,
+        "se": 0.00012615826414039512,
+        "interval_3se": [
+          -0.02268394714796323,
+          -0.021926997563120863
+        ]
+      },
+      "validations": {
+        "shared_risk": {
+          "theory": 0.09765625,
+          "se": 4.961126134139009e-05,
+          "absolute_z": 0.4597558914860015,
+          "passed": true
+        },
+        "fixed_risk": {
+          "theory": 0.08984375,
+          "se": 6.0651801935691036e-05,
+          "absolute_z": 0.4870264839048349,
+          "passed": true
+        },
+        "fixed_minus_shared": {
+          "theory": -0.0078125,
+          "se": 3.4842732315147456e-05,
+          "absolute_z": 0.1931525947105616,
+          "passed": true
+        },
+        "oracle_risk": {
+          "theory": 0.02734375,
+          "se": 6.0752936028306205e-05,
+          "absolute_z": 0.1098487493985449,
+          "passed": true
+        },
+        "oracle_minus_shared": {
+          "theory": -0.0703125,
+          "se": 3.488151130780602e-05,
+          "absolute_z": 0.8452243789148475,
+          "passed": true
+        }
+      }
+    },
+    {
+      "n": 512,
+      "strategies": {
+        "shared": {
+          "risk": {
+            "mean": 0.08593217563990778,
+            "se": 1.2365469197618157e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.07617133667360441,
+            "se": 8.770276711045354e-06
+          },
+          "selection": {
+            "coordinate_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coordinate_frequencies": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "split_count_distribution": [
+              50000,
+              0,
+              0,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "fixed": {
+          "risk": {
+            "mean": 0.07226155818069693,
+            "se": 1.5203672784229152e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.06250071921439357,
+            "se": 8.760119775253935e-06
+          },
+          "selection": {
+            "coordinate_counts": [
+              50000,
+              0,
+              50000,
+              0
+            ],
+            "coordinate_frequencies": [
+              1.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "split_count_distribution": [
+              0,
+              0,
+              50000,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "oracle": {
+          "risk": {
+            "mean": 0.009760838966303356,
+            "se": 1.517133969598595e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "selection": {
+            "coordinate_counts": [
+              0,
+              0,
+              50000,
+              50000
+            ],
+            "coordinate_frequencies": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "split_count_distribution": [
+              0,
+              0,
+              50000,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "same_batch": {
+          "risk": {
+            "mean": 0.010762899708514679,
+            "se": 2.2584998183811014e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.0010020607422113255,
+            "se": 1.562544385090443e-05
+          },
+          "selection": {
+            "coordinate_counts": [
+              124,
+              4024,
+              45795,
+              50000
+            ],
+            "coordinate_frequencies": [
+              0.00248,
+              0.08048,
+              0.9159,
+              1.0
+            ],
+            "split_count_distribution": [
+              0,
+              57,
+              49943,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "pilot": {
+          "risk": {
+            "mean": 0.01680399435070126,
+            "se": 4.2705596619014086e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.007043155384397905,
+            "se": 3.967024401269335e-05
+          },
+          "selection": {
+            "coordinate_counts": [
+              3650,
+              9758,
+              32996,
+              49497
+            ],
+            "coordinate_frequencies": [
+              0.073,
+              0.19516,
+              0.65992,
+              0.98994
+            ],
+            "split_count_distribution": [
+              9,
+              4081,
+              45910,
+              0,
+              0
+            ],
+            "over_cap_count": 0,
+            "over_cap_frequency": 0.0
+          }
+        },
+        "crossfit": {
+          "risk": {
+            "mean": 0.011935129377554915,
+            "se": 2.3746149684969544e-05
+          },
+          "difference_from_oracle": {
+            "mean": 0.002174290411251563,
+            "se": 1.697362666875594e-05
+          },
+          "selection": {
+            "coordinate_counts": [
+              2105,
+              13196,
+              48018,
+              50000
+            ],
+            "coordinate_frequencies": [
+              0.0421,
+              0.26392,
+              0.96036,
+              1.0
+            ],
+            "split_count_distribution": [
+              0,
+              62,
+              36559,
+              13377,
+              2
+            ],
+            "over_cap_count": 13379,
+            "over_cap_frequency": 0.26758
+          },
+          "fold_selection": {
+            "fit_first_half": {
+              "coordinate_counts": [
+                1037,
+                7054,
+                40256,
+                49981
+              ],
+              "coordinate_frequencies": [
+                0.02074,
+                0.14108,
+                0.80512,
+                0.99962
+              ],
+              "split_count_distribution": [
+                0,
+                1672,
+                48328,
+                0,
+                0
+              ],
+              "over_cap_count": 0,
+              "over_cap_frequency": 0.0
+            },
+            "fit_second_half": {
+              "coordinate_counts": [
+                1092,
+                7169,
+                40151,
+                49977
+              ],
+              "coordinate_frequencies": [
+                0.02184,
+                0.14338,
+                0.80302,
+                0.99954
+              ],
+              "split_count_distribution": [
+                0,
+                1611,
+                48389,
+                0,
+                0
+              ],
+              "over_cap_count": 0,
+              "over_cap_frequency": 0.0
+            }
+          }
+        }
+      },
+      "same_minus_pilot": {
+        "mean": -0.0060410946421865785,
+        "se": 4.050269710410486e-05,
+        "interval_3se": [
+          -0.006162602733498893,
+          -0.005919586550874264
+        ]
+      },
+      "validations": {
+        "shared_risk": {
+          "theory": 0.0859375,
+          "se": 1.2365469197618157e-05,
+          "absolute_z": 0.4305829408597376,
+          "passed": true
+        },
+        "fixed_risk": {
+          "theory": 0.072265625,
+          "se": 1.5203672784229152e-05,
+          "absolute_z": 0.2674892679409268,
+          "passed": true
+        },
+        "fixed_minus_shared": {
+          "theory": -0.013671875,
+          "se": 8.78120687619947e-06,
+          "absolute_z": 0.14320819528279585,
+          "passed": true
+        },
+        "oracle_risk": {
+          "theory": 0.009765625,
+          "se": 1.517133969598595e-05,
+          "absolute_z": 0.3154654626783162,
+          "passed": true
+        },
+        "oracle_minus_shared": {
+          "theory": -0.076171875,
+          "se": 8.770276711045354e-06,
+          "absolute_z": 0.0613807766073691,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "one_coordinate_zero_difference": [
+    {
+      "n": 8,
+      "strategies": {
+        "same_batch": {
+          "excess_risk": {
+            "mean": 0.03631466895085331,
+            "se": 0.00041998697230460907
+          },
+          "split_probability": {
+            "mean": 0.15914,
+            "se": 0.0016359531579035803
+          },
+          "split_count": 7957
+        },
+        "independent_pilot": {
+          "excess_risk": {
+            "mean": 0.010167846316177783,
+            "se": 0.00018959885212810077
+          },
+          "split_probability": {
+            "mean": 0.15894,
+            "se": 0.0016351192617971347
+          },
+          "split_count": 7947
+        }
+      },
+      "same_minus_pilot": {
+        "mean": 0.026146822634675524,
+        "se": 0.0004032451136346962
+      },
+      "validations": {
+        "same_batch_excess": {
+          "theory": 0.03577541902942999,
+          "se": 0.00041998697230460907,
+          "absolute_z": 1.2839682108810981,
+          "passed": true
+        },
+        "same_batch_split_probability": {
+          "theory": 0.1572992070502851,
+          "se": 0.0016282270511917963,
+          "absolute_z": 1.1305505263332358,
+          "passed": true
+        },
+        "independent_pilot_excess": {
+          "theory": 0.009831200440642819,
+          "se": 0.00018959885212810077,
+          "absolute_z": 1.7755691648782357,
+          "passed": true
+        },
+        "independent_pilot_split_probability": {
+          "theory": 0.1572992070502851,
+          "se": 0.0016282270511917963,
+          "absolute_z": 1.007717534550171,
+          "passed": true
+        },
+        "same_minus_pilot": {
+          "theory": 0.02594421858878717,
+          "se": 0.0004032451136346962,
+          "absolute_z": 0.502433976352892,
+          "passed": true
+        }
+      }
+    },
+    {
+      "n": 32,
+      "strategies": {
+        "same_batch": {
+          "excess_risk": {
+            "mean": 0.008856259575562606,
+            "se": 0.00010294022875768008
+          },
+          "split_probability": {
+            "mean": 0.15686,
+            "se": 0.0016263922377563848
+          },
+          "split_count": 7843
+        },
+        "independent_pilot": {
+          "excess_risk": {
+            "mean": 0.002450744792324864,
+            "se": 4.6257248445570406e-05
+          },
+          "split_probability": {
+            "mean": 0.15948,
+            "se": 0.0016373686852765416
+          },
+          "split_count": 7974
+        }
+      },
+      "same_minus_pilot": {
+        "mean": 0.006405514783237743,
+        "se": 9.901727331648081e-05
+      },
+      "validations": {
+        "same_batch_excess": {
+          "theory": 0.008943854757357497,
+          "se": 0.00010294022875768008,
+          "absolute_z": 0.8509324571357703,
+          "passed": true
+        },
+        "same_batch_split_probability": {
+          "theory": 0.1572992070502851,
+          "se": 0.0016282270511917963,
+          "absolute_z": 0.2697455799936653,
+          "passed": true
+        },
+        "independent_pilot_excess": {
+          "theory": 0.0024578001101607048,
+          "se": 4.6257248445570406e-05,
+          "absolute_z": 0.15252350870247952,
+          "passed": true
+        },
+        "independent_pilot_split_probability": {
+          "theory": 0.1572992070502851,
+          "se": 0.0016282270511917963,
+          "absolute_z": 1.3393666123644443,
+          "passed": true
+        },
+        "same_minus_pilot": {
+          "theory": 0.0064860546471967925,
+          "se": 9.901727331648081e-05,
+          "absolute_z": 0.8133920604097673,
+          "passed": true
+        }
+      }
+    },
+    {
+      "n": 128,
+      "strategies": {
+        "same_batch": {
+          "excess_risk": {
+            "mean": 0.0022218159720096575,
+            "se": 2.5940310903986318e-05
+          },
+          "split_probability": {
+            "mean": 0.1564,
+            "se": 0.0016244486993043311
+          },
+          "split_count": 7820
+        },
+        "independent_pilot": {
+          "excess_risk": {
+            "mean": 0.0006258405352390741,
+            "se": 1.1639820572730138e-05
+          },
+          "split_probability": {
+            "mean": 0.15796,
+            "se": 0.0016310199178794385
+          },
+          "split_count": 7898
+        }
+      },
+      "same_minus_pilot": {
+        "mean": 0.0015959754367705832,
+        "se": 2.4949818258983e-05
+      },
+      "validations": {
+        "same_batch_excess": {
+          "theory": 0.0022359636893393743,
+          "se": 2.5940310903986318e-05,
+          "absolute_z": 0.5453950564464021,
+          "passed": true
+        },
+        "same_batch_split_probability": {
+          "theory": 0.1572992070502851,
+          "se": 0.0016282270511917963,
+          "absolute_z": 0.552261461094699,
+          "passed": true
+        },
+        "independent_pilot_excess": {
+          "theory": 0.0006144500275401762,
+          "se": 1.1639820572730138e-05,
+          "absolute_z": 0.9785810380603012,
+          "passed": true
+        },
+        "independent_pilot_split_probability": {
+          "theory": 0.1572992070502851,
+          "se": 0.0016282270511917963,
+          "absolute_z": 0.40583587481316546,
+          "passed": true
+        },
+        "same_minus_pilot": {
+          "theory": 0.0016215136617991981,
+          "se": 2.4949818258983e-05,
+          "absolute_z": 1.0235836094485422,
+          "passed": true
+        }
+      }
+    },
+    {
+      "n": 512,
+      "strategies": {
+        "same_batch": {
+          "excess_risk": {
+            "mean": 0.0005669406996695876,
+            "se": 6.570491819835007e-06
+          },
+          "split_probability": {
+            "mean": 0.15936,
+            "se": 0.0016368693884448744
+          },
+          "split_count": 7968
+        },
+        "independent_pilot": {
+          "excess_risk": {
+            "mean": 0.00015195784434500652,
+            "se": 2.9022362370097413e-06
+          },
+          "split_probability": {
+            "mean": 0.15622,
+            "se": 0.0016236868414750377
+          },
+          "split_count": 7811
+        }
+      },
+      "same_minus_pilot": {
+        "mean": 0.00041498285532458106,
+        "se": 6.311843408927987e-06
+      },
+      "validations": {
+        "same_batch_excess": {
+          "theory": 0.0005589909223348436,
+          "se": 6.570491819835007e-06,
+          "absolute_z": 1.2099211980974145,
+          "passed": true
+        },
+        "same_batch_split_probability": {
+          "theory": 0.1572992070502851,
+          "se": 0.0016282270511917963,
+          "absolute_z": 1.265666817294602,
+          "passed": true
+        },
+        "independent_pilot_excess": {
+          "theory": 0.00015361250688504405,
+          "se": 2.9022362370097413e-06,
+          "absolute_z": 0.5701336503683025,
+          "passed": true
+        },
+        "independent_pilot_split_probability": {
+          "theory": 0.1572992070502851,
+          "se": 0.0016282270511917963,
+          "absolute_z": 0.6628111536994624,
+          "passed": true
+        },
+        "same_minus_pilot": {
+          "theory": 0.00040537841544979953,
+          "se": 6.311843408927987e-06,
+          "absolute_z": 1.521653699646007,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "same_batch_pilot_reversal": false,
+  "strict_budget_passed": true,
+  "numerical_checks_passed": true,
+  "finite_results": true
+}

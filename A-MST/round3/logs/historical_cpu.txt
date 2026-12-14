@@ -1,0 +1,16 @@
+<local-path>/round3/.verify-env/Lib/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+Traceback (most recent call last):
+  File "<local-path>/round3/prepare_data.py", line 361, in <module>
+    main()
+    ~~~~^^
+  File "<local-path>/round3/prepare_data.py", line 353, in main
+    publish(ROOT / "round3/data", generate(), args.verify)
+                                  ~~~~~~~~^^
+  File "<local-path>/round3/prepare_data.py", line 301, in generate
+    old, offsets, sources, validation, history = rebuild_old(archive, train, r2)
+                                                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "<local-path>/round3/prepare_data.py", line 229, in rebuild_old
+    if train_tensor.numpy().tobytes() != train[domain]:
+       ~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Numpy is not available

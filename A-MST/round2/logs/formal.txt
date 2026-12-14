@@ -1,0 +1,40 @@
+Training formal seed=2041 shared=8
+Saved s2041_d8.json BPC=2.948537
+Training formal seed=2041 shared=10
+Saved s2041_d10.json BPC=2.967159
+Training formal seed=2042 shared=10
+Saved s2042_d10.json BPC=2.964207
+Training formal seed=2042 shared=8
+Saved s2042_d8.json BPC=2.976636
+Training formal seed=2043 shared=8
+Saved s2043_d8.json BPC=3.021649
+Training formal seed=2043 shared=10
+Saved s2043_d10.json BPC=2.987742
+Training formal seed=2044 shared=10
+Saved s2044_d10.json BPC=2.984191
+Training formal seed=2044 shared=8
+Saved s2044_d8.json BPC=2.961980
+Training formal seed=2045 shared=8
+Saved s2045_d8.json BPC=2.938132
+Training formal seed=2045 shared=10
+Saved s2045_d10.json BPC=2.905874
+Training formal seed=2046 shared=10
+Saved s2046_d10.json BPC=2.959104
+Training formal seed=2046 shared=8
+Saved s2046_d8.json BPC=2.968134
+Training formal seed=2047 shared=8
+Saved s2047_d8.json BPC=2.961891
+Training formal seed=2047 shared=10
+Saved s2047_d10.json BPC=2.959167
+Training formal seed=2048 shared=10
+Saved s2048_d10.json BPC=2.910101
+Training formal seed=2048 shared=8
+Saved s2048_d8.json BPC=2.939941
+Training formal seed=2049 shared=8
+Saved s2049_d8.json BPC=2.982581
+Training formal seed=2049 shared=10
+Saved s2049_d10.json BPC=2.926724
+Training formal seed=2050 shared=10
+Saved s2050_d10.json BPC=2.944762
+Training formal seed=2050 shared=8
+Saved s2050_d8.json BPC=2.999853

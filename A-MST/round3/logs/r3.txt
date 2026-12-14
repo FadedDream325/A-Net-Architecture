@@ -1,0 +1,40 @@
+Training formal seed=2071 shared=8
+Saved s2071_d8.json old=2.414931 new=2.975099 train=58.78s
+Training formal seed=2071 shared=10
+Saved s2071_d10.json old=2.394816 new=2.965728 train=60.87s
+Training formal seed=2072 shared=10
+Saved s2072_d10.json old=2.425213 new=2.982263 train=60.00s
+Training formal seed=2072 shared=8
+Saved s2072_d8.json old=2.432766 new=3.042119 train=59.20s
+Training formal seed=2073 shared=8
+Saved s2073_d8.json old=2.430918 new=2.981981 train=61.16s
+Training formal seed=2073 shared=10
+Saved s2073_d10.json old=2.377786 new=2.910967 train=59.20s
+Training formal seed=2074 shared=10
+Saved s2074_d10.json old=2.460433 new=2.989339 train=59.90s
+Training formal seed=2074 shared=8
+Saved s2074_d8.json old=2.426839 new=2.950847 train=57.88s
+Training formal seed=2075 shared=8
+Saved s2075_d8.json old=2.397846 new=2.949786 train=56.80s
+Training formal seed=2075 shared=10
+Saved s2075_d10.json old=2.431310 new=2.963984 train=55.47s
+Training formal seed=2076 shared=10
+Saved s2076_d10.json old=2.399287 new=2.918762 train=57.24s
+Training formal seed=2076 shared=8
+Saved s2076_d8.json old=2.422318 new=2.968397 train=58.30s
+Training formal seed=2077 shared=8
+Saved s2077_d8.json old=2.419741 new=3.005329 train=58.36s
+Training formal seed=2077 shared=10
+Saved s2077_d10.json old=2.402778 new=2.991253 train=58.24s
+Training formal seed=2078 shared=10
+Saved s2078_d10.json old=2.342483 new=2.952072 train=57.71s
+Training formal seed=2078 shared=8
+Saved s2078_d8.json old=2.442089 new=3.013826 train=59.97s
+Training formal seed=2079 shared=8
+Saved s2079_d8.json old=2.419575 new=2.975911 train=62.24s
+Training formal seed=2079 shared=10
+Saved s2079_d10.json old=2.392152 new=2.943312 train=57.78s
+Training formal seed=2080 shared=10
+Saved s2080_d10.json old=2.402901 new=2.912767 train=59.12s
+Training formal seed=2080 shared=8
+Saved s2080_d8.json old=2.407648 new=2.940270 train=58.57s

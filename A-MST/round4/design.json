@@ -1,0 +1,809 @@
+{
+  "schema_version": 1,
+  "seeds": [
+    2091,
+    2092,
+    2093
+  ],
+  "fit_widths": [
+    256,
+    384,
+    512
+  ],
+  "holdout_width": 768,
+  "windows_per_domain": [
+    1024,
+    2048,
+    3072
+  ],
+  "active_match_relative_tolerance": 0.01,
+  "equal_storage_control": {
+    "target": {
+      "width": 512,
+      "architecture": "a8",
+      "windows_per_domain_train": 3072
+    },
+    "signed_relative_error": -0.002149509703883612
+  },
+  "parameter_count_convention": "pinned model.parameter_counts; active_elements_accessed_one_task also excludes the two unused Transformer task-embedding rows",
+  "mac_convention": "dense forward multiply-accumulates per sequence; includes QKV/O projections, dense attention QK/AV, two FFN projections, and vocabulary projection",
+  "config": {
+    "steps": 900,
+    "warmup_updates": 2,
+    "batch": 16,
+    "seq": 128,
+    "windows_per_domain": 160,
+    "eval_batch": 8,
+    "vocab": 256,
+    "heads": 8,
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "dtype": "float32",
+    "amp": false,
+    "train_task_order": [
+      "text",
+      "code",
+      "math"
+    ],
+    "warmup_domain": "text",
+    "eval_domain_weights": {
+      "text": 0.3333333333333333,
+      "code": 0.3333333333333333,
+      "math": 0.3333333333333333
+    },
+    "serial_depth": 12,
+    "train_sampling": "uniform_complete_window_with_replacement",
+    "checkpoints": [
+      225,
+      450,
+      900
+    ]
+  },
+  "source": {
+    "source_commit": "98433df7c86d8c70b2421fd9debefd87615ca590",
+    "source_archive_sha256": "4699cdb7a2ef2612df0284fd16222f583949f65e11bbc003a215c83f061e146b",
+    "model_sha256": "196c9957a9347e6d2f53e2f5ee9a2e29e036b2f699bad96699cb80a06bab4007"
+  },
+  "cells": [
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a12",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 9592800,
+        "active_parameters_one_forward": 9461216,
+        "reference_parameters": 18922176,
+        "shared_parameter_elements": 9329376,
+        "storage_bytes_fp32": 38371200,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461216,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a10",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 11147696,
+        "active_parameters_one_forward": 9461216,
+        "reference_parameters": 18922176,
+        "shared_parameter_elements": 7774480,
+        "storage_bytes_fp32": 44590784,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461216,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a8",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 12702592,
+        "active_parameters_one_forward": 9461216,
+        "reference_parameters": 18922176,
+        "shared_parameter_elements": 6219584,
+        "storage_bytes_fp32": 50810368,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461216,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a6",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 14257488,
+        "active_parameters_one_forward": 9461216,
+        "reference_parameters": 18922176,
+        "shared_parameter_elements": 4664688,
+        "storage_bytes_fp32": 57029952,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461216,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 3072,
+      "architecture": "T",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 9461984,
+        "active_parameters_one_forward": 9461984,
+        "reference_parameters": 9461984,
+        "shared_parameter_elements": 0,
+        "storage_bytes_fp32": 37847936,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461472,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 3072,
+      "architecture": "a12",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 21356112,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 20961360,
+        "storage_bytes_fp32": 85424448,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 3072,
+      "architecture": "a10",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 24849672,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 17467800,
+        "storage_bytes_fp32": 99398688,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 3072,
+      "architecture": "a8",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 28343232,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 13974240,
+        "storage_bytes_fp32": 113372928,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 3072,
+      "architecture": "a6",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 31836792,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 10480680,
+        "storage_bytes_fp32": 127347168,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 3072,
+      "architecture": "T",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 21160144,
+        "active_parameters_one_forward": 21160144,
+        "reference_parameters": 21160144,
+        "shared_parameter_elements": 0,
+        "storage_bytes_fp32": 84640576,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21159376,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a12",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 37764288,
+        "active_parameters_one_forward": 37501632,
+        "reference_parameters": 75002496,
+        "shared_parameter_elements": 37238208,
+        "storage_bytes_fp32": 151057152,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37501632,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a10",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 43970656,
+        "active_parameters_one_forward": 37501632,
+        "reference_parameters": 75002496,
+        "shared_parameter_elements": 31031840,
+        "storage_bytes_fp32": 175882624,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37501632,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a8",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 50177024,
+        "active_parameters_one_forward": 37501632,
+        "reference_parameters": 75002496,
+        "shared_parameter_elements": 24825472,
+        "storage_bytes_fp32": 200708096,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37501632,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a6",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 56383392,
+        "active_parameters_one_forward": 37501632,
+        "reference_parameters": 75002496,
+        "shared_parameter_elements": 18619104,
+        "storage_bytes_fp32": 225533568,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37501632,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 3072,
+      "architecture": "T",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 37503168,
+        "active_parameters_one_forward": 37503168,
+        "reference_parameters": 37503168,
+        "shared_parameter_elements": 0,
+        "storage_bytes_fp32": 150012672,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37502144,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 1024,
+      "architecture": "a12",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 37764288,
+        "active_parameters_one_forward": 37501632,
+        "reference_parameters": 75002496,
+        "shared_parameter_elements": 37238208,
+        "storage_bytes_fp32": 151057152,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37501632,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 1024,
+      "architecture": "a10",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 43970656,
+        "active_parameters_one_forward": 37501632,
+        "reference_parameters": 75002496,
+        "shared_parameter_elements": 31031840,
+        "storage_bytes_fp32": 175882624,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37501632,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 1024,
+      "architecture": "a8",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 50177024,
+        "active_parameters_one_forward": 37501632,
+        "reference_parameters": 75002496,
+        "shared_parameter_elements": 24825472,
+        "storage_bytes_fp32": 200708096,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37501632,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 1024,
+      "architecture": "a6",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 56383392,
+        "active_parameters_one_forward": 37501632,
+        "reference_parameters": 75002496,
+        "shared_parameter_elements": 18619104,
+        "storage_bytes_fp32": 225533568,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37501632,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 512,
+      "ffn": 2000,
+      "windows_per_domain_train": 1024,
+      "architecture": "T",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 37503168,
+        "active_parameters_one_forward": 37503168,
+        "reference_parameters": 37503168,
+        "shared_parameter_elements": 0,
+        "storage_bytes_fp32": 150012672,
+        "dense_forward_mac_per_sequence": 4974444544,
+        "active_elements_accessed_one_task": 37502144,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 1024,
+      "architecture": "a12",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 21356112,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 20961360,
+        "storage_bytes_fp32": 85424448,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 1024,
+      "architecture": "a10",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 24849672,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 17467800,
+        "storage_bytes_fp32": 99398688,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 1024,
+      "architecture": "a8",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 28343232,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 13974240,
+        "storage_bytes_fp32": 113372928,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 1024,
+      "architecture": "a6",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 31836792,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 10480680,
+        "storage_bytes_fp32": 127347168,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 1024,
+      "architecture": "T",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 21160144,
+        "active_parameters_one_forward": 21160144,
+        "reference_parameters": 21160144,
+        "shared_parameter_elements": 0,
+        "storage_bytes_fp32": 84640576,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21159376,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 1024,
+      "architecture": "a12",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 9592800,
+        "active_parameters_one_forward": 9461216,
+        "reference_parameters": 18922176,
+        "shared_parameter_elements": 9329376,
+        "storage_bytes_fp32": 38371200,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461216,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 1024,
+      "architecture": "a10",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 11147696,
+        "active_parameters_one_forward": 9461216,
+        "reference_parameters": 18922176,
+        "shared_parameter_elements": 7774480,
+        "storage_bytes_fp32": 44590784,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461216,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 1024,
+      "architecture": "a8",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 12702592,
+        "active_parameters_one_forward": 9461216,
+        "reference_parameters": 18922176,
+        "shared_parameter_elements": 6219584,
+        "storage_bytes_fp32": 50810368,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461216,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 1024,
+      "architecture": "a6",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 14257488,
+        "active_parameters_one_forward": 9461216,
+        "reference_parameters": 18922176,
+        "shared_parameter_elements": 4664688,
+        "storage_bytes_fp32": 57029952,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461216,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 256,
+      "ffn": 1000,
+      "windows_per_domain_train": 1024,
+      "architecture": "T",
+      "bytes_per_domain_train": 132096,
+      "params": {
+        "unique_trainable": 9461984,
+        "active_parameters_one_forward": 9461984,
+        "reference_parameters": 9461984,
+        "shared_parameter_elements": 0,
+        "storage_bytes_fp32": 37847936,
+        "dense_forward_mac_per_sequence": 1298137088,
+        "active_elements_accessed_one_task": 9461472,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 2048,
+      "architecture": "a12",
+      "bytes_per_domain_train": 264192,
+      "params": {
+        "unique_trainable": 21356112,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 20961360,
+        "storage_bytes_fp32": 85424448,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 2048,
+      "architecture": "a10",
+      "bytes_per_domain_train": 264192,
+      "params": {
+        "unique_trainable": 24849672,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 17467800,
+        "storage_bytes_fp32": 99398688,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 2048,
+      "architecture": "a8",
+      "bytes_per_domain_train": 264192,
+      "params": {
+        "unique_trainable": 28343232,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 13974240,
+        "storage_bytes_fp32": 113372928,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 2048,
+      "architecture": "a6",
+      "bytes_per_domain_train": 264192,
+      "params": {
+        "unique_trainable": 31836792,
+        "active_parameters_one_forward": 21158992,
+        "reference_parameters": 42317472,
+        "shared_parameter_elements": 10480680,
+        "storage_bytes_fp32": 127347168,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21158992,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "fit",
+      "width": 384,
+      "ffn": 1500,
+      "windows_per_domain_train": 2048,
+      "architecture": "T",
+      "bytes_per_domain_train": 264192,
+      "params": {
+        "unique_trainable": 21160144,
+        "active_parameters_one_forward": 21160144,
+        "reference_parameters": 21160144,
+        "shared_parameter_elements": 0,
+        "storage_bytes_fp32": 84640576,
+        "dense_forward_mac_per_sequence": 2839019520,
+        "active_elements_accessed_one_task": 21159376,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "equal",
+      "width": 592,
+      "ffn": 2312,
+      "windows_per_domain_train": 3072,
+      "architecture": "T",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 50069168,
+        "active_parameters_one_forward": 50069168,
+        "reference_parameters": 50069168,
+        "shared_parameter_elements": 0,
+        "storage_bytes_fp32": 200276672,
+        "dense_forward_mac_per_sequence": 6610092032,
+        "active_elements_accessed_one_task": 50067984,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "holdout",
+      "width": 768,
+      "ffn": 3000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a12",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 84515232,
+        "active_parameters_one_forward": 84121504,
+        "reference_parameters": 168241728,
+        "shared_parameter_elements": 83726496,
+        "storage_bytes_fp32": 338060928,
+        "dense_forward_mac_per_sequence": 11028922368,
+        "active_elements_accessed_one_task": 84121504,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "holdout",
+      "width": 768,
+      "ffn": 3000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a10",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 98469648,
+        "active_parameters_one_forward": 84121504,
+        "reference_parameters": 168241728,
+        "shared_parameter_elements": 69772080,
+        "storage_bytes_fp32": 393878592,
+        "dense_forward_mac_per_sequence": 11028922368,
+        "active_elements_accessed_one_task": 84121504,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "holdout",
+      "width": 768,
+      "ffn": 3000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a8",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 112424064,
+        "active_parameters_one_forward": 84121504,
+        "reference_parameters": 168241728,
+        "shared_parameter_elements": 55817664,
+        "storage_bytes_fp32": 449696256,
+        "dense_forward_mac_per_sequence": 11028922368,
+        "active_elements_accessed_one_task": 84121504,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "holdout",
+      "width": 768,
+      "ffn": 3000,
+      "windows_per_domain_train": 3072,
+      "architecture": "a6",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 126378480,
+        "active_parameters_one_forward": 84121504,
+        "reference_parameters": 168241728,
+        "shared_parameter_elements": 41863248,
+        "storage_bytes_fp32": 505513920,
+        "dense_forward_mac_per_sequence": 11028922368,
+        "active_elements_accessed_one_task": 84121504,
+        "serial_depth": 12
+      }
+    },
+    {
+      "phase": "holdout",
+      "width": 768,
+      "ffn": 3000,
+      "windows_per_domain_train": 3072,
+      "architecture": "T",
+      "bytes_per_domain_train": 396288,
+      "params": {
+        "unique_trainable": 84123808,
+        "active_parameters_one_forward": 84123808,
+        "reference_parameters": 84123808,
+        "shared_parameter_elements": 0,
+        "storage_bytes_fp32": 336495232,
+        "dense_forward_mac_per_sequence": 11028922368,
+        "active_elements_accessed_one_task": 84122272,
+        "serial_depth": 12
+      }
+    }
+  ]
+}

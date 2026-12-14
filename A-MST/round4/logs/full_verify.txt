@@ -1,0 +1,9 @@
+<local-python> -B round3/prepare_data.py --verify
+数据核验通过（PyTorch 2.9.1+cu130，CPU）
+<local-python> -B round4/prepare_data.py --verify
+R4 数据核验通过
+<local-python> -B round3/analyze.py --verify
+十个种子配对完整，已有结论与重算一致。
+<local-python> -B round4/fit_scaling.py --verify
+已有预测与留出结论均通过只读复算。
+<local-python> -B round4/compare.py --verify

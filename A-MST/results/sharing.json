@@ -1,0 +1,819 @@
+{
+  "seed": 20261214,
+  "trials_per_sample_size": 50000,
+  "standard_error_limit": 6,
+  "delta": [
+    0.0,
+    0.125,
+    0.25,
+    0.5
+  ],
+  "by_sample_size": [
+    {
+      "sample_size_per_task": 8,
+      "coordinates": [
+        {
+          "coordinate": 1,
+          "predicted_mean_exact": "1/16",
+          "predicted_mean": 0.0625,
+          "measured_mean": 0.06239690263951213,
+          "measured_sample_variance": 0.0078769302117147,
+          "predicted_variance": 0.0078125,
+          "theoretical_standard_error": 0.0003952847075210474,
+          "absolute_error_in_standard_errors": 0.2608179839144993,
+          "passed": true
+        },
+        {
+          "coordinate": 2,
+          "predicted_mean_exact": "15/256",
+          "predicted_mean": 0.05859375,
+          "measured_mean": 0.05904722912076544,
+          "measured_sample_variance": 0.008065019150673107,
+          "predicted_variance": 0.0078125,
+          "theoretical_standard_error": 0.0003952847075210474,
+          "absolute_error_in_standard_errors": 1.147221514359477,
+          "passed": true
+        },
+        {
+          "coordinate": 3,
+          "predicted_mean_exact": "3/64",
+          "predicted_mean": 0.046875,
+          "measured_mean": 0.046816852256798436,
+          "measured_sample_variance": 0.00787965324953651,
+          "predicted_variance": 0.0078125,
+          "theoretical_standard_error": 0.0003952847075210474,
+          "absolute_error_in_standard_errors": 0.14710344745241147,
+          "passed": true
+        },
+        {
+          "coordinate": 4,
+          "predicted_mean_exact": "0",
+          "predicted_mean": 0.0,
+          "measured_mean": 0.0006005642157049264,
+          "measured_sample_variance": 0.00809288273644842,
+          "predicted_variance": 0.0078125,
+          "theoretical_standard_error": 0.0003952847075210474,
+          "absolute_error_in_standard_errors": 1.519320642256186,
+          "passed": true
+        }
+      ],
+      "strategies": [
+        {
+          "p": 0,
+          "split_coordinates": [],
+          "unique_parameters": 4,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "85/256",
+          "predicted_total_risk": 0.33203125,
+          "measured_total_risk": 0.3332231669625421
+        },
+        {
+          "p": 1,
+          "split_coordinates": [
+            4
+          ],
+          "unique_parameters": 5,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "85/256",
+          "predicted_total_risk": 0.33203125,
+          "measured_total_risk": 0.33382373117824704
+        },
+        {
+          "p": 2,
+          "split_coordinates": [
+            4,
+            3
+          ],
+          "unique_parameters": 6,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "97/256",
+          "predicted_total_risk": 0.37890625,
+          "measured_total_risk": 0.3806405834350455
+        },
+        {
+          "p": 3,
+          "split_coordinates": [
+            4,
+            3,
+            2
+          ],
+          "unique_parameters": 7,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "7/16",
+          "predicted_total_risk": 0.4375,
+          "measured_total_risk": 0.43968781255581096
+        },
+        {
+          "p": 4,
+          "split_coordinates": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "unique_parameters": 8,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "1/2",
+          "predicted_total_risk": 0.5,
+          "measured_total_risk": 0.502084715195323
+        }
+      ],
+      "strategy_comparisons_high_minus_low": [
+        {
+          "p_low": 0,
+          "p_high": 1,
+          "predicted_minimizers": [
+            0,
+            1
+          ],
+          "predicted_mean_exact": "0",
+          "predicted_mean": 0.0,
+          "measured_mean": 0.0006005642157049264,
+          "measured_sample_variance": 0.00809288273644842,
+          "predicted_variance": 0.0078125,
+          "theoretical_standard_error": 0.0003952847075210474,
+          "absolute_error_in_standard_errors": 1.519320642256186,
+          "passed": true
+        },
+        {
+          "p_low": 0,
+          "p_high": 2,
+          "predicted_minimizers": [
+            0
+          ],
+          "predicted_mean_exact": "3/64",
+          "predicted_mean": 0.046875,
+          "measured_mean": 0.04741741647250337,
+          "measured_sample_variance": 0.016075456290184493,
+          "predicted_variance": 0.015625,
+          "theoretical_standard_error": 0.0005590169943749475,
+          "absolute_error_in_standard_errors": 0.9703040837065388,
+          "passed": true
+        },
+        {
+          "p_low": 0,
+          "p_high": 3,
+          "predicted_minimizers": [
+            0
+          ],
+          "predicted_mean_exact": "27/256",
+          "predicted_mean": 0.10546875,
+          "measured_mean": 0.10646464559326882,
+          "measured_sample_variance": 0.02409344595510641,
+          "predicted_variance": 0.0234375,
+          "theoretical_standard_error": 0.0006846531968814577,
+          "absolute_error_in_standard_errors": 1.4545986169421934,
+          "passed": true
+        },
+        {
+          "p_low": 0,
+          "p_high": 4,
+          "predicted_minimizers": [
+            0
+          ],
+          "predicted_mean_exact": "43/256",
+          "predicted_mean": 0.16796875,
+          "measured_mean": 0.16886154823278096,
+          "measured_sample_variance": 0.0318624619868657,
+          "predicted_variance": 0.03125,
+          "theoretical_standard_error": 0.0007905694150420948,
+          "absolute_error_in_standard_errors": 1.129310362624417,
+          "passed": true
+        },
+        {
+          "p_low": 1,
+          "p_high": 2,
+          "predicted_minimizers": [
+            1
+          ],
+          "predicted_mean_exact": "3/64",
+          "predicted_mean": 0.046875,
+          "measured_mean": 0.046816852256798436,
+          "measured_sample_variance": 0.00787965324953651,
+          "predicted_variance": 0.0078125,
+          "theoretical_standard_error": 0.0003952847075210474,
+          "absolute_error_in_standard_errors": 0.14710344745241147,
+          "passed": true
+        },
+        {
+          "p_low": 1,
+          "p_high": 3,
+          "predicted_minimizers": [
+            1
+          ],
+          "predicted_mean_exact": "27/256",
+          "predicted_mean": 0.10546875,
+          "measured_mean": 0.1058640813775639,
+          "measured_sample_variance": 0.015893773492079027,
+          "predicted_variance": 0.015625,
+          "theoretical_standard_error": 0.0005590169943749475,
+          "absolute_error_in_standard_errors": 0.7071902670972046,
+          "passed": true
+        },
+        {
+          "p_low": 1,
+          "p_high": 4,
+          "predicted_minimizers": [
+            1
+          ],
+          "predicted_mean_exact": "43/256",
+          "predicted_mean": 0.16796875,
+          "measured_mean": 0.168260984017076,
+          "measured_sample_variance": 0.023666761161636227,
+          "predicted_variance": 0.0234375,
+          "theoretical_standard_error": 0.0006846531968814577,
+          "absolute_error_in_standard_errors": 0.426835101927681,
+          "passed": true
+        },
+        {
+          "p_low": 2,
+          "p_high": 3,
+          "predicted_minimizers": [
+            2
+          ],
+          "predicted_mean_exact": "15/256",
+          "predicted_mean": 0.05859375,
+          "measured_mean": 0.05904722912076544,
+          "measured_sample_variance": 0.008065019150673107,
+          "predicted_variance": 0.0078125,
+          "theoretical_standard_error": 0.0003952847075210474,
+          "absolute_error_in_standard_errors": 1.147221514359477,
+          "passed": true
+        },
+        {
+          "p_low": 2,
+          "p_high": 4,
+          "predicted_minimizers": [
+            2
+          ],
+          "predicted_mean_exact": "31/256",
+          "predicted_mean": 0.12109375,
+          "measured_mean": 0.12144413176027757,
+          "measured_sample_variance": 0.015910845221140033,
+          "predicted_variance": 0.015625,
+          "theoretical_standard_error": 0.0005590169943749475,
+          "absolute_error_in_standard_errors": 0.6267819472453525,
+          "passed": true
+        },
+        {
+          "p_low": 3,
+          "p_high": 4,
+          "predicted_minimizers": [
+            3
+          ],
+          "predicted_mean_exact": "1/16",
+          "predicted_mean": 0.0625,
+          "measured_mean": 0.06239690263951213,
+          "measured_sample_variance": 0.0078769302117147,
+          "predicted_variance": 0.0078125,
+          "theoretical_standard_error": 0.0003952847075210474,
+          "absolute_error_in_standard_errors": 0.2608179839144993,
+          "passed": true
+        }
+      ],
+      "predicted_minimizers": [
+        0,
+        1
+      ]
+    },
+    {
+      "sample_size_per_task": 32,
+      "coordinates": [
+        {
+          "coordinate": 1,
+          "predicted_mean_exact": "1/64",
+          "predicted_mean": 0.015625,
+          "measured_mean": 0.015478734310882992,
+          "measured_sample_variance": 0.00048481395577480057,
+          "predicted_variance": 0.00048828125,
+          "theoretical_standard_error": 9.882117688026186e-05,
+          "absolute_error_in_standard_errors": 1.4801047076603109,
+          "passed": true
+        },
+        {
+          "coordinate": 2,
+          "predicted_mean_exact": "3/256",
+          "predicted_mean": 0.01171875,
+          "measured_mean": 0.011744648771689797,
+          "measured_sample_variance": 0.0005042540955368457,
+          "predicted_variance": 0.00048828125,
+          "theoretical_standard_error": 9.882117688026186e-05,
+          "absolute_error_in_standard_errors": 0.2620771428494285,
+          "passed": true
+        },
+        {
+          "coordinate": 3,
+          "predicted_mean_exact": "0",
+          "predicted_mean": 0.0,
+          "measured_mean": 7.968206726012241e-05,
+          "measured_sample_variance": 0.00048794737359037925,
+          "predicted_variance": 0.00048828125,
+          "theoretical_standard_error": 9.882117688026186e-05,
+          "absolute_error_in_standard_errors": 0.8063258278807018,
+          "passed": true
+        },
+        {
+          "coordinate": 4,
+          "predicted_mean_exact": "-3/64",
+          "predicted_mean": -0.046875,
+          "measured_mean": -0.04697698373569431,
+          "measured_sample_variance": 0.00048805353408560485,
+          "predicted_variance": 0.00048828125,
+          "theoretical_standard_error": 9.882117688026186e-05,
+          "absolute_error_in_standard_errors": 1.0320028450772354,
+          "passed": true
+        }
+      ],
+      "strategies": [
+        {
+          "p": 0,
+          "split_coordinates": [],
+          "unique_parameters": 4,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "37/256",
+          "predicted_total_risk": 0.14453125,
+          "measured_total_risk": 0.14481219323933234
+        },
+        {
+          "p": 1,
+          "split_coordinates": [
+            4
+          ],
+          "unique_parameters": 5,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "25/256",
+          "predicted_total_risk": 0.09765625,
+          "measured_total_risk": 0.09783520950363804
+        },
+        {
+          "p": 2,
+          "split_coordinates": [
+            4,
+            3
+          ],
+          "unique_parameters": 6,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "25/256",
+          "predicted_total_risk": 0.09765625,
+          "measured_total_risk": 0.09791489157089814
+        },
+        {
+          "p": 3,
+          "split_coordinates": [
+            4,
+            3,
+            2
+          ],
+          "unique_parameters": 7,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "7/64",
+          "predicted_total_risk": 0.109375,
+          "measured_total_risk": 0.10965954034258796
+        },
+        {
+          "p": 4,
+          "split_coordinates": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "unique_parameters": 8,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "1/8",
+          "predicted_total_risk": 0.125,
+          "measured_total_risk": 0.12513827465347094
+        }
+      ],
+      "strategy_comparisons_high_minus_low": [
+        {
+          "p_low": 0,
+          "p_high": 1,
+          "predicted_minimizers": [
+            1
+          ],
+          "predicted_mean_exact": "-3/64",
+          "predicted_mean": -0.046875,
+          "measured_mean": -0.04697698373569431,
+          "measured_sample_variance": 0.00048805353408560485,
+          "predicted_variance": 0.00048828125,
+          "theoretical_standard_error": 9.882117688026186e-05,
+          "absolute_error_in_standard_errors": 1.0320028450772354,
+          "passed": true
+        },
+        {
+          "p_low": 0,
+          "p_high": 2,
+          "predicted_minimizers": [
+            2
+          ],
+          "predicted_mean_exact": "-3/64",
+          "predicted_mean": -0.046875,
+          "measured_mean": -0.04689730166843419,
+          "measured_sample_variance": 0.0009761112290680878,
+          "predicted_variance": 0.0009765625,
+          "theoretical_standard_error": 0.00013975424859373687,
+          "absolute_error_in_standard_errors": 0.1595777492176488,
+          "passed": true
+        },
+        {
+          "p_low": 0,
+          "p_high": 3,
+          "predicted_minimizers": [
+            3
+          ],
+          "predicted_mean_exact": "-9/256",
+          "predicted_mean": -0.03515625,
+          "measured_mean": -0.0351526528967444,
+          "measured_sample_variance": 0.001477691988611927,
+          "predicted_variance": 0.00146484375,
+          "theoretical_standard_error": 0.00017116329922036442,
+          "absolute_error_in_standard_errors": 0.02101562234418277,
+          "passed": true
+        },
+        {
+          "p_low": 0,
+          "p_high": 4,
+          "predicted_minimizers": [
+            4
+          ],
+          "predicted_mean_exact": "-5/256",
+          "predicted_mean": -0.01953125,
+          "measured_mean": -0.019673918585861403,
+          "measured_sample_variance": 0.0019694435585650267,
+          "predicted_variance": 0.001953125,
+          "theoretical_standard_error": 0.0001976423537605237,
+          "absolute_error_in_standard_errors": 0.7218522910037269,
+          "passed": true
+        },
+        {
+          "p_low": 1,
+          "p_high": 2,
+          "predicted_minimizers": [
+            1,
+            2
+          ],
+          "predicted_mean_exact": "0",
+          "predicted_mean": 0.0,
+          "measured_mean": 7.968206726012244e-05,
+          "measured_sample_variance": 0.00048794737359037925,
+          "predicted_variance": 0.00048828125,
+          "theoretical_standard_error": 9.882117688026186e-05,
+          "absolute_error_in_standard_errors": 0.8063258278807021,
+          "passed": true
+        },
+        {
+          "p_low": 1,
+          "p_high": 3,
+          "predicted_minimizers": [
+            1
+          ],
+          "predicted_mean_exact": "3/256",
+          "predicted_mean": 0.01171875,
+          "measured_mean": 0.011824330838949921,
+          "measured_sample_variance": 0.0009913715089916696,
+          "predicted_variance": 0.0009765625,
+          "theoretical_standard_error": 0.00013975424859373687,
+          "absolute_error_in_standard_errors": 0.755474985643138,
+          "passed": true
+        },
+        {
+          "p_low": 1,
+          "p_high": 4,
+          "predicted_minimizers": [
+            1
+          ],
+          "predicted_mean_exact": "7/256",
+          "predicted_mean": 0.02734375,
+          "measured_mean": 0.027303065149832915,
+          "measured_sample_variance": 0.0014782466308765484,
+          "predicted_variance": 0.00146484375,
+          "theoretical_standard_error": 0.00017116329922036442,
+          "absolute_error_in_standard_errors": 0.2376961086424575,
+          "passed": true
+        },
+        {
+          "p_low": 2,
+          "p_high": 3,
+          "predicted_minimizers": [
+            2
+          ],
+          "predicted_mean_exact": "3/256",
+          "predicted_mean": 0.01171875,
+          "measured_mean": 0.011744648771689797,
+          "measured_sample_variance": 0.0005042540955368457,
+          "predicted_variance": 0.00048828125,
+          "theoretical_standard_error": 9.882117688026186e-05,
+          "absolute_error_in_standard_errors": 0.2620771428494285,
+          "passed": true
+        },
+        {
+          "p_low": 2,
+          "p_high": 4,
+          "predicted_minimizers": [
+            2
+          ],
+          "predicted_mean_exact": "7/256",
+          "predicted_mean": 0.02734375,
+          "measured_mean": 0.027223383082572793,
+          "measured_sample_variance": 0.0009929095847796203,
+          "predicted_variance": 0.0009765625,
+          "theoretical_standard_error": 0.00013975424859373687,
+          "absolute_error_in_standard_errors": 0.861275550749887,
+          "passed": true
+        },
+        {
+          "p_low": 3,
+          "p_high": 4,
+          "predicted_minimizers": [
+            3
+          ],
+          "predicted_mean_exact": "1/64",
+          "predicted_mean": 0.015625,
+          "measured_mean": 0.015478734310882992,
+          "measured_sample_variance": 0.00048481395577480057,
+          "predicted_variance": 0.00048828125,
+          "theoretical_standard_error": 9.882117688026186e-05,
+          "absolute_error_in_standard_errors": 1.4801047076603109,
+          "passed": true
+        }
+      ],
+      "predicted_minimizers": [
+        1,
+        2
+      ]
+    },
+    {
+      "sample_size_per_task": 128,
+      "coordinates": [
+        {
+          "coordinate": 1,
+          "predicted_mean_exact": "1/256",
+          "predicted_mean": 0.00390625,
+          "measured_mean": 0.0039089995172253734,
+          "measured_sample_variance": 3.08815529384475e-05,
+          "predicted_variance": 3.0517578125e-05,
+          "theoretical_standard_error": 2.4705294220065464e-05,
+          "absolute_error_in_standard_errors": 0.11129263229499654,
+          "passed": true
+        },
+        {
+          "coordinate": 2,
+          "predicted_mean_exact": "0",
+          "predicted_mean": 0.0,
+          "measured_mean": 4.599795227656136e-06,
+          "measured_sample_variance": 3.0370370213232377e-05,
+          "predicted_variance": 3.0517578125e-05,
+          "theoretical_standard_error": 2.4705294220065464e-05,
+          "absolute_error_in_standard_errors": 0.18618662002900635,
+          "passed": true
+        },
+        {
+          "coordinate": 3,
+          "predicted_mean_exact": "-3/256",
+          "predicted_mean": -0.01171875,
+          "measured_mean": -0.011726185328471013,
+          "measured_sample_variance": 3.0693362965858526e-05,
+          "predicted_variance": 3.0517578125e-05,
+          "theoretical_standard_error": 2.4705294220065464e-05,
+          "absolute_error_in_standard_errors": 0.30096093593468326,
+          "passed": true
+        },
+        {
+          "coordinate": 4,
+          "predicted_mean_exact": "-15/256",
+          "predicted_mean": -0.05859375,
+          "measured_mean": -0.058606675694955056,
+          "measured_sample_variance": 3.0225395274791088e-05,
+          "predicted_variance": 3.0517578125e-05,
+          "theoretical_standard_error": 2.4705294220065464e-05,
+          "absolute_error_in_standard_errors": 0.523195345901106,
+          "passed": true
+        }
+      ],
+      "strategies": [
+        {
+          "p": 0,
+          "split_coordinates": [],
+          "unique_parameters": 4,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "25/256",
+          "predicted_total_risk": 0.09765625,
+          "measured_total_risk": 0.09766361588726956
+        },
+        {
+          "p": 1,
+          "split_coordinates": [
+            4
+          ],
+          "unique_parameters": 5,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "5/128",
+          "predicted_total_risk": 0.0390625,
+          "measured_total_risk": 0.03905694019231449
+        },
+        {
+          "p": 2,
+          "split_coordinates": [
+            4,
+            3
+          ],
+          "unique_parameters": 6,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "7/256",
+          "predicted_total_risk": 0.02734375,
+          "measured_total_risk": 0.027330754863843475
+        },
+        {
+          "p": 3,
+          "split_coordinates": [
+            4,
+            3,
+            2
+          ],
+          "unique_parameters": 7,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "7/256",
+          "predicted_total_risk": 0.02734375,
+          "measured_total_risk": 0.02733535465907113
+        },
+        {
+          "p": 4,
+          "split_coordinates": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "unique_parameters": 8,
+          "active_parameters_per_task": 4,
+          "predicted_total_risk_exact": "1/32",
+          "predicted_total_risk": 0.03125,
+          "measured_total_risk": 0.0312443541762965
+        }
+      ],
+      "strategy_comparisons_high_minus_low": [
+        {
+          "p_low": 0,
+          "p_high": 1,
+          "predicted_minimizers": [
+            1
+          ],
+          "predicted_mean_exact": "-15/256",
+          "predicted_mean": -0.05859375,
+          "measured_mean": -0.058606675694955056,
+          "measured_sample_variance": 3.0225395274791088e-05,
+          "predicted_variance": 3.0517578125e-05,
+          "theoretical_standard_error": 2.4705294220065464e-05,
+          "absolute_error_in_standard_errors": 0.523195345901106,
+          "passed": true
+        },
+        {
+          "p_low": 0,
+          "p_high": 2,
+          "predicted_minimizers": [
+            2
+          ],
+          "predicted_mean_exact": "-9/128",
+          "predicted_mean": -0.0703125,
+          "measured_mean": -0.07033286102342608,
+          "measured_sample_variance": 6.043930136137889e-05,
+          "predicted_variance": 6.103515625e-05,
+          "theoretical_standard_error": 3.493856214843422e-05,
+          "absolute_error_in_standard_errors": 0.5827664956438262,
+          "passed": true
+        },
+        {
+          "p_low": 0,
+          "p_high": 3,
+          "predicted_minimizers": [
+            3
+          ],
+          "predicted_mean_exact": "-9/128",
+          "predicted_mean": -0.0703125,
+          "measured_mean": -0.07032826122819842,
+          "measured_sample_variance": 9.105401504796984e-05,
+          "predicted_variance": 9.1552734375e-05,
+          "theoretical_standard_error": 4.2790824805091104e-05,
+          "absolute_error_in_standard_errors": 0.3683319559791776,
+          "passed": true
+        },
+        {
+          "p_low": 0,
+          "p_high": 4,
+          "predicted_minimizers": [
+            4
+          ],
+          "predicted_mean_exact": "-17/256",
+          "predicted_mean": -0.06640625,
+          "measured_mean": -0.06641926171097304,
+          "measured_sample_variance": 0.00012156665533349196,
+          "predicted_variance": 0.0001220703125,
+          "theoretical_standard_error": 4.941058844013093e-05,
+          "absolute_error_in_standard_errors": 0.26333851475587045,
+          "passed": true
+        },
+        {
+          "p_low": 1,
+          "p_high": 2,
+          "predicted_minimizers": [
+            2
+          ],
+          "predicted_mean_exact": "-3/256",
+          "predicted_mean": -0.01171875,
+          "measured_mean": -0.011726185328471013,
+          "measured_sample_variance": 3.0693362965858526e-05,
+          "predicted_variance": 3.0517578125e-05,
+          "theoretical_standard_error": 2.4705294220065464e-05,
+          "absolute_error_in_standard_errors": 0.30096093593468326,
+          "passed": true
+        },
+        {
+          "p_low": 1,
+          "p_high": 3,
+          "predicted_minimizers": [
+            3
+          ],
+          "predicted_mean_exact": "-3/256",
+          "predicted_mean": -0.01171875,
+          "measured_mean": -0.011721585533243355,
+          "measured_sample_variance": 6.0842283947043305e-05,
+          "predicted_variance": 6.103515625e-05,
+          "theoretical_standard_error": 3.493856214843422e-05,
+          "absolute_error_in_standard_errors": 0.08115769708291903,
+          "passed": true
+        },
+        {
+          "p_low": 1,
+          "p_high": 4,
+          "predicted_minimizers": [
+            4
+          ],
+          "predicted_mean_exact": "-1/128",
+          "predicted_mean": -0.0078125,
+          "measured_mean": -0.007812586016017984,
+          "measured_sample_variance": 9.126120136383315e-05,
+          "predicted_variance": 9.1552734375e-05,
+          "theoretical_standard_error": 4.2790824805091104e-05,
+          "absolute_error_in_standard_errors": 0.002010150969873725,
+          "passed": true
+        },
+        {
+          "p_low": 2,
+          "p_high": 3,
+          "predicted_minimizers": [
+            2,
+            3
+          ],
+          "predicted_mean_exact": "0",
+          "predicted_mean": 0.0,
+          "measured_mean": 4.599795227656125e-06,
+          "measured_sample_variance": 3.0370370213232377e-05,
+          "predicted_variance": 3.0517578125e-05,
+          "theoretical_standard_error": 2.4705294220065464e-05,
+          "absolute_error_in_standard_errors": 0.18618662002900596,
+          "passed": true
+        },
+        {
+          "p_low": 2,
+          "p_high": 4,
+          "predicted_minimizers": [
+            2
+          ],
+          "predicted_mean_exact": "1/256",
+          "predicted_mean": 0.00390625,
+          "measured_mean": 0.003913599312453029,
+          "measured_sample_variance": 6.0921559184538275e-05,
+          "predicted_variance": 6.103515625e-05,
+          "theoretical_standard_error": 3.493856214843422e-05,
+          "absolute_error_in_standard_errors": 0.21034959658058894,
+          "passed": true
+        },
+        {
+          "p_low": 3,
+          "p_high": 4,
+          "predicted_minimizers": [
+            3
+          ],
+          "predicted_mean_exact": "1/256",
+          "predicted_mean": 0.00390625,
+          "measured_mean": 0.0039089995172253734,
+          "measured_sample_variance": 3.08815529384475e-05,
+          "predicted_variance": 3.0517578125e-05,
+          "theoretical_standard_error": 2.4705294220065464e-05,
+          "absolute_error_in_standard_errors": 0.11129263229499654,
+          "passed": true
+        }
+      ],
+      "predicted_minimizers": [
+        2,
+        3
+      ]
+    }
+  ],
+  "summary": {
+    "checks": 42,
+    "failures": 0,
+    "max_absolute_error_in_standard_errors": 1.519320642256186
+  }
+}

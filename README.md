@@ -10,6 +10,12 @@ A-Net 是一个多任务模型架构研究项目。它用共享基础层和任�
 
 三阶段研究共完成 31 次训练。最终 900 步、三个 seed 的对照中，Shared-Depth 8+4、10+2 和 Transformer-12L 的三域平均分别为 2.419、2.435 和 2.525 BPC。8+4 在该组取得最低 BPC，10+2 相比 8+4 少 12.4% 唯一参数。两种 Shared-Depth 都有更多唯一参数与更高训练峰值显存，整文件泛化证据来自三个 CPython 源码文件。
 
+## Mathematical Foundations & Research
+
+[A-MST 数学研究与实验入口](A-MST/README.md) 将 [A-Net 架构](experiments/anet_v2/ARCHITECTURE.md)与参数共享、训练顺序及跨尺度预测联系起来。四轮研究保留了反例与未通过的预测。最大数据档、900 步下，宽度 512 和 768 的最优共享比例不同，每格仅有三个配对种子。
+
+[数学证明与条件](A-MST/A-MST_PROOF_REGISTER.md) · [实验验证](A-MST/A-MST_EXPERIMENT_REGISTER.md) · [规模分析](A-MST/round4/SCALING_RESULTS.md) · [复算指南](A-MST/reproducibility/REPRODUCTION.md)
+
 ## v2 修复与短跑复测
 
 - **梯度路由**。缓存和非缓存前向都用 `task_id % num_workflows` 确定主 workflow。3 个任务映射到 2 个 workflow 时，任务 2 的主路径是 workflow 0。回归测试覆盖四种梯度隔离模式以及缓存开关。

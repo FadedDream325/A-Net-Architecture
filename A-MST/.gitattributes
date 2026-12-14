@@ -1,0 +1,3 @@
+# Preserve byte-exact evidence under core.autocrlf.
+* -text
+*.docx binary
