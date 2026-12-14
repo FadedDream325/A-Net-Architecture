@@ -1,0 +1,2 @@
+Training smoke seed=2061 shared=8
+Saved s2061_d8.json BPC=6.956122

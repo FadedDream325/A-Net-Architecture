@@ -1,0 +1,2767 @@
+{
+  "absolute_tolerance": 1e-12,
+  "random_seed": 4063,
+  "switch_trials_per_overlap": 64,
+  "steps_per_switch_trial": 24,
+  "overlap_results": [
+    {
+      "overlap": 0.0,
+      "observed_dimension": 2,
+      "kernel_dimension": 1,
+      "alternating": [
+        {
+          "pairs": 1,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 2,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 4,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 8,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 16,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "commutator_norm": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "kernel_basis_max_error": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "random_switch_max_kernel_drift": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "random_switch_max_positive_norm_growth": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "overlap": 0.01,
+      "observed_dimension": 2,
+      "kernel_dimension": 1,
+      "alternating": [
+        {
+          "pairs": 1,
+          "forward_norm": {
+            "measured": 0.010000000000000004,
+            "predicted": 0.01,
+            "absolute_error": 3.469446951953614e-18,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.010000000000000002,
+            "predicted": 0.01,
+            "absolute_error": 1.734723475976807e-18,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.900500000000047e-07,
+              "predicted": 4.900500000000001e-07,
+              "absolute_error": 4.658681209898652e-21,
+              "passed": true
+            },
+            {
+              "measured": 9.62964972193618e-35,
+              "predicted": 0.0,
+              "absolute_error": 9.62964972193618e-35,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 9.62964972193618e-35,
+              "predicted": 0.0,
+              "absolute_error": 9.62964972193618e-35,
+              "passed": true
+            },
+            {
+              "measured": 4.900500000000047e-07,
+              "predicted": 4.900500000000001e-07,
+              "absolute_error": 4.658681209898652e-21,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.900500000000047e-07,
+              "predicted": 4.900500000000001e-07,
+              "absolute_error": 4.658681209898652e-21,
+              "passed": true
+            },
+            {
+              "measured": -4.900500000000047e-07,
+              "predicted": -4.900500000000001e-07,
+              "absolute_error": 4.658681209898652e-21,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 2,
+          "forward_norm": {
+            "measured": 9.999999999999928e-07,
+            "predicted": 1.0000000000000002e-06,
+            "absolute_error": 7.411538288475128e-21,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 9.999999999984393e-07,
+            "predicted": 1.0000000000000002e-06,
+            "absolute_error": 1.560869963552862e-18,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.900500000336791e-15,
+              "predicted": 4.900500000000001e-15,
+              "absolute_error": 3.36789963987817e-25,
+              "passed": true
+            },
+            {
+              "measured": 9.62964972193618e-35,
+              "predicted": 0.0,
+              "absolute_error": 9.62964972193618e-35,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 9.62964972193618e-35,
+              "predicted": 0.0,
+              "absolute_error": 9.62964972193618e-35,
+              "passed": true
+            },
+            {
+              "measured": 4.900500000336791e-15,
+              "predicted": 4.900500000000001e-15,
+              "absolute_error": 3.36789963987817e-25,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.900500000336791e-15,
+              "predicted": 4.900500000000001e-15,
+              "absolute_error": 3.36789963987817e-25,
+              "passed": true
+            },
+            {
+              "measured": -4.900500000336791e-15,
+              "predicted": -4.900500000000001e-15,
+              "absolute_error": 3.36789963987817e-25,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 4,
+          "forward_norm": {
+            "measured": 1.0000001663725468e-14,
+            "predicted": 1.0000000000000002e-14,
+            "absolute_error": 1.6637254663235192e-21,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 1.0000000022827661e-14,
+            "predicted": 1.0000000000000002e-14,
+            "absolute_error": 2.2827659289389408e-23,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.992010415851715e-31,
+              "predicted": 4.900500000000001e-31,
+              "absolute_error": 9.151041585171456e-33,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 4.992010415851715e-31,
+              "predicted": 4.900500000000001e-31,
+              "absolute_error": 9.151041585171456e-33,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.992010415851715e-31,
+              "predicted": 4.900500000000001e-31,
+              "absolute_error": 9.151041585171456e-33,
+              "passed": true
+            },
+            {
+              "measured": -4.992010415851715e-31,
+              "predicted": -4.900500000000001e-31,
+              "absolute_error": 9.151041585171456e-33,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 8,
+          "forward_norm": {
+            "measured": 5.768390470048007e-18,
+            "predicted": 1.0000000000000003e-30,
+            "absolute_error": 5.768390470047007e-18,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 5.814861886066488e-18,
+            "predicted": 1.0000000000000003e-30,
+            "absolute_error": 5.814861886065488e-18,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 4.900500000000003e-63,
+              "absolute_error": 4.900500000000003e-63,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 4.900500000000003e-63,
+              "absolute_error": 4.900500000000003e-63,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 4.900500000000003e-63,
+              "absolute_error": 4.900500000000003e-63,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -4.900500000000003e-63,
+              "absolute_error": 4.900500000000003e-63,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 16,
+          "forward_norm": {
+            "measured": 5.768390470048007e-18,
+            "predicted": 1.0000000000000007e-62,
+            "absolute_error": 5.768390470048007e-18,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 5.814861886066488e-18,
+            "predicted": 1.0000000000000007e-62,
+            "absolute_error": 5.814861886066488e-18,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 4.900500000000006e-127,
+              "absolute_error": 4.900500000000006e-127,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 4.900500000000006e-127,
+              "absolute_error": 4.900500000000006e-127,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 4.900500000000006e-127,
+              "absolute_error": 4.900500000000006e-127,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -4.900500000000006e-127,
+              "absolute_error": 4.900500000000006e-127,
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "commutator_norm": {
+        "measured": 0.009999499987499397,
+        "predicted": 0.009999499987499376,
+        "absolute_error": 2.0816681711721685e-17,
+        "passed": true
+      },
+      "kernel_basis_max_error": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "random_switch_max_kernel_drift": {
+        "measured": 4.440892098500626e-16,
+        "predicted": 0.0,
+        "absolute_error": 4.440892098500626e-16,
+        "passed": true
+      },
+      "random_switch_max_positive_norm_growth": {
+        "measured": 2.220446049250313e-16,
+        "predicted": 0.0,
+        "absolute_error": 2.220446049250313e-16,
+        "passed": true
+      }
+    },
+    {
+      "overlap": 0.2,
+      "observed_dimension": 2,
+      "kernel_dimension": 1,
+      "alternating": [
+        {
+          "pairs": 1,
+          "forward_norm": {
+            "measured": 0.2,
+            "predicted": 0.2,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.2,
+            "predicted": 0.2,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0025599999999999946,
+              "predicted": 0.002560000000000001,
+              "absolute_error": 6.5052130349130266e-18,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0025599999999999946,
+              "predicted": 0.002560000000000001,
+              "absolute_error": 6.5052130349130266e-18,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0025599999999999946,
+              "predicted": 0.002560000000000001,
+              "absolute_error": 6.5052130349130266e-18,
+              "passed": true
+            },
+            {
+              "measured": -0.0025599999999999946,
+              "predicted": -0.002560000000000001,
+              "absolute_error": 6.5052130349130266e-18,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 2,
+          "forward_norm": {
+            "measured": 0.008000000000000035,
+            "predicted": 0.008000000000000002,
+            "absolute_error": 3.2959746043559335e-17,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.008000000000000042,
+            "predicted": 0.008000000000000002,
+            "absolute_error": 3.9898639947466563e-17,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.09600000000001e-06,
+              "predicted": 4.096000000000002e-06,
+              "absolute_error": 8.470329472543003e-21,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 4.09600000000001e-06,
+              "predicted": 4.096000000000002e-06,
+              "absolute_error": 8.470329472543003e-21,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.09600000000001e-06,
+              "predicted": 4.096000000000002e-06,
+              "absolute_error": 8.470329472543003e-21,
+              "passed": true
+            },
+            {
+              "measured": -4.09600000000001e-06,
+              "predicted": -4.096000000000002e-06,
+              "absolute_error": 8.470329472543003e-21,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 4,
+          "forward_norm": {
+            "measured": 1.2800000000000167e-05,
+            "predicted": 1.2800000000000005e-05,
+            "absolute_error": 1.6263032587282567e-19,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 1.2800000000000213e-05,
+            "predicted": 1.2800000000000005e-05,
+            "absolute_error": 2.0837010502455788e-19,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 1.0485760000073239e-11,
+              "predicted": 1.048576000000001e-11,
+              "absolute_error": 7.322810243081745e-23,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 1.0485760000073239e-11,
+              "predicted": 1.048576000000001e-11,
+              "absolute_error": 7.322810243081745e-23,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 1.0485760000073239e-11,
+              "predicted": 1.048576000000001e-11,
+              "absolute_error": 7.322810243081745e-23,
+              "passed": true
+            },
+            {
+              "measured": -1.0485760000073239e-11,
+              "predicted": -1.048576000000001e-11,
+              "absolute_error": 7.322810243081745e-23,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 8,
+          "forward_norm": {
+            "measured": 3.276800000000264e-11,
+            "predicted": 3.276800000000003e-11,
+            "absolute_error": 2.6107888083704936e-24,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 3.276800000000069e-11,
+            "predicted": 3.276800000000003e-11,
+            "absolute_error": 6.591595506281939e-25,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 6.871905411446087e-23,
+              "predicted": 6.871947673600012e-23,
+              "absolute_error": 4.226215392507044e-28,
+              "passed": true
+            },
+            {
+              "measured": 1.5407439555097887e-33,
+              "predicted": 0.0,
+              "absolute_error": 1.5407439555097887e-33,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 1.5407439555097887e-33,
+              "predicted": 0.0,
+              "absolute_error": 1.5407439555097887e-33,
+              "passed": true
+            },
+            {
+              "measured": 6.871905411446087e-23,
+              "predicted": 6.871947673600012e-23,
+              "absolute_error": 4.226215392507044e-28,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 6.871905411292013e-23,
+              "predicted": 6.871947673600012e-23,
+              "absolute_error": 4.226230799946599e-28,
+              "passed": true
+            },
+            {
+              "measured": -6.871905411292013e-23,
+              "predicted": -6.871947673600012e-23,
+              "absolute_error": 4.226230799946599e-28,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 16,
+          "forward_norm": {
+            "measured": 1.1331166297955944e-17,
+            "predicted": 2.1474836480000035e-22,
+            "absolute_error": 1.1330951549591144e-17,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 2.147483648000096e-22,
+            "predicted": 2.1474836480000035e-22,
+            "absolute_error": 9.262895484479626e-36,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 2.951479051793539e-45,
+              "absolute_error": 2.951479051793539e-45,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 2.951479051793539e-45,
+              "absolute_error": 2.951479051793539e-45,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 2.951479051793539e-45,
+              "absolute_error": 2.951479051793539e-45,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -2.951479051793539e-45,
+              "absolute_error": 2.951479051793539e-45,
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "commutator_norm": {
+        "measured": 0.19595917942265426,
+        "predicted": 0.19595917942265426,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "kernel_basis_max_error": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "random_switch_max_kernel_drift": {
+        "measured": 4.440892098500626e-16,
+        "predicted": 0.0,
+        "absolute_error": 4.440892098500626e-16,
+        "passed": true
+      },
+      "random_switch_max_positive_norm_growth": {
+        "measured": 1.1102230246251565e-16,
+        "predicted": 0.0,
+        "absolute_error": 1.1102230246251565e-16,
+        "passed": true
+      }
+    },
+    {
+      "overlap": 0.5,
+      "observed_dimension": 2,
+      "kernel_dimension": 1,
+      "alternating": [
+        {
+          "pairs": 1,
+          "forward_norm": {
+            "measured": 0.5,
+            "predicted": 0.5,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.5,
+            "predicted": 0.5,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.015625000000000028,
+              "predicted": 0.015625,
+              "absolute_error": 2.7755575615628914e-17,
+              "passed": true
+            },
+            {
+              "measured": 3.4666738998970245e-33,
+              "predicted": 0.0,
+              "absolute_error": 3.4666738998970245e-33,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 3.4666738998970245e-33,
+              "predicted": 0.0,
+              "absolute_error": 3.4666738998970245e-33,
+              "passed": true
+            },
+            {
+              "measured": 0.015625000000000028,
+              "predicted": 0.015625,
+              "absolute_error": 2.7755575615628914e-17,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.015625000000000028,
+              "predicted": 0.015625,
+              "absolute_error": 2.7755575615628914e-17,
+              "passed": true
+            },
+            {
+              "measured": -0.015625000000000028,
+              "predicted": -0.015625,
+              "absolute_error": 2.7755575615628914e-17,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 2,
+          "forward_norm": {
+            "measured": 0.12499999999999983,
+            "predicted": 0.125,
+            "absolute_error": 1.6653345369377348e-16,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.12499999999999999,
+            "predicted": 0.125,
+            "absolute_error": 1.3877787807814457e-17,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.000976562500000001,
+              "predicted": 0.0009765625,
+              "absolute_error": 1.0842021724855044e-18,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.000976562500000001,
+              "predicted": 0.0009765625,
+              "absolute_error": 1.0842021724855044e-18,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.000976562500000001,
+              "predicted": 0.0009765625,
+              "absolute_error": 1.0842021724855044e-18,
+              "passed": true
+            },
+            {
+              "measured": -0.000976562500000001,
+              "predicted": -0.0009765625,
+              "absolute_error": 1.0842021724855044e-18,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 4,
+          "forward_norm": {
+            "measured": 0.007812499999999972,
+            "predicted": 0.0078125,
+            "absolute_error": 2.7755575615628914e-17,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.007812499999999984,
+            "predicted": 0.0078125,
+            "absolute_error": 1.5612511283791264e-17,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 3.8146972656249848e-06,
+              "predicted": 3.814697265625e-06,
+              "absolute_error": 1.5246593050577406e-20,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 3.8146972656249848e-06,
+              "predicted": 3.814697265625e-06,
+              "absolute_error": 1.5246593050577406e-20,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 3.8146972656249848e-06,
+              "predicted": 3.814697265625e-06,
+              "absolute_error": 1.5246593050577406e-20,
+              "passed": true
+            },
+            {
+              "measured": -3.8146972656249848e-06,
+              "predicted": -3.814697265625e-06,
+              "absolute_error": 1.5246593050577406e-20,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 8,
+          "forward_norm": {
+            "measured": 3.0517578124999875e-05,
+            "predicted": 3.0517578125e-05,
+            "absolute_error": 1.2536087619363645e-19,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 3.0517578124999837e-05,
+            "predicted": 3.0517578125e-05,
+            "absolute_error": 1.6263032587282567e-19,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 5.820766091348707e-11,
+              "predicted": 5.820766091346741e-11,
+              "absolute_error": 1.9658464245205548e-23,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 5.820766091348707e-11,
+              "predicted": 5.820766091346741e-11,
+              "absolute_error": 1.9658464245205548e-23,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 5.820766091348707e-11,
+              "predicted": 5.820766091346741e-11,
+              "absolute_error": 1.9658464245205548e-23,
+              "passed": true
+            },
+            {
+              "measured": -5.820766091348707e-11,
+              "predicted": -5.820766091346741e-11,
+              "absolute_error": 1.9658464245205548e-23,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 16,
+          "forward_norm": {
+            "measured": 4.6566128730773734e-10,
+            "predicted": 4.656612873077393e-10,
+            "absolute_error": 1.9128551665288765e-24,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 4.656612873077363e-10,
+            "predicted": 4.656612873077393e-10,
+            "absolute_error": 2.946830932220161e-24,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 1.3552524407400463e-20,
+              "predicted": 1.3552527156068805e-20,
+              "absolute_error": 2.748668342516008e-27,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 1.3552524407400463e-20,
+              "predicted": 1.3552527156068805e-20,
+              "absolute_error": 2.748668342516008e-27,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 1.3552524407400463e-20,
+              "predicted": 1.3552527156068805e-20,
+              "absolute_error": 2.748668342516008e-27,
+              "passed": true
+            },
+            {
+              "measured": -1.3552524407400463e-20,
+              "predicted": -1.3552527156068805e-20,
+              "absolute_error": 2.748668342516008e-27,
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "commutator_norm": {
+        "measured": 0.4330127018922195,
+        "predicted": 0.4330127018922193,
+        "absolute_error": 2.220446049250313e-16,
+        "passed": true
+      },
+      "kernel_basis_max_error": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "random_switch_max_kernel_drift": {
+        "measured": 2.220446049250313e-16,
+        "predicted": 0.0,
+        "absolute_error": 2.220446049250313e-16,
+        "passed": true
+      },
+      "random_switch_max_positive_norm_growth": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "overlap": 0.8,
+      "observed_dimension": 2,
+      "kernel_dimension": 1,
+      "alternating": [
+        {
+          "pairs": 1,
+          "forward_norm": {
+            "measured": 0.8,
+            "predicted": 0.8,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.7999999999999999,
+            "predicted": 0.8,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.010239999999999994,
+              "predicted": 0.010239999999999997,
+              "absolute_error": 3.469446951953614e-18,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.010239999999999994,
+              "predicted": 0.010239999999999997,
+              "absolute_error": 3.469446951953614e-18,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.010239999999999994,
+              "predicted": 0.010239999999999997,
+              "absolute_error": 3.469446951953614e-18,
+              "passed": true
+            },
+            {
+              "measured": -0.010239999999999994,
+              "predicted": -0.010239999999999997,
+              "absolute_error": 3.469446951953614e-18,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 2,
+          "forward_norm": {
+            "measured": 0.5120000000000001,
+            "predicted": 0.5120000000000001,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.512,
+            "predicted": 0.5120000000000001,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.004194303999999998,
+              "predicted": 0.004194303999999999,
+              "absolute_error": 1.734723475976807e-18,
+              "passed": true
+            },
+            {
+              "measured": 2.407412430484045e-35,
+              "predicted": 0.0,
+              "absolute_error": 2.407412430484045e-35,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 2.407412430484045e-35,
+              "predicted": 0.0,
+              "absolute_error": 2.407412430484045e-35,
+              "passed": true
+            },
+            {
+              "measured": 0.004194303999999998,
+              "predicted": 0.004194303999999999,
+              "absolute_error": 1.734723475976807e-18,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.004194303999999998,
+              "predicted": 0.004194303999999999,
+              "absolute_error": 1.734723475976807e-18,
+              "passed": true
+            },
+            {
+              "measured": -0.004194303999999998,
+              "predicted": -0.004194303999999999,
+              "absolute_error": 1.734723475976807e-18,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 4,
+          "forward_norm": {
+            "measured": 0.20971520000000013,
+            "predicted": 0.20971520000000007,
+            "absolute_error": 5.551115123125783e-17,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.20971520000000013,
+            "predicted": 0.20971520000000007,
+            "absolute_error": 5.551115123125783e-17,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0007036874417766397,
+              "predicted": 0.0007036874417766403,
+              "absolute_error": 5.421010862427522e-19,
+              "passed": true
+            },
+            {
+              "measured": 9.62964972193618e-35,
+              "predicted": 0.0,
+              "absolute_error": 9.62964972193618e-35,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 9.62964972193618e-35,
+              "predicted": 0.0,
+              "absolute_error": 9.62964972193618e-35,
+              "passed": true
+            },
+            {
+              "measured": 0.0007036874417766397,
+              "predicted": 0.0007036874417766403,
+              "absolute_error": 5.421010862427522e-19,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0007036874417766397,
+              "predicted": 0.0007036874417766403,
+              "absolute_error": 5.421010862427522e-19,
+              "passed": true
+            },
+            {
+              "measured": -0.0007036874417766397,
+              "predicted": -0.0007036874417766403,
+              "absolute_error": 5.421010862427522e-19,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 8,
+          "forward_norm": {
+            "measured": 0.03518437208883205,
+            "predicted": 0.03518437208883203,
+            "absolute_error": 2.0816681711721685e-17,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.035184372088832044,
+            "predicted": 0.03518437208883203,
+            "absolute_error": 1.3877787807814457e-17,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 1.9807040628566082e-05,
+              "predicted": 1.9807040628566106e-05,
+              "absolute_error": 2.371692252312041e-20,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 1.9807040628566082e-05,
+              "predicted": 1.9807040628566106e-05,
+              "absolute_error": 2.371692252312041e-20,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 1.9807040628566082e-05,
+              "predicted": 1.9807040628566106e-05,
+              "absolute_error": 2.371692252312041e-20,
+              "passed": true
+            },
+            {
+              "measured": -1.9807040628566082e-05,
+              "predicted": -1.9807040628566106e-05,
+              "absolute_error": 2.371692252312041e-20,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 16,
+          "forward_norm": {
+            "measured": 0.0009903520314283073,
+            "predicted": 0.0009903520314283058,
+            "absolute_error": 1.5178830414797062e-18,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0009903520314283073,
+            "predicted": 0.0009903520314283058,
+            "absolute_error": 1.5178830414797062e-18,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 1.569275433846663e-08,
+              "predicted": 1.5692754338466747e-08,
+              "absolute_error": 1.1580528575742387e-22,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 1.569275433846663e-08,
+              "predicted": 1.5692754338466747e-08,
+              "absolute_error": 1.1580528575742387e-22,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 1.569275433846663e-08,
+              "predicted": 1.5692754338466747e-08,
+              "absolute_error": 1.1580528575742387e-22,
+              "passed": true
+            },
+            {
+              "measured": -1.569275433846663e-08,
+              "predicted": -1.5692754338466747e-08,
+              "absolute_error": 1.1580528575742387e-22,
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "commutator_norm": {
+        "measured": 0.48,
+        "predicted": 0.4799999999999999,
+        "absolute_error": 5.551115123125783e-17,
+        "passed": true
+      },
+      "kernel_basis_max_error": {
+        "measured": 5.551115123125783e-17,
+        "predicted": 0.0,
+        "absolute_error": 5.551115123125783e-17,
+        "passed": true
+      },
+      "random_switch_max_kernel_drift": {
+        "measured": 2.220446049250313e-16,
+        "predicted": 0.0,
+        "absolute_error": 2.220446049250313e-16,
+        "passed": true
+      },
+      "random_switch_max_positive_norm_growth": {
+        "measured": 1.1102230246251565e-16,
+        "predicted": 0.0,
+        "absolute_error": 1.1102230246251565e-16,
+        "passed": true
+      }
+    },
+    {
+      "overlap": 0.99,
+      "observed_dimension": 2,
+      "kernel_dimension": 1,
+      "alternating": [
+        {
+          "pairs": 1,
+          "forward_norm": {
+            "measured": 0.99,
+            "predicted": 0.99,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.99,
+            "predicted": 0.99,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.851495000000012e-05,
+              "predicted": 4.851495000000009e-05,
+              "absolute_error": 2.710505431213761e-20,
+              "passed": true
+            },
+            {
+              "measured": 2.9837352701731345e-37,
+              "predicted": 0.0,
+              "absolute_error": 2.9837352701731345e-37,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 2.9837352701731345e-37,
+              "predicted": 0.0,
+              "absolute_error": 2.9837352701731345e-37,
+              "passed": true
+            },
+            {
+              "measured": 4.851495000000012e-05,
+              "predicted": 4.851495000000009e-05,
+              "absolute_error": 2.710505431213761e-20,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.851495000000012e-05,
+              "predicted": 4.851495000000009e-05,
+              "absolute_error": 2.710505431213761e-20,
+              "passed": true
+            },
+            {
+              "measured": -4.851495000000012e-05,
+              "predicted": -4.851495000000009e-05,
+              "absolute_error": 2.710505431213761e-20,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 2,
+          "forward_norm": {
+            "measured": 0.970299,
+            "predicted": 0.970299,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.970299,
+            "predicted": 0.970299,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.660326739534958e-05,
+              "predicted": 4.6603267395349583e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            },
+            {
+              "measured": 1.3224311446750734e-38,
+              "predicted": 0.0,
+              "absolute_error": 1.3224311446750734e-38,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 1.3224311446750734e-38,
+              "predicted": 0.0,
+              "absolute_error": 1.3224311446750734e-38,
+              "passed": true
+            },
+            {
+              "measured": 4.660326739534958e-05,
+              "predicted": 4.6603267395349583e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.660326739534958e-05,
+              "predicted": 4.6603267395349583e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            },
+            {
+              "measured": -4.660326739534958e-05,
+              "predicted": -4.6603267395349583e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 4,
+          "forward_norm": {
+            "measured": 0.93206534790699,
+            "predicted": 0.9320653479069899,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.93206534790699,
+            "predicted": 0.9320653479069899,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.3002917732064516e-05,
+              "predicted": 4.30029177320645e-05,
+              "absolute_error": 1.3552527156068805e-20,
+              "passed": true
+            },
+            {
+              "measured": 1.4120625889252729e-36,
+              "predicted": 0.0,
+              "absolute_error": 1.4120625889252729e-36,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 1.4120625889252729e-36,
+              "predicted": 0.0,
+              "absolute_error": 1.4120625889252729e-36,
+              "passed": true
+            },
+            {
+              "measured": 4.3002917732064516e-05,
+              "predicted": 4.30029177320645e-05,
+              "absolute_error": 1.3552527156068805e-20,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.3002917732064516e-05,
+              "predicted": 4.30029177320645e-05,
+              "absolute_error": 1.3552527156068805e-20,
+              "passed": true
+            },
+            {
+              "measured": -4.3002917732064516e-05,
+              "predicted": -4.30029177320645e-05,
+              "absolute_error": 1.3552527156068805e-20,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 8,
+          "forward_norm": {
+            "measured": 0.8600583546412884,
+            "predicted": 0.8600583546412884,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.8600583546412884,
+            "predicted": 0.8600583546412884,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 3.6615168482719944e-05,
+              "predicted": 3.661516848271994e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            },
+            {
+              "measured": 2.350988701644575e-38,
+              "predicted": 0.0,
+              "absolute_error": 2.350988701644575e-38,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 2.350988701644575e-38,
+              "predicted": 0.0,
+              "absolute_error": 2.350988701644575e-38,
+              "passed": true
+            },
+            {
+              "measured": 3.6615168482719944e-05,
+              "predicted": 3.661516848271994e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 3.6615168482719944e-05,
+              "predicted": 3.661516848271994e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            },
+            {
+              "measured": -3.6615168482719944e-05,
+              "predicted": -3.661516848271994e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 16,
+          "forward_norm": {
+            "measured": 0.7323033696543975,
+            "predicted": 0.7323033696543975,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.7323033696543974,
+            "predicted": 0.7323033696543975,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 2.65452771477557e-05,
+              "predicted": 2.6545277147755708e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 2.65452771477557e-05,
+              "predicted": 2.6545277147755708e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 2.65452771477557e-05,
+              "predicted": 2.6545277147755708e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            },
+            {
+              "measured": -2.65452771477557e-05,
+              "predicted": -2.6545277147755708e-05,
+              "absolute_error": 6.776263578034403e-21,
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "commutator_norm": {
+        "measured": 0.13965668619869234,
+        "predicted": 0.13965668619869234,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "kernel_basis_max_error": {
+        "measured": 1.3877787807814457e-17,
+        "predicted": 0.0,
+        "absolute_error": 1.3877787807814457e-17,
+        "passed": true
+      },
+      "random_switch_max_kernel_drift": {
+        "measured": 2.220446049250313e-16,
+        "predicted": 0.0,
+        "absolute_error": 2.220446049250313e-16,
+        "passed": true
+      },
+      "random_switch_max_positive_norm_growth": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "overlap": 0.999999,
+      "observed_dimension": 2,
+      "kernel_dimension": 1,
+      "alternating": [
+        {
+          "pairs": 1,
+          "forward_norm": {
+            "measured": 0.999999,
+            "predicted": 0.999999,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.9999990000000001,
+            "predicted": 0.999999,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.999985000302557e-13,
+              "predicted": 4.999985000302555e-13,
+              "absolute_error": 2.0194839173657902e-28,
+              "passed": true
+            },
+            {
+              "measured": 8.533881092476528e-45,
+              "predicted": 0.0,
+              "absolute_error": 8.533881092476528e-45,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 8.533881092476528e-45,
+              "predicted": 0.0,
+              "absolute_error": 8.533881092476528e-45,
+              "passed": true
+            },
+            {
+              "measured": 4.999985000302557e-13,
+              "predicted": 4.999985000302555e-13,
+              "absolute_error": 2.0194839173657902e-28,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.999985000302557e-13,
+              "predicted": 4.999985000302555e-13,
+              "absolute_error": 2.0194839173657902e-28,
+              "passed": true
+            },
+            {
+              "measured": -4.999985000302557e-13,
+              "predicted": -4.999985000302555e-13,
+              "absolute_error": 2.0194839173657902e-28,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 2,
+          "forward_norm": {
+            "measured": 0.9999970000029998,
+            "predicted": 0.999997000003,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.9999970000030001,
+            "predicted": 0.999997000003,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.999965000392557e-13,
+              "predicted": 4.999965000392553e-13,
+              "absolute_error": 4.0389678347315804e-28,
+              "passed": true
+            },
+            {
+              "measured": 2.378332534097051e-44,
+              "predicted": 0.0,
+              "absolute_error": 2.378332534097051e-44,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 2.378332534097051e-44,
+              "predicted": 0.0,
+              "absolute_error": 2.378332534097051e-44,
+              "passed": true
+            },
+            {
+              "measured": 4.999965000392557e-13,
+              "predicted": 4.999965000392553e-13,
+              "absolute_error": 4.0389678347315804e-28,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.999965000392557e-13,
+              "predicted": 4.999965000392553e-13,
+              "absolute_error": 4.0389678347315804e-28,
+              "passed": true
+            },
+            {
+              "measured": -4.999965000392557e-13,
+              "predicted": -4.999965000392553e-13,
+              "absolute_error": 4.0389678347315804e-28,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 4,
+          "forward_norm": {
+            "measured": 0.9999930000209997,
+            "predicted": 0.9999930000209998,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.9999930000209999,
+            "predicted": 0.9999930000209998,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.999925000812553e-13,
+              "predicted": 4.999925000812547e-13,
+              "absolute_error": 5.048709793414476e-28,
+              "passed": true
+            },
+            {
+              "measured": 1.2502489894146272e-44,
+              "predicted": 0.0,
+              "absolute_error": 1.2502489894146272e-44,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 1.2502489894146272e-44,
+              "predicted": 0.0,
+              "absolute_error": 1.2502489894146272e-44,
+              "passed": true
+            },
+            {
+              "measured": 4.999925000812553e-13,
+              "predicted": 4.999925000812547e-13,
+              "absolute_error": 5.048709793414476e-28,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.999925000812553e-13,
+              "predicted": 4.999925000812547e-13,
+              "absolute_error": 5.048709793414476e-28,
+              "passed": true
+            },
+            {
+              "measured": -4.999925000812553e-13,
+              "predicted": -4.999925000812547e-13,
+              "absolute_error": 5.048709793414476e-28,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 8,
+          "forward_norm": {
+            "measured": 0.9999850001049991,
+            "predicted": 0.9999850001049991,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.9999850001049992,
+            "predicted": 0.9999850001049991,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.999845002612521e-13,
+              "predicted": 4.99984500261252e-13,
+              "absolute_error": 1.0097419586828951e-28,
+              "passed": true
+            },
+            {
+              "measured": 1.665617407642022e-45,
+              "predicted": 0.0,
+              "absolute_error": 1.665617407642022e-45,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 1.665617407642022e-45,
+              "predicted": 0.0,
+              "absolute_error": 1.665617407642022e-45,
+              "passed": true
+            },
+            {
+              "measured": 4.999845002612521e-13,
+              "predicted": 4.99984500261252e-13,
+              "absolute_error": 1.0097419586828951e-28,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.999845002612521e-13,
+              "predicted": 4.99984500261252e-13,
+              "absolute_error": 1.0097419586828951e-28,
+              "passed": true
+            },
+            {
+              "measured": -4.999845002612521e-13,
+              "predicted": -4.99984500261252e-13,
+              "absolute_error": 1.0097419586828951e-28,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 16,
+          "forward_norm": {
+            "measured": 0.9999690004649947,
+            "predicted": 0.9999690004649946,
+            "absolute_error": 1.1102230246251565e-16,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.9999690004649948,
+            "predicted": 0.9999690004649946,
+            "absolute_error": 2.220446049250313e-16,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 4.999685010052331e-13,
+              "predicted": 4.99968501005233e-13,
+              "absolute_error": 1.0097419586828951e-28,
+              "passed": true
+            },
+            {
+              "measured": 1.915037284572972e-44,
+              "predicted": 0.0,
+              "absolute_error": 1.915037284572972e-44,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 1.915037284572972e-44,
+              "predicted": 0.0,
+              "absolute_error": 1.915037284572972e-44,
+              "passed": true
+            },
+            {
+              "measured": 4.999685010052331e-13,
+              "predicted": 4.99968501005233e-13,
+              "absolute_error": 1.0097419586828951e-28,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 4.999685010052331e-13,
+              "predicted": 4.99968501005233e-13,
+              "absolute_error": 1.0097419586828951e-28,
+              "passed": true
+            },
+            {
+              "measured": -4.999685010052331e-13,
+              "predicted": -4.99968501005233e-13,
+              "absolute_error": 1.0097419586828951e-28,
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "commutator_norm": {
+        "measured": 0.0014142117946268555,
+        "predicted": 0.0014142117946346058,
+        "absolute_error": 7.75031080979538e-15,
+        "passed": true
+      },
+      "kernel_basis_max_error": {
+        "measured": 1.0842021724855044e-19,
+        "predicted": 0.0,
+        "absolute_error": 1.0842021724855044e-19,
+        "passed": true
+      },
+      "random_switch_max_kernel_drift": {
+        "measured": 4.440892098500626e-16,
+        "predicted": 0.0,
+        "absolute_error": 4.440892098500626e-16,
+        "passed": true
+      },
+      "random_switch_max_positive_norm_growth": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "overlap": 1.0,
+      "observed_dimension": 1,
+      "kernel_dimension": 2,
+      "alternating": [
+        {
+          "pairs": 1,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 2,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 4,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 8,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "pairs": 16,
+          "forward_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "reverse_norm": {
+            "measured": 0.0,
+            "predicted": 0.0,
+            "absolute_error": 0.0,
+            "passed": true
+          },
+          "forward_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "reverse_risks": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ],
+          "risk_difference": [
+            {
+              "measured": 0.0,
+              "predicted": 0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            },
+            {
+              "measured": 0.0,
+              "predicted": -0.0,
+              "absolute_error": 0.0,
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "commutator_norm": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "kernel_basis_max_error": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "random_switch_max_kernel_drift": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      },
+      "random_switch_max_positive_norm_growth": {
+        "measured": 0.0,
+        "predicted": 0.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    }
+  ],
+  "incompatible_trajectory": [
+    {
+      "task": 1,
+      "state": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "risks": [
+        {
+          "measured": 0.0,
+          "predicted": 0.0,
+          "absolute_error": 0.0,
+          "passed": true
+        },
+        {
+          "measured": 2.0,
+          "predicted": 2.0,
+          "absolute_error": 0.0,
+          "passed": true
+        }
+      ],
+      "total_risk": {
+        "measured": 2.0,
+        "predicted": 2.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "task": 2,
+      "state": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "risks": [
+        {
+          "measured": 2.0,
+          "predicted": 2.0,
+          "absolute_error": 0.0,
+          "passed": true
+        },
+        {
+          "measured": 0.0,
+          "predicted": 0.0,
+          "absolute_error": 0.0,
+          "passed": true
+        }
+      ],
+      "total_risk": {
+        "measured": 2.0,
+        "predicted": 2.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "task": 1,
+      "state": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "risks": [
+        {
+          "measured": 0.0,
+          "predicted": 0.0,
+          "absolute_error": 0.0,
+          "passed": true
+        },
+        {
+          "measured": 2.0,
+          "predicted": 2.0,
+          "absolute_error": 0.0,
+          "passed": true
+        }
+      ],
+      "total_risk": {
+        "measured": 2.0,
+        "predicted": 2.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "task": 2,
+      "state": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "risks": [
+        {
+          "measured": 2.0,
+          "predicted": 2.0,
+          "absolute_error": 0.0,
+          "passed": true
+        },
+        {
+          "measured": 0.0,
+          "predicted": 0.0,
+          "absolute_error": 0.0,
+          "passed": true
+        }
+      ],
+      "total_risk": {
+        "measured": 2.0,
+        "predicted": 2.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "task": 1,
+      "state": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "risks": [
+        {
+          "measured": 0.0,
+          "predicted": 0.0,
+          "absolute_error": 0.0,
+          "passed": true
+        },
+        {
+          "measured": 2.0,
+          "predicted": 2.0,
+          "absolute_error": 0.0,
+          "passed": true
+        }
+      ],
+      "total_risk": {
+        "measured": 2.0,
+        "predicted": 2.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "task": 2,
+      "state": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "risks": [
+        {
+          "measured": 2.0,
+          "predicted": 2.0,
+          "absolute_error": 0.0,
+          "passed": true
+        },
+        {
+          "measured": 0.0,
+          "predicted": 0.0,
+          "absolute_error": 0.0,
+          "passed": true
+        }
+      ],
+      "total_risk": {
+        "measured": 2.0,
+        "predicted": 2.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "task": 1,
+      "state": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "risks": [
+        {
+          "measured": 0.0,
+          "predicted": 0.0,
+          "absolute_error": 0.0,
+          "passed": true
+        },
+        {
+          "measured": 2.0,
+          "predicted": 2.0,
+          "absolute_error": 0.0,
+          "passed": true
+        }
+      ],
+      "total_risk": {
+        "measured": 2.0,
+        "predicted": 2.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    },
+    {
+      "task": 2,
+      "state": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "risks": [
+        {
+          "measured": 2.0,
+          "predicted": 2.0,
+          "absolute_error": 0.0,
+          "passed": true
+        },
+        {
+          "measured": 0.0,
+          "predicted": 0.0,
+          "absolute_error": 0.0,
+          "passed": true
+        }
+      ],
+      "total_risk": {
+        "measured": 2.0,
+        "predicted": 2.0,
+        "absolute_error": 0.0,
+        "passed": true
+      }
+    }
+  ],
+  "summary": {
+    "checks": 376,
+    "failures": 0,
+    "maximum_error": 7.75031080979538e-15
+  }
+}

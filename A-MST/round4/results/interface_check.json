@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "scope": "理论构造及数值核查，与正式训练、拟合和留出预测独立",
+  "m": 64,
+  "n": 64,
+  "locations_delta": [
+    0.0,
+    0.125,
+    0.25,
+    0.5
+  ],
+  "split_quota_p": 2,
+  "selection_threshold": 0.25,
+  "batch": 8192,
+  "rng": "numpy.default_rng / PCG64",
+  "s3_single_coordinate_endpoints": {
+    "overlaps": [
+      0,
+      64
+    ],
+    "excess_risk_closed_form": [
+      0.0012289000550803517,
+      0.004471927378678748
+    ],
+    "excess_risk_integrated": [
+      0.0012289000550803533,
+      0.00447192737867875
+    ],
+    "passed": true
+  },
+  "s4_independent_risk": 0.061823198317575156,
+  "s4_same_batch_risk": 0.06510956839384546,
+  "s4_endpoints_and_rho_squared_identity_passed": true,
+  "overlap_experiments": [
+    {
+      "overlap_r": 0,
+      "rho": 0.0,
+      "rho_squared": 0.0,
+      "seed": 2026121415,
+      "trials": 200000,
+      "theoretical_risk": 0.061823198317575156,
+      "integration_estimated_absolute_error": 6.739295218624841e-13,
+      "interpolated_risk": 0.061823198317575156,
+      "interpolation_residual": 0.0,
+      "simulated_risk": 0.06184394008008841,
+      "monte_carlo_se": 6.984940935849492e-05,
+      "simulated_minus_theoretical_risk": 2.074176251325166e-05,
+      "monte_carlo_z": 0.29694971945713516
+    },
+    {
+      "overlap_r": 16,
+      "rho": 0.25,
+      "rho_squared": 0.0625,
+      "seed": 2026121416,
+      "trials": 200000,
+      "theoretical_risk": 0.06202859644734206,
+      "integration_estimated_absolute_error": 6.661154454461601e-13,
+      "interpolated_risk": 0.062028596447342044,
+      "interpolation_residual": 1.3877787807814457e-17,
+      "simulated_risk": 0.061963954502613695,
+      "monte_carlo_se": 7.034398711117256e-05,
+      "simulated_minus_theoretical_risk": -6.464194472836221e-05,
+      "monte_carlo_z": -0.9189405858698517
+    },
+    {
+      "overlap_r": 32,
+      "rho": 0.5,
+      "rho_squared": 0.25,
+      "seed": 2026121417,
+      "trials": 200000,
+      "theoretical_risk": 0.06264479083664273,
+      "integration_estimated_absolute_error": 4.5449973591390155e-13,
+      "interpolated_risk": 0.06264479083664273,
+      "interpolation_residual": 0.0,
+      "simulated_risk": 0.06276281574374092,
+      "monte_carlo_se": 7.202789309658165e-05,
+      "simulated_minus_theoretical_risk": 0.00011802490709818259,
+      "monte_carlo_z": 1.6386000204104803
+    },
+    {
+      "overlap_r": 48,
+      "rho": 0.75,
+      "rho_squared": 0.5625,
+      "seed": 2026121418,
+      "trials": 200000,
+      "theoretical_risk": 0.06367178148547721,
+      "integration_estimated_absolute_error": 1.6435851801496185e-13,
+      "interpolated_risk": 0.0636717814854772,
+      "interpolation_residual": 1.3877787807814457e-17,
+      "simulated_risk": 0.06364649099725414,
+      "monte_carlo_se": 7.409894455428136e-05,
+      "simulated_minus_theoretical_risk": -2.529048822307034e-05,
+      "monte_carlo_z": -0.34130699668122444
+    },
+    {
+      "overlap_r": 64,
+      "rho": 1.0,
+      "rho_squared": 1.0,
+      "seed": 2026121419,
+      "trials": 200000,
+      "theoretical_risk": 0.06510956839384546,
+      "integration_estimated_absolute_error": 1.4093287292098905e-13,
+      "interpolated_risk": 0.06510956839384546,
+      "interpolation_residual": 0.0,
+      "simulated_risk": 0.06501225556024322,
+      "monte_carlo_se": 7.663419411478979e-05,
+      "simulated_minus_theoretical_risk": -9.731283360224496e-05,
+      "monte_carlo_z": -1.269835674874858
+    }
+  ],
+  "single_coordinate_overlap_sign_change": [
+    {
+      "delta": 0.0,
+      "risk_r0": 0.009041400055080353,
+      "risk_r64": 0.01228442737867875,
+      "risk_r64_minus_r0": 0.003243027323598397
+    },
+    {
+      "delta": 0.42677669529663687,
+      "risk_r0": 0.021607374867073433,
+      "risk_r64": 0.01972481332953748,
+      "risk_r64_minus_r0": -0.0018825615375359511
+    }
+  ],
+  "adamw_merge_witness": {
+    "theta": 0.0,
+    "explicit_next_gradient": 0.0,
+    "old_step_k": 1,
+    "old_second_moment": 0.0010000000000000009,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08,
+    "branches": [
+      {
+        "old_first_moment": 0.09999999999999998,
+        "next_first_moment": 0.08999999999999998,
+        "next_second_moment": 0.000999000000000001,
+        "step_k": 2,
+        "unit_learning_rate_update": -0.6700582446581129
+      },
+      {
+        "old_first_moment": -0.09999999999999998,
+        "next_first_moment": -0.08999999999999998,
+        "next_second_moment": 0.000999000000000001,
+        "step_k": 2,
+        "unit_learning_rate_update": 0.6700582446581129
+      }
+    ],
+    "any_single_merged_direction_max_error_lower_bound": 0.6700582446581129,
+    "derivation": "三角不等式给出 max(|z−x|, |z−y|) ≥ |x−y|/2；z=0 取等。",
+    "learning_rate_convention": "单位学习率；实际参数更新和误差界均乘学习率。"
+  }
+}

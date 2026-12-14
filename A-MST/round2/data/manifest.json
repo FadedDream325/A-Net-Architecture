@@ -1,0 +1,3012 @@
+{
+  "archive": {
+    "commit": "98433df7c86d8c70b2421fd9debefd87615ca590",
+    "old_files": {
+      "argparse.py": "8327343b9f2dee0859c4ba825a00295ee6646f5b011861c11abbab4a49c3dac2",
+      "asyncio_tasks.py": "cd524cb4af10176700e3f6c284bd52ee75f6a202cff06a47bc9a45ebe194c294",
+      "base_events.py": "0dd3ff15181a1458830ef83b70c0b11dd802ff15d255e1d314d06c232012c3d1",
+      "collections_init.py": "b0fafba656d5c3f8230de665ee88584737104bd8777983485dc4204cb7839057",
+      "contextlib.py": "ff9dd582ae391334c2f4000589e6f7b0d76281ca07e3b8961928a7449ea01ab6",
+      "dataclasses.py": "e430579a38255fa4ddeecb878464d2442e52028bcc723c96a951fb70e5f704cf",
+      "functools.py": "79364464125db3a6ef2da42619402a95c273b59de05ede47348faac566bec809",
+      "json_encoder.py": "624c9bdf983087ec56f1c6b6e12888a40d51a1f28192b9c97eca30f48b410234",
+      "math.txt": "ba3672555ece0ad459e5f584eae7cfa9bd3dd2257677de8f12e9eb1128b7fcea",
+      "shakespeare.txt": "a29d649defa42cc30feade39d794c74a4f54c23e7dac87b44ed9b9e3f20da95b",
+      "typing.py": "dbf9770ff3044f6aaec63f7722ac1db6cd1e445ac07fa26a76cdb177fd899713",
+      "unittest_case.py": "7ddb6a190ada142bf09b2f9d38ff8fd2dc3039f6b2fc549179cacd0843423d14"
+    },
+    "old_full_code_sha256": "43996bd56dd402e2f79fc67f003c2cdeae6db6b4a8b9601f1040041f0e5de070",
+    "sha256": "4699cdb7a2ef2612df0284fd16222f583949f65e11bbc003a215c83f061e146b"
+  },
+  "eval_bytes_per_window": 129,
+  "eval_windows_per_domain": 160,
+  "evaluation": {
+    "code": {
+      "segments": [
+        {
+          "eval_offset": 0,
+          "offset": 72627,
+          "sha256": "1bf27c41b29ec784915ad9c9b83289f31fd8a53d32849a5121cbffde11834797",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 129,
+          "offset": 18318,
+          "sha256": "6d3fa9906cfc35961ff8cbe077a44902765100027e1dc5d364b6aa8ff8e95d87",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 258,
+          "offset": 24252,
+          "sha256": "5d7fcb413e3243fd0f585ec4b923309260ef87cca4a517b1531677076e85287e",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 387,
+          "offset": 77787,
+          "sha256": "3018b4ee196bdd6c5904e445f67db40a3eea77715482b0fcebd01d00beab8a74",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 516,
+          "offset": 30057,
+          "sha256": "bf0ae5bde9e4a256b6f744cc380b8f0bfeccee79bb578b441716e51f67edb699",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 645,
+          "offset": 126678,
+          "sha256": "09de01818024252b9da1ca151cc6e1d0a9f0105fb441b6e22494551dc6102705",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 774,
+          "offset": 13029,
+          "sha256": "9eb7bdfeebc1dedb83152d71e6c107cc5efdb76247baab9808c4c893bf933d71",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 903,
+          "offset": 114939,
+          "sha256": "0dc20d6089ab8b13c1bd8c802514287f04015aab4c6b191cc0347e11544e315b",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 1032,
+          "offset": 23220,
+          "sha256": "3a489dd0578ddfd552aca745c5da3d461491dc905457f21e5fbc626960ca4a36",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 1161,
+          "offset": 111456,
+          "sha256": "05011343a313a6d92b8fc1839b6171a0452d4412cfe57f76f0132fd11d9b1ac4",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 1290,
+          "offset": 33540,
+          "sha256": "970b337c38d03094c8496555d169cc53facd4035c8398c32b13f9677f755391a",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 1419,
+          "offset": 35862,
+          "sha256": "4f818136debd447eef745f0555e34a85bb51f5fbc92136142809ae91dc9e13e5",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 1548,
+          "offset": 67596,
+          "sha256": "c93c887ea38ad1c96dbe6db721325e5eb550b9790c1bfeca4ae836be2396ca8b",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 1677,
+          "offset": 16770,
+          "sha256": "0e79f1707b66feec91c624dffc768640b0eb5db7575d4cbc5d2d1fca447afa2e",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 1806,
+          "offset": 79593,
+          "sha256": "c4d8732bcaf6be9395c6c284731cc42ca057dcaf9bcdd6096c015b7fc25bce58",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 1935,
+          "offset": 73143,
+          "sha256": "39eaa9e049268c0449ea71e95d1922430a8393383d294abc6ef85fe75eb4142d",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 2064,
+          "offset": 117003,
+          "sha256": "7e95c7a0a969f1f4b0ad77215be5e011e0df370cb72cd3e8e2c1a1d6c9070f28",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 2193,
+          "offset": 105909,
+          "sha256": "236205fe98b7cc519bc19804fabda24b74931c87e848e20573fa4b17109510e9",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 2322,
+          "offset": 19350,
+          "sha256": "ae9a3726012087c2c2730d97f76fda74aa646a59743c0e19e15174912c719a2d",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 2451,
+          "offset": 79464,
+          "sha256": "7d3d6557d0eeb06298a0a42d2f267d32af4c6c9f62402524e789c08ef77f055d",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 2580,
+          "offset": 18705,
+          "sha256": "81740c7462102486f4b2dfd6b1693a0bce6c6051247e3583f788ae5553ef0d1d",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 2709,
+          "offset": 48246,
+          "sha256": "ad511de53eb2a9a0c655381bc2e9ab2d15654d7fabd194a828e952734a3f183b",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 2838,
+          "offset": 110682,
+          "sha256": "4d45e28f5a0ad4292ffb2ac4bca9effd191404adf1a41f9c1b715905e04a142c",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 2967,
+          "offset": 89655,
+          "sha256": "7aff9dd4c7f28b263302b4dcf7be648e7ef736b33af8b1edd1279281e1ca7049",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 3096,
+          "offset": 90171,
+          "sha256": "2273196d23146caa30aa76b447778e6c16301dc4412055957463d25e9b4ed6ad",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 3225,
+          "offset": 53922,
+          "sha256": "f047c413261db147a19b57ae2f2039634016b296ef51b6884ba24770709c4ebd",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 3354,
+          "offset": 123324,
+          "sha256": "77fe3de2fb4906914bc39bb1b34781ef14b8f6ef41fd77ba14cff4807c54a283",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 3483,
+          "offset": 87720,
+          "sha256": "89bae389489b72228f404618af1ba56ebb8dc419505785bfc544ef4162ae5604",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 3612,
+          "offset": 100104,
+          "sha256": "4fb064dd9ed2eb474f56e5b0b0df52bea1dcd8d653e18f768e2d50f80b0a1aa7",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 3741,
+          "offset": 7353,
+          "sha256": "193074edbb97770a996bb3387e677419d80669f655e9f43b5219a47417c46597",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 3870,
+          "offset": 85398,
+          "sha256": "bc11b0fec834e5debb1b370a194e40a3b947f508ecda8da413679f3bba2ba644",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 3999,
+          "offset": 12900,
+          "sha256": "1a77f33d9c65d4d257f6936e863d0327d5e6d8499e28249e6571aa48b01f4454",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 4128,
+          "offset": 53019,
+          "sha256": "cd979ac0731b08858f5f3fd1d558476a55fc6fbc2d922ea5e7ef4014dd048dc3",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 4257,
+          "offset": 59727,
+          "sha256": "3de5c460183edf9fe0e0387b8b2c71b13f7d4d6aebc4c8fa4eddbe7dffd794fc",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 4386,
+          "offset": 0,
+          "sha256": "5c220660e16fba5e5cfacaa62b93666808be249bd198b8c0a438b92fc0d753fc",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 4515,
+          "offset": 59211,
+          "sha256": "e45fcc468b98acd3b0604b4292bb2ce48322ec1996b0fc81be4e7e528dfb4b56",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 4644,
+          "offset": 84624,
+          "sha256": "3d0812895b876629f252e282e9de0b836d6dec8c690926a0fca43f88da3a8092",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 4773,
+          "offset": 61791,
+          "sha256": "0f2c9cda558cbaa5a61e89f78174a822f8555d781ff6be24c16737e0d1770d94",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 4902,
+          "offset": 84882,
+          "sha256": "1bd6fe4e190d8780b8e55909d93472d455ecd489e7fd8b8215da01a95fe6b63e",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 5031,
+          "offset": 10320,
+          "sha256": "7b28bde80d9b97b8d976bf0ac6f4b4a96d5da20ae0d3610647d77dbc9aace8ed",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 5160,
+          "offset": 128097,
+          "sha256": "6aade487b0de4399866c87bf45642db0a416b37fda678412e3b62cc12f48973e",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 5289,
+          "offset": 56502,
+          "sha256": "280807144ecd3406c7d70da8d8eafd90b0b258ca40a43cdfdbb1cefbc98e88da",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 5418,
+          "offset": 125646,
+          "sha256": "febc1abde9d738985934f6f6be409eefce7406696b3d135bc0d579e851f72590",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 5547,
+          "offset": 17415,
+          "sha256": "25dcf279420653db18bb55e7fc43d8d0b56ed530d466abaca2ebd3ad0e774169",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 5676,
+          "offset": 7224,
+          "sha256": "0ffeb9134a04abee4862a4e653e2225647fdc212ecadbe615ef39ab0a226e67d",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 5805,
+          "offset": 101394,
+          "sha256": "c3425b524daea54a79e94ed2a3f6a5ab2ece3848446740791ad70df8076510be",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 5934,
+          "offset": 91332,
+          "sha256": "c90ce45a440ce5f2aff3c61f9d97b6f791a1abd12c4e810f5e40ef25434aa93f",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 6063,
+          "offset": 14061,
+          "sha256": "302a7d7aeeb4ba774e9dc1e6888e6e94251619367b117cc81b0b88e25200bad9",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 6192,
+          "offset": 74949,
+          "sha256": "f23a5c5051261fcd8b9ffcd44ef22a2521f4b4eca0c23bb0f500d1a1bfeb3f4f",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 6321,
+          "offset": 20382,
+          "sha256": "8dd4bab05781559ec343048ffe00ba3055d4cd64e1611b0a1aaaacb58deed16e",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 6450,
+          "offset": 69918,
+          "sha256": "60f24d27400299816c47af7ba8da035fab0855d087337dda13513efeb8600ed2",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 6579,
+          "offset": 645,
+          "sha256": "8e2da68693b9946da97b24eb01589a9751c4f4f1d8a243deddc0d0abf8bd7937",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 6708,
+          "offset": 76497,
+          "sha256": "42a74157714b71f8178de11e1350c94e4fd9868b83e43074430a5399da3f64eb",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 6837,
+          "offset": 100620,
+          "sha256": "afb6ab2ec1fd6cca73c402515b54625355b3d0a78dcc993a18e428e3ba5dcf6e",
+          "source": "sources/cpython312/inspect.py"
+        },
+        {
+          "eval_offset": 6966,
+          "offset": 9417,
+          "sha256": "ccac130f7e6007ba642ae4fa81d80f7bbde7c7b2aa64a1ca414f533250647fd9",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 7095,
+          "offset": 25929,
+          "sha256": "dc358d0043d56de4c4a6ac00d8191814e8323503e2737702bad1f10218ebb8d1",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 7224,
+          "offset": 25026,
+          "sha256": "b8b06dcaa5f32b9878852ebc635d42bbaf061c647634d51e0249fd0b00ecae47",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 7353,
+          "offset": 17028,
+          "sha256": "61b8027e077049e093dc28f77193314cfdca38cfdb572dd96dcb29758ab6ab6d",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 7482,
+          "offset": 33927,
+          "sha256": "d4783ea95be243f098d7129a99b159c2bc4fc944d147c98fa1cd68a0319db197",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 7611,
+          "offset": 31089,
+          "sha256": "6a87f0fb8b830eae81d2d84ecb16e9689875a7b4cf625e8b4e5ceae788146b50",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 7740,
+          "offset": 49407,
+          "sha256": "6b02a9efefabe68fb3d29c89c2c92873e270c2c75a39cb57af5c6407ab712d17",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 7869,
+          "offset": 50052,
+          "sha256": "7ba87a03603ac1402b5d5a8444d24d9cde895fd24c549936c07b851a77d483f7",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 7998,
+          "offset": 43086,
+          "sha256": "c965d24e2278d9d2ea5a1addd107dd3c59c45360f9243544ba64957b16a08c84",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 8127,
+          "offset": 43344,
+          "sha256": "fa2caaee165d6697f6c5a6d9237a82aac09a5847a20866444dfb6adc038f7cac",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 8256,
+          "offset": 51084,
+          "sha256": "ce615dda61aeaf1043fabaca37e233c37df3a60951da02ecb13746605cfbbac2",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 8385,
+          "offset": 11610,
+          "sha256": "cc89f7855703340149eae255171f6e2fe4d973d081a57fce4f70f321d9b4d4a0",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 8514,
+          "offset": 47730,
+          "sha256": "40c344151795592ac0e0f88a4f6349f23106d684abb3274f269b962596f26c5f",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 8643,
+          "offset": 49278,
+          "sha256": "efe7d58a5e82759174bfba83bc6e1f519bd1c1515245e07c86f7693e4c5462fb",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 8772,
+          "offset": 41151,
+          "sha256": "b6796a3e0d38bee411559129b7b91d97603142d8bab711e2872e2099d016e9e7",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 8901,
+          "offset": 31218,
+          "sha256": "ae17077c1b6a0a1dd04a5cce3e366263e1a9f05f3ce14f98a7240faceb322ac9",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 9030,
+          "offset": 40248,
+          "sha256": "ac37f94ef8362eb8d47b7242d78a9aab3d1dbb0899cb0a375be7fc22923deb7c",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 9159,
+          "offset": 46827,
+          "sha256": "fc1c40514aa4f6d53e9890348f9539102fa2c35e6f79b97c3e69fcc7515088b5",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 9288,
+          "offset": 22962,
+          "sha256": "f4aebe74f80cc099c45bf847d1e6e60f09cf21bbb3942b41c2ca315a38b43fa9",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 9417,
+          "offset": 50568,
+          "sha256": "32a9a057fed475a27036037a74115e41f8f118dd3a8528e17e33ad3d568999a0",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 9546,
+          "offset": 49665,
+          "sha256": "e217e6fb7c39f9151a2ad3b1e9773ffa91b71d17e2588e89f5c5316300cbf403",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 9675,
+          "offset": 4773,
+          "sha256": "89950522820c5ad9216ac7349f8ffee9f37101fa60e82e321906bf7b1fe67d4e",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 9804,
+          "offset": 19221,
+          "sha256": "bc09a99797bf28e2a8747ccc4e1cd99e7e529ce1716c569fc9911c01c991f2d8",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 9933,
+          "offset": 41280,
+          "sha256": "7e2320ac427fade6bfcc57e68af719aa96b7f22a33ebbdb1cc2db80970d3c956",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 10062,
+          "offset": 15609,
+          "sha256": "050b92ab2934f3ac3422369f6f77839dae216f1a13ee49279e40eca99ae836a9",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 10191,
+          "offset": 36765,
+          "sha256": "6d99c5fdca5fb86ac291989aaff2331ee552b41c728c996bb1cbc781b32418e4",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 10320,
+          "offset": 10578,
+          "sha256": "df94923a11c7d34adfcd445eeca965c6e2d961ca523885480e1895662411a601",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 10449,
+          "offset": 34701,
+          "sha256": "b19247bc8bbaa5ff43f2635b37e7abf8e79b13f1b5acc9ad2fa96bf83b0fe386",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 10578,
+          "offset": 46698,
+          "sha256": "0306573f1e162e7b28e62b38b6ed84b47b423380b77ed155a07f862d5dd1beea",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 10707,
+          "offset": 18447,
+          "sha256": "1d8092ba35d141150253346da3f7a657b926019f1e4cd0410065301888b29767",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 10836,
+          "offset": 7482,
+          "sha256": "62816e02519776c8c53e0ae2f723f1414c1fee8837deef54e0abdfafcac4c10a",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 10965,
+          "offset": 43731,
+          "sha256": "e9cb75b8b08bd7ca1500b7df844f3f9912e4f41ca376620df396b36ac588715f",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 11094,
+          "offset": 40506,
+          "sha256": "b72ae92bc26dbc81716459cc386a1de7a946e721c72d106c636d26c38310b668",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 11223,
+          "offset": 1161,
+          "sha256": "16250ac9e90a923bf29d9fe0fd59d13506ac764adee7fe8509ff647c757b2b49",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 11352,
+          "offset": 28122,
+          "sha256": "8d65118a0e663a7aa8d73299d71bbd4c66acd9eb936d1f26feb8b6e0f65348f4",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 11481,
+          "offset": 1419,
+          "sha256": "811350b10306cc6102d26854eb630ce43e6765b3b732426010c59a8f8d9f0d88",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 11610,
+          "offset": 2967,
+          "sha256": "f1209a860ebde89a993e3c17825e9f401ffcbc44fa6f89835f452fe137cca9ec",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 11739,
+          "offset": 5289,
+          "sha256": "f3e5fb5520a005ca2c9775155218d11d5937ce90210fefda413ebbf20d4c184c",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 11868,
+          "offset": 36894,
+          "sha256": "4bd8582d1870abb8db7fb587ab79695fa10e164af519fc031ddf5c99447a1983",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 11997,
+          "offset": 37797,
+          "sha256": "7ed1f4c88cc51548717cc66581baa59e935ad5eb1ea1d21b219cddc2f9889752",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 12126,
+          "offset": 21156,
+          "sha256": "e0652f80792f4bfdadcc04a1890768b0e5c3d76d21f6b9d477379434b790acd0",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 12255,
+          "offset": 14577,
+          "sha256": "57d51165053a5715c5791a02102c497846d3883afbcb41f9e7083b1b8c74a3e9",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 12384,
+          "offset": 774,
+          "sha256": "569ea0b13cb7fe1412153833b7c6c413f5c24f1c09566f776da27c2e46a84354",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 12513,
+          "offset": 49794,
+          "sha256": "b411331f2a7b963b27f2f32e54911f2b93f94f83a0ef829e1b25a7f01c88fe8f",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 12642,
+          "offset": 39087,
+          "sha256": "80af99c196d8dbf5eaeda44e899c4711bb98502fdfb6c304651ad63c6a6f7714",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 12771,
+          "offset": 17673,
+          "sha256": "e9cac35bdf55e0bd8b660a8543ebc8b80a5e8a5d35479b514c5dbb36c03cf443",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 12900,
+          "offset": 11223,
+          "sha256": "1961a6aa8be8697b4c963cdde8c364721f7cbdf3c7d339a110ab9ebd5d349bef",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 13029,
+          "offset": 28509,
+          "sha256": "7a599323cad969f2e99168d1c377380ee7ddcda02c96a8e123385fac15b5a39e",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 13158,
+          "offset": 11997,
+          "sha256": "213430e840d5cde50148e7f78feea3202eff057cc9a82ea8b5ffc878394dad01",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 13287,
+          "offset": 47472,
+          "sha256": "b2a8a50c0f3b99460600ac108962451b8bd2a2a141fa60d362d725fc0092f220",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 13416,
+          "offset": 20511,
+          "sha256": "919acfa79a3ef293eaa522908240fedc7ee073146aa46d02ddd414656ed10e72",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 13545,
+          "offset": 43602,
+          "sha256": "5661645cf1f00315ba732cabae313f612cfdb92c7efaabb57d23ac93e2cf914f",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 13674,
+          "offset": 9030,
+          "sha256": "4134a1489a1b037d68e0ae621cd6bcfd87add82144c0ea77885a6655fa747b42",
+          "source": "sources/cpython312/pathlib.py"
+        },
+        {
+          "eval_offset": 13803,
+          "offset": 1806,
+          "sha256": "ece52e872fca62de94929d60bb62c30057d14c4d654837eb916147412963e9e0",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 13932,
+          "offset": 43215,
+          "sha256": "6ab1f4663bac6c215fc086b4151e7a106575188ef41a39964d27db2d5a800436",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 14061,
+          "offset": 1548,
+          "sha256": "75a0c8894db5cb6910695bc2aa984b3baaff0ce8b8b945b02b07c94b3adf74d1",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 14190,
+          "offset": 40506,
+          "sha256": "d529284ec082cc39c93377dced0967e51a6fbbfa53877dcbedc2fbd71421f7c5",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 14319,
+          "offset": 1677,
+          "sha256": "9bd2ae74a843d1235479a37ba69a5c69c721e52cb41a5a7df4dbf1053216d672",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 14448,
+          "offset": 21156,
+          "sha256": "d061bc64837e17a64cf608aa76bbe144659db66f85aea2a81111bc196d6b3ff1",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 14577,
+          "offset": 41280,
+          "sha256": "143fc698085e1ce68bcb736814875e2d1dca353a280f2ed55086742350fb793a",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 14706,
+          "offset": 36894,
+          "sha256": "651f13ac425e5ca2299b634e17293ebc80c6cfefb7a15c0a2973531f554bc883",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 14835,
+          "offset": 29154,
+          "sha256": "f8062c29af564aeeb21df7a536d03fcbc468e15cb0b71a757eb014021363d94c",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 14964,
+          "offset": 11481,
+          "sha256": "c0946d9f74a8b381fa24f0b686b9886df51f87ce23cb1648fded0fb938b9cec2",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 15093,
+          "offset": 11739,
+          "sha256": "32a61fc8c8e76e6867d3fce4f912a6dfbf09c0da6a0c977d0b2ec0a7fefa4752",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 15222,
+          "offset": 2580,
+          "sha256": "68a83bd25db7dd7ab73a6e86f7c95929f4cbe94523f45a8b9103788959538705",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 15351,
+          "offset": 5934,
+          "sha256": "e73cf936a5d586563ac6b83d7651d55ecc94a26d42e55b4dc811b587d70642b6",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 15480,
+          "offset": 20511,
+          "sha256": "6fd6f0745c5d140a16cf67e0d882c7eedc06dbb6deddd0b56368c89edafe2226",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 15609,
+          "offset": 5289,
+          "sha256": "7f06714d28ae9cca0945eb8c9459a1cfb718b1d32dd51da99d97e194f12fc11b",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 15738,
+          "offset": 37797,
+          "sha256": "9f5d38babe7908b589ed0a9cf9d859b8cfd8761e3df5907fc69f4e7344b8e878",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 15867,
+          "offset": 33798,
+          "sha256": "0ac3e76b0ae41ff4f71f4b46ce10c71e4f7ab9c4e7ccbd703a14fe73ee091785",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 15996,
+          "offset": 47343,
+          "sha256": "432743d627b3e527fe9153f8338db4540ac8d0964388478106c232ff2b2f160e",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 16125,
+          "offset": 903,
+          "sha256": "6e4bfa8b9c13241786c243f6f37ea96dc365d8ef41824c5d13bb464b6f7e37c0",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 16254,
+          "offset": 31605,
+          "sha256": "bcdbdd1212e6d9c9e7d24bd57489a4061aba6e62b6add64e0845a371dac94629",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 16383,
+          "offset": 46698,
+          "sha256": "1d3e165f1c2c78793ddc042d0b91e318368e9ad2b21fe1284e8d05a014961dab",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 16512,
+          "offset": 28251,
+          "sha256": "1e0955ec1b1d6f4e1cf5137e05409c20c55213e0117866a1765d5d8f10563dc3",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 16641,
+          "offset": 50568,
+          "sha256": "3887b7c81e47aba87c209c39aca69433c290ba71b82b02395b398f9d2d7f22f7",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 16770,
+          "offset": 43989,
+          "sha256": "7bb742fb39bf77de84b8a92bdb8857fe1de3054befcfdaae4f010b353232f02e",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 16899,
+          "offset": 44763,
+          "sha256": "703cd437398ab97fa4b3f4703c4c470ba856ada1ad6a11af5f859955940efe35",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 17028,
+          "offset": 6837,
+          "sha256": "46e57b836656d118ae247f1257b27d306c561536e2895dd61d6a02e32ccdb825",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 17157,
+          "offset": 35862,
+          "sha256": "10f73a6bcb987fac91b4948184c94f842633b2e5a389d64b7251ab0e830463f4",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 17286,
+          "offset": 47988,
+          "sha256": "354b290b0618284021c4010ad48d58b9609a587e1641023d96017c6cd880f468",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 17415,
+          "offset": 27864,
+          "sha256": "8a8970ad9bcb825f86e57a6f5cbca7e7bf1e2a557a0c136e942531af3d1b8a1a",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 17544,
+          "offset": 31476,
+          "sha256": "536eabe7fc553a87b327619a707896658f816ab299ecbd088dadf8674d5cdf55",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 17673,
+          "offset": 46440,
+          "sha256": "d4814a38051380ad1ef13cf271bec554831bf89d726f580d16dcd3536d1624a7",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 17802,
+          "offset": 24897,
+          "sha256": "bd8c9781cd68bfc238a3c45b6cde44e7bbef5a4417bf8ef8b9172ab4f265ae52",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 17931,
+          "offset": 50052,
+          "sha256": "d26e9e45d2bbccb3ed2dbf8a0b4579d90a1502425275bd832f5b9cae9bdbeecf",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 18060,
+          "offset": 34572,
+          "sha256": "a4725244fbba5193cc2a1067ae2481e3bb39b08a12111ec9bc4bdf4ce36c67df",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 18189,
+          "offset": 49536,
+          "sha256": "70d3694423a378ccb8de919a8286d1d07df4c9d65160cc679dc2e2e8b526ea15",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 18318,
+          "offset": 11610,
+          "sha256": "8c247623d94880d8409844c5cde2e82e17b7ee43bffe60e1c58002b7fce35211",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 18447,
+          "offset": 8385,
+          "sha256": "34d7776a0349635f86be4f57a132d71dba5f08cf122d1bbc0efd139610f2d9e7",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 18576,
+          "offset": 25155,
+          "sha256": "6c35a0b9b5a01797c355bcf526ecf1e98e34ac9370176aa397096b778f90d3d0",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 18705,
+          "offset": 30702,
+          "sha256": "5c37c0845aef16f026ca073983285fec3a1e1a42b85511bfde739b29fb14805d",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 18834,
+          "offset": 34959,
+          "sha256": "210476d495a1c13e5d0511579d7272f5b21eb531099bdb304304d29bf0513d0d",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 18963,
+          "offset": 18834,
+          "sha256": "b1960780c6c9a3279256ef35425a2a8c8bf61c22b8bc0b0f6f432849d5c4dd18",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 19092,
+          "offset": 19350,
+          "sha256": "0c705af425e74bcabef26d47699077df69cd0b2f3a7edc29beb9de1ab26f439c",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 19221,
+          "offset": 11997,
+          "sha256": "3891f2e1b4ecb036caff02789e59c5d0ea03ca73e834e29fd39ee39d94ef34eb",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 19350,
+          "offset": 35346,
+          "sha256": "61cdf6fbeacade24d5812e8cddd27c634ef3f6d1553860dd8e3b7719ba04c716",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 19479,
+          "offset": 12126,
+          "sha256": "5671f5b52432472d6cd26f4e7f69180b28a6867b4536cad18ddf18dac74f31b3",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 19608,
+          "offset": 36636,
+          "sha256": "d1411385ab09d34db7a768c9127080b5a451b980357441c43498369164e12302",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 19737,
+          "offset": 20253,
+          "sha256": "465dfbe013f732beffb03feebc108362b56092bbb13484152829a7dbf02265ae",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 19866,
+          "offset": 49665,
+          "sha256": "d50796af6c0e1b1a8198d488c85f86b1b27ac7eb61082383a1b2f075ad26702a",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 19995,
+          "offset": 38184,
+          "sha256": "e75ef8d17d5baac739fba0bec46e32858f9581437a873fa80fe731e2ae3f518c",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 20124,
+          "offset": 13932,
+          "sha256": "7ad52de3dc865bc4691d2bbccc43fd76b0de46268b86186fd32ce2115180746c",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 20253,
+          "offset": 33282,
+          "sha256": "63ad1b00b9a3aa494b9dfe45b3d228e3271ccbf64322658e52bd1922f77ae6f7",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 20382,
+          "offset": 30315,
+          "sha256": "bdd49285c7ded552b237b62fefdd6985b211a3d24a9415e0af132e06e5228580",
+          "source": "sources/cpython312/statistics.py"
+        },
+        {
+          "eval_offset": 20511,
+          "offset": 14964,
+          "sha256": "bc51fc37e7f9826028feeda53ae470acea95015fadde673bb282ff982e0da5e6",
+          "source": "sources/cpython312/statistics.py"
+        }
+      ],
+      "sources": [
+        {
+          "candidates": 1012,
+          "eligible_examined": 54,
+          "eligible_for_sampling": 1005,
+          "rejected_duplicate_during_sampling": 0,
+          "rejected_old": 7,
+          "seed": 2026121402,
+          "selected": 54,
+          "source": "sources/cpython312/inspect.py",
+          "source_bytes": 130558,
+          "source_sha256": "07ff418cda6eb3f187cdb83b51e7da34e9524ed3cb68235dbcd0efcbde49014c"
+        },
+        {
+          "candidates": 406,
+          "eligible_examined": 56,
+          "eligible_for_sampling": 404,
+          "rejected_duplicate_during_sampling": 3,
+          "rejected_old": 2,
+          "seed": 2026121402,
+          "selected": 53,
+          "source": "sources/cpython312/pathlib.py",
+          "source_bytes": 52487,
+          "source_sha256": "cd1557dedcaa1be0459cd59760c5ebac83a3e412e0e1b5bc0b1a82a19563a090"
+        },
+        {
+          "candidates": 400,
+          "eligible_examined": 53,
+          "eligible_for_sampling": 400,
+          "rejected_duplicate_during_sampling": 0,
+          "rejected_old": 0,
+          "seed": 2026121402,
+          "selected": 53,
+          "source": "sources/cpython312/statistics.py",
+          "source_bytes": 51681,
+          "source_sha256": "c9c338ebe856c3eac401d1a92cf50431e8b6cbf99ff2976cf8eb47e1fca5d86f"
+        }
+      ]
+    },
+    "math": {
+      "segments": [
+        {
+          "eval_offset": 0,
+          "offset": 51987,
+          "sha256": "f560f9e48f3874ee98bc12e6ffef9b49aa89c0ccfd3f055e836106e3acb4d006",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 129,
+          "offset": 67467,
+          "sha256": "3dcb3094f471f446de3149d6ea37e2e2be347dc7c48c44fef35d460c62f54b00",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 258,
+          "offset": 23478,
+          "sha256": "adce9596083b7952a334a868d2ac9ade179b1196c0c38ff1434fc1e39ce89e84",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 387,
+          "offset": 71724,
+          "sha256": "03d92aabedcf94004e4a85db77cf3383fc1bea17bcc4418ee67a484313e5924f",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 516,
+          "offset": 68370,
+          "sha256": "e1e8fdb05222364b464588902f49227f508dc11a206d63e892c7df53dd72e3d3",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 645,
+          "offset": 75852,
+          "sha256": "1dc5d187ed274ef3f501bf0c376d8ee6d26e15f9fc0b41564a542778548f95f7",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 774,
+          "offset": 29799,
+          "sha256": "157834c9a9eeebe28a0512587e2d5991d543a87f6c569892c741d9b1f92f2999",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 903,
+          "offset": 30057,
+          "sha256": "2b2fd8500ac62ac73c5c32838865a2dd0ae64859c7234e938bb6181ed5f8baa5",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 1032,
+          "offset": 35604,
+          "sha256": "7aadad871a515e515273b526618ca26248c1ecb3925ce1989376ef894c47b666",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 1161,
+          "offset": 22059,
+          "sha256": "9b564ca0445f7c579ab41349d198a8308cb63277b54066381fb2e2cae9635756",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 1290,
+          "offset": 129,
+          "sha256": "d8bc1d8442ad6a02e24655c956390a0ab7f9384c1387080967435a0da0e3e6e2",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 1419,
+          "offset": 45795,
+          "sha256": "093b0d7c5a7f79d3d3b619dc6242dad9e4e4eaca1617a83f3d5cc2d949edb3bd",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 1548,
+          "offset": 62049,
+          "sha256": "1c8af3f099df207eb73e329cf4b47ebd8ff344faa1d46be0bb7abe072ec1e1d3",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 1677,
+          "offset": 60114,
+          "sha256": "f92d2c762c2bf6c7ae3286a02bf80f0338b12ff9796120437f2d963264463e80",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 1806,
+          "offset": 19350,
+          "sha256": "108260f12fe74257a4a9f520f7eae420987c930b42cd11507305160b627f734c",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 1935,
+          "offset": 12513,
+          "sha256": "5242d97e61a281179a50223d0eb7744d9216a4b0e588db91c048fedfb4ebe068",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 2064,
+          "offset": 39345,
+          "sha256": "1930f097e1f392463b615b9c7a360ccb3a89e7e4088570d5f7c5d180ad27248c",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 2193,
+          "offset": 54180,
+          "sha256": "7572426d25c298b26cac365c7aeeeca8554b6d857745008785aebf771c1a5159",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 2322,
+          "offset": 23865,
+          "sha256": "fce07c57f837970a2e4d69edc0786f7a492fd9f5998ef0dc396d49f3ad3cd6c3",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 2451,
+          "offset": 81012,
+          "sha256": "969ef88442d64c404664266c3109486a64912a9904dce0f5f6700d8cb02480ad",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 2580,
+          "offset": 68241,
+          "sha256": "a1354504d8e58a6a451a06155ba91c6a140073a31e9185e5fc0e4eb6fb71baaa",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 2709,
+          "offset": 32895,
+          "sha256": "cac7cb9e2ed4c3c5ef48c88b325ab5021e53d3014ea0a124abb2c521a692b5a2",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 2838,
+          "offset": 74949,
+          "sha256": "d77fee579ba9034b6419d705aa6914eb664e5d35f6c5652647b387ef86865a3b",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 2967,
+          "offset": 16383,
+          "sha256": "2ef8717b138c358bf3e2c2766b4dbe62cfb3e557517bc33eb1b1a9ff974d3f35",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 3096,
+          "offset": 29154,
+          "sha256": "16224789324c1abd4c44c433914156f4988e8bff47bc1eefeebb158fe642426b",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 3225,
+          "offset": 61146,
+          "sha256": "9b89211fd59749918169fd770b6d833f42042ed200e6bc2882ef7fec1beec9d4",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 3354,
+          "offset": 37668,
+          "sha256": "38dc54403907429cae09fe243111ab35bd06e66f8eda44ed4bb4bae32289178c",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 3483,
+          "offset": 62565,
+          "sha256": "a3f26d9baf14455d5e1eb622652078d5249bd0efed7198dbac4a0da50f8efc64",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 3612,
+          "offset": 43086,
+          "sha256": "0dd85a4b660ea46e9b31a47fd1060652b45eb03bffda100b823185626e57e10e",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 3741,
+          "offset": 31605,
+          "sha256": "6495c513e0aa9dbb478cc59dae2e1462250b509ab5057787122a5377b802123f",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 3870,
+          "offset": 42957,
+          "sha256": "3de8edb7765c735c499e96be4f0f9bd06df8160e3056a77ee99440313e19fbe2",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 3999,
+          "offset": 40764,
+          "sha256": "48759afd9131bff9cd1e8e71168519d9fe77f14713c93817afc31e41eb30272d",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 4128,
+          "offset": 50826,
+          "sha256": "3794b65934beb2d52d1961bd091a552c5fb013b6dcf787d665999c2e1abf2465",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 4257,
+          "offset": 76626,
+          "sha256": "af4e8eab99c3fc0a6135f0229cdfb678f57b086eea40b2d877f4cd2d044f4784",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 4386,
+          "offset": 11868,
+          "sha256": "e8a199cf112079b6efd81755ddc61a64b7ab4f9dc3fe8b477062324e42dddcda",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 4515,
+          "offset": 56889,
+          "sha256": "c4be4ac523e627aec1f7cf328f3826a07d826446ebd9b5fd318faa7c091b23a7",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 4644,
+          "offset": 39861,
+          "sha256": "e9c8ba6f7fcbff70b44b2b697150f19a9dfece1670d80a23f6e3834d4f9b5568",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 4773,
+          "offset": 68886,
+          "sha256": "80a8fb89ad50f30daaa066971d4b0633894fda25b9a9b42aa1a59bda57eb9325",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 4902,
+          "offset": 64758,
+          "sha256": "7bb2c0f77b028542e331c9806bd76084fd39e55ae8d28127d4c5e62e8fd9c39c",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 5031,
+          "offset": 26574,
+          "sha256": "a0ad1771d86b469cc99fa15466766ff21886bc8885c004978457e17980cad6df",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 5160,
+          "offset": 63339,
+          "sha256": "8920ba110f5d3038fab2da3f4981694ae77746ffe7789b93196a8697212dc4da",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 5289,
+          "offset": 70821,
+          "sha256": "08bfa444efd0b57051aee74e86bbf128a2db4b89ea34526340d5c56dc0516eef",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 5418,
+          "offset": 71079,
+          "sha256": "e8eb4b1d53869deff25ceaa724f9f827f3a9d06d1e9d975134bbb9a8f3b245e0",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 5547,
+          "offset": 75207,
+          "sha256": "b767ccacae49bc62e7b18b1b7313826ec7c9c9681dd0707740a6b7eba79badaf",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 5676,
+          "offset": 29025,
+          "sha256": "9c0f5fb7b3db76083023e242f9b3dce8375b9ee81a73ca29fde48e1964fa48ed",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 5805,
+          "offset": 5805,
+          "sha256": "d0282ae76b3050f80b186a9e38fbee3670ec1adf63b476bfdd54abd8e1d6c688",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 5934,
+          "offset": 47214,
+          "sha256": "363c3cac5dc9113e6c1268035148f904aea5c2d4fa1d6376669c0b36bfa1becc",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 6063,
+          "offset": 18834,
+          "sha256": "38a2857f2c647a3907dbe3d953bbe7fda2545a7cf6f3a9040374833a8ae3e754",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 6192,
+          "offset": 78690,
+          "sha256": "bfbac7844980bc895bd46c100ef37ef3d4c9f12c679d7c662c90b568fd53f309",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 6321,
+          "offset": 39990,
+          "sha256": "59a7432c94c4aae10f72be2fb58c02765fe09319f6298b4275c356fe3482e28e",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 6450,
+          "offset": 17673,
+          "sha256": "8001351bf2f3310f8b7c1d9885767e1d566834d0f0ea15ff563b59ea5169b595",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 6579,
+          "offset": 55470,
+          "sha256": "08aac285ad3ec6bce634a680bb0886ca4a953e97fe9a0b266c9c4fa23196cb8a",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 6708,
+          "offset": 41925,
+          "sha256": "c19c957e42773d74f5178de4e8630e9ae01e0e5524eafd2ac8cd85fed50a2064",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 6837,
+          "offset": 75078,
+          "sha256": "d6d32077456fd5dfb7494ae93cec5c357d713edf85ffe1038c221a8dca0c88f9",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 6966,
+          "offset": 33282,
+          "sha256": "8b80c3fa2b1d13eacf55b5af6ff1d8f637d57a3e8cc5afdf247b38cdbdd2437e",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 7095,
+          "offset": 7353,
+          "sha256": "e28f2a278cd22cf1878ff3e126e4630a9f35fa438fb2761c5cbf30bac59cf39d",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 7224,
+          "offset": 1419,
+          "sha256": "8bd9f3ef9db1422e661ce3a98b4c65556fb0f040ee80895acb10ad30df3ce5b8",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 7353,
+          "offset": 26187,
+          "sha256": "3a4db3743b5ade4b82a971ee8dd94390bc8a8daa8f7618e7596dbb2058774b55",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 7482,
+          "offset": 38958,
+          "sha256": "14760794269e926ab9467dcf7156fae4ecffb87f357ed0ea8081ed9d1f2a50b2",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 7611,
+          "offset": 3612,
+          "sha256": "59e44dc15175b0e84e2b4985a5dc8b8de7918bc410c347e51a3ac2289fe32b9a",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 7740,
+          "offset": 34572,
+          "sha256": "603406e251e8e8018a6cb04a8da5f745c3ff934b82aa644a2c76af4c046fbf8b",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 7869,
+          "offset": 28251,
+          "sha256": "ce551224ec39a809b494701231d11566edaf3294458a85727d6db31af2b4a728",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 7998,
+          "offset": 54567,
+          "sha256": "de31979dd203b12742a9b4232b5e414c650e6904bd44549a74a817af834dbb7e",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 8127,
+          "offset": 1161,
+          "sha256": "8861d66e9098e8dfdd2bef05d45037906aa895da541312735da3e7634f7b1bd7",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 8256,
+          "offset": 21414,
+          "sha256": "0320b6e26f044d1a26d27446a9df01812bd68b1938ae684c2d46e3c3be373d9c",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 8385,
+          "offset": 70950,
+          "sha256": "b96576218db6eb038deba69edcb55481dfb04ef300a3aef19f07dc9744b14aff",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 8514,
+          "offset": 64113,
+          "sha256": "66db0558d4d13e17adfdf5a29f7a87e9419d7d9e299263a099bdfcb1c90e3ced",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 8643,
+          "offset": 24381,
+          "sha256": "ef6aa71885bd17b4b57f91f8f52930a57d7d388a1fccdd44e92bc67c08f94a45",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 8772,
+          "offset": 44247,
+          "sha256": "d8765d56be5c38a5ab39fe7c1ae394d0b6c88e465843ba119d05adf84397e2a8",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 8901,
+          "offset": 79077,
+          "sha256": "9d6ccfd6b98eaf0fce294bb056fb628f2aaff799a52354a5b1aa19d8c81e66d7",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 9030,
+          "offset": 12771,
+          "sha256": "a12d5904fbfa7324c940904cd12a5d192b409c62d42f340767b7b268c01a8bd6",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 9159,
+          "offset": 11352,
+          "sha256": "814e888ee384a7176ed0ed8b394b90af7812b924dd746d86b6eb8a22340e112d",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 9288,
+          "offset": 49923,
+          "sha256": "0755a01dd3e0dbd918c219d4977a792d97c088d2331a696b3d9dd3ff41c11fc9",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 9417,
+          "offset": 14835,
+          "sha256": "184e2899253d3a237f786158599896f1e5a3f259069e69f5a00eeedb42de3571",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 9546,
+          "offset": 46182,
+          "sha256": "7c2247abcd5ae69c7d15de1d8624ac1cbe8e9974519218c14ed7056fc79b1762",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 9675,
+          "offset": 79851,
+          "sha256": "cf8fbcfa425e9601c01e13462323977d2563520c4773aa87bb50fe6f0c6a971d",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 9804,
+          "offset": 9546,
+          "sha256": "9a4e956237ffa932f56ce8feb3cca4121e299cb78413129d13294f6d50312835",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 9933,
+          "offset": 14190,
+          "sha256": "cccf80e35e03cde0f4a9508a2f3a2553bc808e65a9e6b44ee3f9945e1bfbdf48",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 10062,
+          "offset": 20640,
+          "sha256": "ac3e29279d54967c068bef02b2c256a023e761c270b7087769cd6586635ed4c8",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 10191,
+          "offset": 71595,
+          "sha256": "0740484c3a5709cd490b45f3c707c4cf7aa1eadb01a9c18aca0f54421fa0bef6",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 10320,
+          "offset": 80367,
+          "sha256": "1604e4e56877582009ec2010b88125a2c88567b88dfdddce10ef868ddff7d7ae",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 10449,
+          "offset": 79722,
+          "sha256": "86c034191a6bf8e4339a18d2072862b594d2d520e5be7f26fab5c7c39b330717",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 10578,
+          "offset": 6708,
+          "sha256": "5dc68a24af429daea14a53ea07a90cbb858e996839e2e1c9cae9408395c49bca",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 10707,
+          "offset": 58179,
+          "sha256": "1e20450d9f447a8fc04ea79a00f1571e04522bb78421728ae182e1aa13ba3048",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 10836,
+          "offset": 27219,
+          "sha256": "0ad65fecc0a0943c3edc8322298b108ed17a1479d0481971751936e973780a78",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 10965,
+          "offset": 32637,
+          "sha256": "76c055a487f1c576373512b5bd96d721f3a7956a3b723f1ff36619962950ab5c",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 11094,
+          "offset": 62694,
+          "sha256": "80fa1a7bcc9c100d4243726a0970552d2f7056b4003c4df296a485a597c54e53",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 11223,
+          "offset": 69273,
+          "sha256": "a828acdaa4eebfbee56dba16a1395dc173d37c95f11175d99c8b00e5b0e9ee26",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 11352,
+          "offset": 17931,
+          "sha256": "2c3051e3c4a71c13188792a2f4433e5d2dd2192a55a9ec358bb7ddcf8a534249",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 11481,
+          "offset": 55341,
+          "sha256": "1c5ade73cef4aa66f3d2d6c0697784be758c96aa2f7b3d718c15829306f55e9e",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 11610,
+          "offset": 23994,
+          "sha256": "a87dd5ea7677626fc90f6404c08983d7fe2ebf9cc36342775948d55eec67d86d",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 11739,
+          "offset": 6450,
+          "sha256": "7961db373ff3d998c41514d4218918bef0044032d4ec20b3a08d67c962b3198e",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 11868,
+          "offset": 48891,
+          "sha256": "4e194fe46ae3faf27dfbae9f83b6668e0b7cdd06954c5012a6735ab70c2c2f16",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 11997,
+          "offset": 73143,
+          "sha256": "ae5b6b5d619c75c21294ee77ca09ae3750425c5c6e08d890d69bc62af075ae4d",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 12126,
+          "offset": 39603,
+          "sha256": "9d1d499699f105bc0c0d149a48e9e134c0bd03403046a6ed9ec4546efc02de08",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 12255,
+          "offset": 13803,
+          "sha256": "6ec28d91bce78eccb4a98cc93d364860de3c146230b5065c7249c21c055b975d",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 12384,
+          "offset": 52245,
+          "sha256": "a8eac3b4767248a45798076f01ae696d179740b6607a636472eeb159586a93d7",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 12513,
+          "offset": 78303,
+          "sha256": "fbe6ebb48c9c771eeb907d71ba5d8ecb0e3ebe0c3fd893991e02b9e94825a2d0",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 12642,
+          "offset": 25026,
+          "sha256": "dfd98e008fcead618796e4e00f016b723ba0aa3482b0bfe3e6c0c31a58dd32f4",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 12771,
+          "offset": 80496,
+          "sha256": "493d5b95dc805ad288672650fc759d986caa8cd8dd1d6cd429fb99ec1ffe1971",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 12900,
+          "offset": 3483,
+          "sha256": "a2e93523fff8fc0fdbbce789479645ecf530ce8661319f97252bfdd64e68316a",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 13029,
+          "offset": 60759,
+          "sha256": "cf34f4b77da6bfe6dce38a977fe5bc7bc739a3c088e610a13cf845339d934ad9",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 13158,
+          "offset": 1806,
+          "sha256": "4267b695cffb6e7e807af62fb3e59401b23217592eff985155d1e68075d67fc5",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 13287,
+          "offset": 4773,
+          "sha256": "7366c3a0139dbfd29b38525d46dcaf80830d67144a0bf03907bb6a200a784450",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 13416,
+          "offset": 68112,
+          "sha256": "8b27c3f7f0469b2e2f10d8e06804d3045afb3e4f83449a7f0a1b425443993135",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 13545,
+          "offset": 21027,
+          "sha256": "06e6a99e49d5d1741dfea9c4f9eff3daef415f83f7298d8cb6f974b62e5da142",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 13674,
+          "offset": 77658,
+          "sha256": "ecadba7f79efe5b2127e511f3e1e298939294ae39d5fbee61f7d0e618e54a579",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 13803,
+          "offset": 66306,
+          "sha256": "54a1e1b9afb7703bbc1539e618915b2cc1c64e670757a3a6f3b163130d01eece",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 13932,
+          "offset": 9804,
+          "sha256": "ea86731826522fe4eaacbc79159a52694c2002c130701a185c1d4e6304e908f7",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 14061,
+          "offset": 36120,
+          "sha256": "c354fad405e50b30f7b7cf20dc21c89f8bbf934ccb103d9089475ffda90d53fc",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 14190,
+          "offset": 14964,
+          "sha256": "c525a2f122c403b7e67a245ea250bd52bb728f3a532ff6a106c500e7f37cd9e9",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 14319,
+          "offset": 76884,
+          "sha256": "f706033cdad54ce463d976e0363d90e38fc749b70f011a8ad5dcb3f790035576",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 14448,
+          "offset": 66177,
+          "sha256": "75ef9c952d89e66284ce51d3eb45ec4981f57242a97b1c12cd27200ea07bfd49",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 14577,
+          "offset": 4515,
+          "sha256": "42df984bc9b0439deb37678ed7d11b6d5d441960c74a46b64df689f4fcf5fba8",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 14706,
+          "offset": 77529,
+          "sha256": "0b52e0cba3e0c98d99a3f3eb55656983250d2e54d47bef6b779773c821789fd0",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 14835,
+          "offset": 27477,
+          "sha256": "ba9745bdbfd38744b6016c94b22fa9bc0913b5209b42a97b84c6246eddf2c57b",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 14964,
+          "offset": 44763,
+          "sha256": "803fab646b407d02b2e873ab34ef1fe38dcececff7eb279bcfa197fca05fa500",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 15093,
+          "offset": 35991,
+          "sha256": "de872bec22b5962c77051551d6c6b6aa9ff35e36059e15db79386c4dba32d416",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 15222,
+          "offset": 66435,
+          "sha256": "b52b731904c954974faa7a6d65bbcba9b8fddb5456f049bce30a5309398ca9f5",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 15351,
+          "offset": 44634,
+          "sha256": "addc6a53e766dc4ca9332368123088a648fd78158daf9ecbad562ffb2af1922d",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 15480,
+          "offset": 63468,
+          "sha256": "1f066c6cacb74fd024fb283fa46abaf2046277bbd190b044700d5f8f1e478a88",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 15609,
+          "offset": 35862,
+          "sha256": "b1e7376ab3f624086b7688ff3ff0fca5d1b4f6e4d706e4959cb54ead94b76f55",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 15738,
+          "offset": 1290,
+          "sha256": "444b5bebe9c2c9f202d10bde555f9b018be93a6e08ff3bae1fe39ed2e2cc38ad",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 15867,
+          "offset": 66822,
+          "sha256": "1dce1b428dbb18b0d749bdc5262930b4c8e4abb5605be0551afc306a4d63cc6e",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 15996,
+          "offset": 66564,
+          "sha256": "7f5cfa9ff1a3e28137504921de375d968b950a76adc39f1e82593845a2e802ca",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 16125,
+          "offset": 36765,
+          "sha256": "2d79bcfcceb2928ec52652ade72ba3e87caccd87e32595752551b4af7b8b8c69",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 16254,
+          "offset": 5676,
+          "sha256": "1919f76af563f64ad696d820c59774e6578df52892c5c7c11add882526a24636",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 16383,
+          "offset": 13932,
+          "sha256": "0042a9ab76c220e49af169c6e4fa3308cb1b42fa407d9d9043775695bfc5c1cd",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 16512,
+          "offset": 19995,
+          "sha256": "00133bd9734cec63fc15852473410fce074017dee9175d7a46e834c8ad54bb3c",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 16641,
+          "offset": 28122,
+          "sha256": "9582cbdf4470f4af4bbe6ead5816bba06ed1e982a1168dff2a82acf77f1e621b",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 16770,
+          "offset": 10449,
+          "sha256": "08542c389328964287235dafd2a96f0b05c2f90a51b1022339ebc46c74f0fa3b",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 16899,
+          "offset": 7611,
+          "sha256": "46c03cba5861208d29a632e58c98a1f0da4f89d1abdaf3a731047e99513fbba8",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 17028,
+          "offset": 19092,
+          "sha256": "fc1ae9c12d0d1078799d00370ff01ed2cec550d25e1cd86658ec1005377936e9",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 17157,
+          "offset": 58437,
+          "sha256": "26c28452fd456e680384a145120cd74275763aab19189d824bf924712508d709",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 17286,
+          "offset": 50439,
+          "sha256": "10be8a193b1c2469f9ce3f4abddff2a9146025fc25d335f1bb3d72633886548c",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 17415,
+          "offset": 65403,
+          "sha256": "fd36e88e8f38ed643fa3e7fceea3d31c5d1eee15238aacbf18c24b79a3ba757b",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 17544,
+          "offset": 71466,
+          "sha256": "ed9144f8092354e73003b72ea31756fc6000acf7b2da1167ea63522709d67f08",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 17673,
+          "offset": 12126,
+          "sha256": "fa5103f3281b8b62ac50c370c2681f3644bc1fb10f6eeeae7b6b352352022f2b",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 17802,
+          "offset": 2709,
+          "sha256": "d001f85c13a5724e6228c4837c1385c1569337dd5c86e752c007352496f70472",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 17931,
+          "offset": 15996,
+          "sha256": "8321d8a2f8277770b06617f2d01c3d6c01f0db3f7b1cff3e5cada5ad82948cf1",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 18060,
+          "offset": 15093,
+          "sha256": "5b5bf1a36514d08958e451ac786513a4ab2c2123fe567acdd8f1a6c46f51a330",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 18189,
+          "offset": 34056,
+          "sha256": "cf4688104c4510fc16293886174b3ca07a3068f0e783fd71d80379e6f2e86247",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 18318,
+          "offset": 44118,
+          "sha256": "08ad789b4aa98d02b5f6c9fad75838bd6cde43c9bab3d78601e7212b409acc99",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 18447,
+          "offset": 39087,
+          "sha256": "b2957925171f57a72f2afff5a91ad140859096f4f090f84295e194ada42ac606",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 18576,
+          "offset": 43602,
+          "sha256": "09dbf69402f4c79fee5cb5a736614129a75e759d4e2034ce5348d76068d46997",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 18705,
+          "offset": 73272,
+          "sha256": "ed591d0cf5fd79fdbf436e9a86a2e8351c00ba74188d068b99ea77288dc75f9f",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 18834,
+          "offset": 77916,
+          "sha256": "07770856b1edac22694b00866cac8735b21e975872b63d13fe28eeb75dd09570",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 18963,
+          "offset": 22575,
+          "sha256": "7ca9d883e4387a43e8e8f27dbd9adf8cb99b7cc5266c49fe8135f0ade00e1e9e",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 19092,
+          "offset": 38055,
+          "sha256": "89c0af554c9b693e661e727bad15fbe4c377bbad7af01866748c2fa8aa57e499",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 19221,
+          "offset": 66693,
+          "sha256": "57a8bc6d2b0887f1c86e9ad5601615b633c833ef0425aa10f41ff3fcd88af80a",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 19350,
+          "offset": 25671,
+          "sha256": "8984d5467d3cb7e7a5a0cb24cbe7b33ad4c03e3956c6b35723773b129cc43174",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 19479,
+          "offset": 46053,
+          "sha256": "9aa6dd024d87a4b52dd03b57a4c9fce22760ee20e16ac83e7206c2e6f08d8e18",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 19608,
+          "offset": 258,
+          "sha256": "cddc34c4dfc1038390afb8d088ac86473540efc800aa62888d266b3a0a66b7c0",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 19737,
+          "offset": 69144,
+          "sha256": "ad5e1e2896535f282b5a8dd624dc6c62283ae473ea414a161a68babe5f3473d2",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 19866,
+          "offset": 24897,
+          "sha256": "7ed75f95e4597e95e2de1a8cacf696edc1d5b3b6be46a3fa2408f524adaed186",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 19995,
+          "offset": 79980,
+          "sha256": "9fad066690aa229db3ab71565f5137c61c8c92250f92318e103758a50b3d84ef",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 20124,
+          "offset": 45924,
+          "sha256": "6e890740b38f470e71f4460ccec07d670e163e52cadebf1f7cd73883bfc1af6f",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 20253,
+          "offset": 30831,
+          "sha256": "6922661a01d63950e874bf5a82acd5db6fec44d6c534e0632546bb4401e82a8a",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 20382,
+          "offset": 20898,
+          "sha256": "393cc5148f257823dddafb96a3231817811c10d9c144e0c33bdd31d2f7fc7e59",
+          "source": "generated/math"
+        },
+        {
+          "eval_offset": 20511,
+          "offset": 14448,
+          "sha256": "6799404b7518b33b45cae813f96968ddf2da30b1affe813e817c3741c8e9d3fb",
+          "source": "generated/math"
+        }
+      ],
+      "sources": [
+        {
+          "candidates": 635,
+          "eligible_examined": 160,
+          "eligible_for_sampling": 635,
+          "rejected_duplicate_during_sampling": 0,
+          "rejected_old": 0,
+          "seed": 2026121403,
+          "selected": 160,
+          "source": "generated/math",
+          "source_bytes": 82015,
+          "source_sha256": "3ac8a1a5f8be4cab516d25b5e128759edcb6fcc6e144bedceffb4e22de27af4b"
+        }
+      ]
+    },
+    "text": {
+      "segments": [
+        {
+          "eval_offset": 0,
+          "offset": 22446,
+          "sha256": "c13fddc07138f14ceb6160e23a26e8e1e0240e8830b9b3678f7fa515786f8cec",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 129,
+          "offset": 95073,
+          "sha256": "2a2fb511ebcd714ebaa348007ac05a4da44c676fa15384eb60991459dcac0ee2",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 258,
+          "offset": 81915,
+          "sha256": "ed6928d9fbc93839561eae0f9f5d6b12b437446a69deacb651de5a7b62bd7c4c",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 387,
+          "offset": 101910,
+          "sha256": "0c138ef8bc2ce65389ed190f038df6f744b33617ef42c665f88967db7869f48d",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 516,
+          "offset": 64113,
+          "sha256": "03794742aeea3480e84512acfdf9e5d26d035c01b71fd285c70287c2e6066068",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 645,
+          "offset": 112617,
+          "sha256": "56487c062194dc6dc8ad22d4fecdcd1428c20b1386a3983c35a1edf602b725e4",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 774,
+          "offset": 25284,
+          "sha256": "5d4f0225c76fb0d19bbc72a5e9191031058a65086d18aa7bcf50b0d491c9598d",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 903,
+          "offset": 2064,
+          "sha256": "55af25c8f951c3a396ad537ce5ac08e4ec34413688ce6f2edb11f5997d8f400a",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 1032,
+          "offset": 33669,
+          "sha256": "607855b5faafd76e2512d6c1c7b827e448088bd0f24e5978f81df7fe5fb5b0d4",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 1161,
+          "offset": 13029,
+          "sha256": "50a8e519b6fec195337895d58ba08f144290e2afa75fb05f57625aab05deecf2",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 1290,
+          "offset": 46182,
+          "sha256": "983ab7c88a9a30784771cabfce734180f7d2fa486bc3b7e233e3f391a43002ec",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 1419,
+          "offset": 50697,
+          "sha256": "e03b317162a901944db430d874707859e66c2045c3de2bcd3c68c99950700f94",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 1548,
+          "offset": 116229,
+          "sha256": "a2bd719cc2aa8d41e405bd0d6d4e37fca78c0a8dd563bc5fd222c435e9794565",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 1677,
+          "offset": 51600,
+          "sha256": "d02ce194934c56f971fec2f0e4f1755aec0c84f2ee529e57eec2bff22440f385",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 1806,
+          "offset": 86043,
+          "sha256": "9e87491cc3588cfed10010e035add8770f6fd61320790874f14f9a7c13833e0b",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 1935,
+          "offset": 47214,
+          "sha256": "07f580b17f9e626e5059800bf15527cafdbd509df55c6bfa64b1ac7bc5bef8b5",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 2064,
+          "offset": 102426,
+          "sha256": "2fb6b6adf016c8fec0efdf01c6613f39769838788036656a08e95eada8c42784",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 2193,
+          "offset": 114552,
+          "sha256": "030c87e5879f628e3185c8b1f895a96a0935572dbfa1d43703f64522f56138b8",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 2322,
+          "offset": 36765,
+          "sha256": "2cc4fae58dd7a0a5606bcfcf1e4297432d336834d49011d42e5dd110543d0736",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 2451,
+          "offset": 110037,
+          "sha256": "f037a7e69209be577420f4c6ee8b00d1d3ce08fde383bb111d18740ba177224a",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 2580,
+          "offset": 43473,
+          "sha256": "41cbe5bc57d1aa7c2b467f4c0c4ddcde01db806674d082f790b38ffd297747db",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 2709,
+          "offset": 14964,
+          "sha256": "72ee164213a114e18055cd98a9718331924324b034427f7b825827a87e5b7c8f",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 2838,
+          "offset": 21027,
+          "sha256": "a5c346fc74d2529baeeec7449cc319fbf9cb0565ce76b5ddddabfb8b1e9d3035",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 2967,
+          "offset": 21156,
+          "sha256": "9abdd3d0bea51aaf368a3856b6942652801bebe3cea3ef023f87289dfc64b727",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 3096,
+          "offset": 65274,
+          "sha256": "7dff3c497229c9f4972b222b849de727daf328e6402772a590da924cb65f9594",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 3225,
+          "offset": 106038,
+          "sha256": "6c0930bf657c88cd424d963e94d890d859e5081d4b202a977943d1bb74ee953d",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 3354,
+          "offset": 54438,
+          "sha256": "02983af6aaf8931871e8e08b55293f6b61e33dc9a69875585ee4ce7fd33597c6",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 3483,
+          "offset": 55341,
+          "sha256": "23d9cf9d9dc4b6dcef8e44939abe50d4d00683691cc8e94309897b04b7ab1a0a",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 3612,
+          "offset": 14577,
+          "sha256": "01919b9308da492d5dc7f66da501a8d37359890248676c04be5e68fa2ea5da8c",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 3741,
+          "offset": 19608,
+          "sha256": "a727e14fa0ecb26eabc29edb7b9e613eb0d2a9924a8be939b7922b5aea017165",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 3870,
+          "offset": 85140,
+          "sha256": "bb166f2d2407b14ca31e724e897d859b2c13f28a19849501baaa5a2016f6f5f6",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 3999,
+          "offset": 121776,
+          "sha256": "695921597af129256abca51ffca901a62ecdd6ebed88fdc5138797668153fc60",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 4128,
+          "offset": 92751,
+          "sha256": "15b4319f59eb08ac20b050926b81054ae492cd814d97876bf5cb083f1ec459c5",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 4257,
+          "offset": 7611,
+          "sha256": "9e68610903b519f310fd4969386a0d9f7e723677b0928e99296f19a14e51d235",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 4386,
+          "offset": 30702,
+          "sha256": "db0856ca67440f6dc2382aea638960d0d5c673e9096a15602b11ab50c93284f6",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 4515,
+          "offset": 74562,
+          "sha256": "e92fcaccca4ce0762579a077705370cfc9d334abc422c5a53ea9cdaaa6194193",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 4644,
+          "offset": 45666,
+          "sha256": "95e684e53815aa89601ef2b9a1af96fec618f8af228643c97fd8a26da4de642e",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 4773,
+          "offset": 14706,
+          "sha256": "d19236c5c0278bb3ded8bc504189e2dc69a2ed7c7300053c75a4d2265d558018",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 4902,
+          "offset": 18447,
+          "sha256": "7867abda91aeee9ad01df2a8a2411fbb9eed4a9b16255412e9d8a1340144128f",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 5031,
+          "offset": 69789,
+          "sha256": "1c2dd1e698a34122c93c8c20a491c3160cf85520f4b862b0c3d3bc9312447b41",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 5160,
+          "offset": 9288,
+          "sha256": "6d8c7d25b605df3dc1c1a07a531e6c638361091210ab14321437dbcaa46ae19e",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 5289,
+          "offset": 6837,
+          "sha256": "bcf220210d4caa8adee2dd47752706ca8a82604d4bf9604e5f268f9156f53405",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 5418,
+          "offset": 18705,
+          "sha256": "0347919727bc905f29c056d8688e50d5be2a91b9597b5ef80e3ab0b1168cbb3e",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 5547,
+          "offset": 44763,
+          "sha256": "50aa22d8f5fd603523e027350bbb1818c171ecc392178f5200754d3c937f7816",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 5676,
+          "offset": 44376,
+          "sha256": "8b0791e93b1264b8e99545cc502a5d25b73092b9dbde27c84246009f3961fc9e",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 5805,
+          "offset": 98814,
+          "sha256": "1e2459d80a56e090963c435eb11e1bf447c150f154ae818fadc9a849b32892b6",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 5934,
+          "offset": 114681,
+          "sha256": "ab253518dbdf4098bd2083ff6294d9c75a0d3fc64a9376f51b1f2eb2e3f92e8b",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 6063,
+          "offset": 118680,
+          "sha256": "c9570ad1e4a20eafd226c9af14cb591c48fcfc801cb01fe63b8887e7c9a74315",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 6192,
+          "offset": 25413,
+          "sha256": "23149e6a0266f63fc2734685de2144508ffa20b9beabc41cd9bb81b386a112ba",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 6321,
+          "offset": 40377,
+          "sha256": "d09c1bdf9273d1e68796ed8ce55ce127be1d8670e66684b67d8b56850a7b04f8",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 6450,
+          "offset": 36636,
+          "sha256": "3e93d40fbb5a72df8bcf8c09688120ef4dcfc91ef1ea6def65173d4d98675aa2",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 6579,
+          "offset": 33411,
+          "sha256": "b0977266cbc6c9829232c9067480e9d068be33c7246f504398ffc567784332a3",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 6708,
+          "offset": 50826,
+          "sha256": "acab9c2bba8f67fc3da1cda48ec7b986b5416282d47edd5bf062156f3d7ea9ac",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 6837,
+          "offset": 34314,
+          "sha256": "e2868b3ee172230bbc29d8372916b24af89b9d6e00f21eca90194369d25c172a",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 6966,
+          "offset": 55986,
+          "sha256": "da30c0da73fa8061bdd110eb2c84bee9232606ad8f3315a50ecd1d5237974b05",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 7095,
+          "offset": 24123,
+          "sha256": "e44eed1a38cface67300d40742c243437608038e237c65fc56100e60e69f3285",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 7224,
+          "offset": 120099,
+          "sha256": "30f088ba84a5e32edf7832329664119facc9960d3ff15fb9e89d86c512145669",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 7353,
+          "offset": 120357,
+          "sha256": "1bd2d1d6637535648971acbc4eba10919d50790ed523d1f617523d4c1c6186ce",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 7482,
+          "offset": 5676,
+          "sha256": "573186cc6548b5b1bbf038c23dcf5ca977683bd93c20aee72f67d314020dc889",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 7611,
+          "offset": 92880,
+          "sha256": "52a4add080a0801dbe9b53c56799a4e3ea469a3ffc58459e533eb0d51ef133e1",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 7740,
+          "offset": 12771,
+          "sha256": "4cd44580ab535cf5920bf49baab8977aaf380035969df8ab43317488bf25ae8d",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 7869,
+          "offset": 3225,
+          "sha256": "1343d327a476781ae2aab7831d8aabdf9c04a8bd3a3ae581fc7f219586abd487",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 7998,
+          "offset": 71079,
+          "sha256": "ad2a7d4944f62e43603808865903f861a2452b8858cacc3e2c98e613dab299e6",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 8127,
+          "offset": 106554,
+          "sha256": "57433dfedbff27fb9fa89dd35f13db33f8849534fda817ed4b98e3a4b431c37b",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 8256,
+          "offset": 75852,
+          "sha256": "e21a84e0f592ae2959bc106ad2e8e89da04ff6b406d7c8d122fdf2833fe84784",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 8385,
+          "offset": 93396,
+          "sha256": "d5961f3cef29ce7456dab0d3d23d74d759fc820ef911d806b2cdb906e95a2ab3",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 8514,
+          "offset": 118164,
+          "sha256": "794d40018b0cd3c4b3dda903fed2c29866bd4e2478f6f0f5372608bf9edf3ac9",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 8643,
+          "offset": 22188,
+          "sha256": "ff2519557ee8f9922fe618bc17d41a1bcd20adb2b92619472b17fa514878e74f",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 8772,
+          "offset": 2451,
+          "sha256": "f0b863528a78fd9fb27c0972e5e38ed6f01786b8f280184371f84eda46cd05aa",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 8901,
+          "offset": 31218,
+          "sha256": "b38ffa59abe9fccf9bfe26172cb2de1d648daed798d06b4634a843c777cc08d9",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 9030,
+          "offset": 48762,
+          "sha256": "1bc11bb146b7d0aa6f58bbe9f7aac7295c935ffd5da6a66a60292e60cc50e214",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 9159,
+          "offset": 5031,
+          "sha256": "c7f9ab679c087295dde4cb94fdf5c9b05992f233d0e4d52aa3e0d15aa9e25164",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 9288,
+          "offset": 18189,
+          "sha256": "fa9e1d534d543de2981196fd1dac25b33ca7c8ecf44033758adbf49a6cd98c6f",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 9417,
+          "offset": 73530,
+          "sha256": "34ce6cfcd11a3ec96e69e797b694658ad79672439884e6a3f59b063a6873a379",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 9546,
+          "offset": 16641,
+          "sha256": "bd28eb63b8f5352edbe99ab809b2842bba3967b8c4dec0fd2815bbf84227336e",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 9675,
+          "offset": 70434,
+          "sha256": "084c388632e70687242ad60dc6232ec45b8b6a3d01274554f140f0ed9eea17a9",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 9804,
+          "offset": 101523,
+          "sha256": "1dc4b372860dc4c008e4e343bf27fb4acc9c25bed4789e352c7b55d03d87e7e7",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 9933,
+          "offset": 30186,
+          "sha256": "ed55ab39b37d3548c15d4c14f4a70ca184826d4b2cf05dac9fad0ecdf661bc5a",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 10062,
+          "offset": 89784,
+          "sha256": "4cb7714b9bf16dc9818d95212ec18f87d1c52d91ac58c390e819c6d7ac3d03c3",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 10191,
+          "offset": 80367,
+          "sha256": "3d51fa7ad84e8d35890a1cc20de329e54bfc573dff2dd008883cb107cf775935",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 10320,
+          "offset": 35862,
+          "sha256": "cb58edac6e2885fcbe17a11660b8765d5e75cc6c3f66069dc827e0dbaaf87cb1",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 10449,
+          "offset": 31347,
+          "sha256": "9aa64008519853e3ad3e7ac2d031b9e4cb931680a3bd6c44be2b5120c9f9a19f",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 10578,
+          "offset": 15609,
+          "sha256": "08619fd701126a572d4a9c8e354e0a87d2b4076ee69ab39baeb55e11c46987c8",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 10707,
+          "offset": 76626,
+          "sha256": "55b7bde0f14f2dd34f55c4b9fbfa3ed5abf532ac1ec0e73f3f6e37008d5a9898",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 10836,
+          "offset": 774,
+          "sha256": "1ff63c1414456b36512845704270593091a007d672cd7b0c41c291c168eb18e3",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 10965,
+          "offset": 26703,
+          "sha256": "92bc595c9528d3253deef6ea5e5213c3fd8cd67fcd9345c09f27e1937ccbab07",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 11094,
+          "offset": 90816,
+          "sha256": "f951e63e3e6a1e814246bcdf86e9ab64c33f9c85836a236bbb237ca883b1641c",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 11223,
+          "offset": 34572,
+          "sha256": "b376eecb489d4be11b0074b830b60026b722ff48d1f6f50e0aa4441e0269a5c7",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 11352,
+          "offset": 61791,
+          "sha256": "5059956d7fb76c23b33c2f35e64ef0554d973251c5e96cd7bbcd93d7ee8fd18e",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 11481,
+          "offset": 118551,
+          "sha256": "774ae24a48563b8b61fc696123a859df26b21545d1878e984445c2edd79791ee",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 11610,
+          "offset": 102555,
+          "sha256": "6628ea3b71bc6d2ca754ee3dc5f72544fa7636e51944174b8cd815f8657c8869",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 11739,
+          "offset": 45408,
+          "sha256": "a0c3003252808c45f6912dc7f03e422980f5894e4efb33274a1707d4e75f909f",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 11868,
+          "offset": 72498,
+          "sha256": "2471133ecbaacda046c77022b305049f22ec2483101e75ce5054a1f53bb41541",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 11997,
+          "offset": 63855,
+          "sha256": "0aabc3a9200341390fb07f783cab9fc94882a422a8e7a31b3831b56929d77d30",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 12126,
+          "offset": 41796,
+          "sha256": "4da4cb31b348391d44e590d425fde7a2ee6e4a01c53c580e726c944719eee035",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 12255,
+          "offset": 12513,
+          "sha256": "1e9dde113996d2b27ad6b34c41b1c37ab0f100379e24dba6f63b7f150e69d2e3",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 12384,
+          "offset": 22059,
+          "sha256": "384d03f4e7365a67d52df674bb1a24b9b687da85a8a3a02eb3c6a0572036916f",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 12513,
+          "offset": 1032,
+          "sha256": "944febee6087085bcd01b6a1cf9da86c4922d9fa5fa142009d417e2ff00df622",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 12642,
+          "offset": 29412,
+          "sha256": "3fa933e2d57730e75b1c5e96729d76d54830b858a6eac096af828b73cb7c23cd",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 12771,
+          "offset": 89655,
+          "sha256": "64c7badaabcfd197e7e50b40602147e13016bc9df63d9f0ca5e600dd85ffd0df",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 12900,
+          "offset": 45279,
+          "sha256": "a7e6d89b1c3edd2292431209ae69c097a918c39a55a380d43f2781416ad9a213",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 13029,
+          "offset": 76884,
+          "sha256": "68fb8581c56d0dfd20a8026d71181eb8c3703ab7c06331ffa7caee83080929a7",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 13158,
+          "offset": 6450,
+          "sha256": "9486c8c1cad041c8d5d533d47a707674d089ea08316fc8f7d5ea02ffd7e36ce2",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 13287,
+          "offset": 43860,
+          "sha256": "e5a11dcbd2d17c0a5ca47aec1bb16dd54508a6706df3cfb4dc8e8177873d8185",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 13416,
+          "offset": 37539,
+          "sha256": "c4f81eeacee60fd9c663a4558abce4c41b769c044d0a3dfac91abeae39799295",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 13545,
+          "offset": 38829,
+          "sha256": "fee2f3de531989e3e315f143ec31fb1d59d0eb063b9e5c892d9e7db0d653af6b",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 13674,
+          "offset": 91461,
+          "sha256": "33315108f784de4e6151b7b688a62e2a20e12b8134f5de36f1e73640c40b5e93",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 13803,
+          "offset": 117132,
+          "sha256": "c9543151a9ebe522fd7f050fd4a416dce8a639c095d0a9d9c60100e85f0c7c06",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 13932,
+          "offset": 62565,
+          "sha256": "2be9fb06befd31ff4d106fba8730486680ab5622dae62a42eae84e5d1073ea23",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 14061,
+          "offset": 100491,
+          "sha256": "13609be3b7e20b35097368a9d05e368123384da7bcf9965e41b7e6702663155e",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 14190,
+          "offset": 87978,
+          "sha256": "a6e185faee92982afcd978ef47fb14974a2b4eee8e97bb7719d57fd0c61a0ac0",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 14319,
+          "offset": 104877,
+          "sha256": "d4dced068a8b860f654cda50f020ccfcd526be2c9edbc97fc4106a1e7668d9c9",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 14448,
+          "offset": 92493,
+          "sha256": "b92f53cdfab7f44e8fd922e8d49f0f39aa72f63d43259408151cd6ca5d16f887",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 14577,
+          "offset": 104619,
+          "sha256": "37d7bdd50d7227079589fb14cc65f8792a613fca4a255c9aa712c8968566714a",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 14706,
+          "offset": 108618,
+          "sha256": "837569324c3f785e4bd4f61c1e70683ea2e3b8b2d7fc0056b51a7b3fa25e4c01",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 14835,
+          "offset": 51729,
+          "sha256": "e4bc6638b127c0cd06de21be9db2723b4d9de78de9fbfa5a069dd9add11e0549",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 14964,
+          "offset": 80883,
+          "sha256": "9c5345ba0b9397bef5fd06cbd176be80eac208375c4b3682694c1046ef6d8080",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 15093,
+          "offset": 120873,
+          "sha256": "1dbb96e7394559e55ad114b17bade05299f979d45d3fbc6afb9d42c0e527631e",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 15222,
+          "offset": 75207,
+          "sha256": "d2c3b73c6d63e6a5836a2231a780a02328fe26b1db21bef1949966dff71d60e3",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 15351,
+          "offset": 7869,
+          "sha256": "56aba55a970aa604428ce64d5e582a8df306d645421ad983b70a320b807601ba",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 15480,
+          "offset": 106167,
+          "sha256": "c38c650a92ea537dca8f60527c76c7b14adf4aa241020d2e8df35fa68a4006e3",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 15609,
+          "offset": 66048,
+          "sha256": "2a269ffa844bd29b61f8f7b459d6ac667cc6005a40ec17f5c42f827edeb4b267",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 15738,
+          "offset": 94815,
+          "sha256": "851a2dfbd169fb409811a7c230941fa9a3e20af2e5917a55cfd63da7a716edf3",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 15867,
+          "offset": 119841,
+          "sha256": "147bfb6ee40daa098e6262857f05defecd12b6110dbe7a59f1508e0153fbabb8",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 15996,
+          "offset": 88494,
+          "sha256": "14eb878bef638c637f15504dbe25387da788e6e4a87315890e60c5ce5c36aefb",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 16125,
+          "offset": 9804,
+          "sha256": "8b0d31c5e3e973c5336428028f8e1aa14b6df289522c7d0c52596d38897478e7",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 16254,
+          "offset": 42441,
+          "sha256": "06f7f0ecadaf38268e961bb66b2b8988157a4f9d56234f926827d5247864d3b6",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 16383,
+          "offset": 42699,
+          "sha256": "797a78e7f2171bf82be2ae2d59e673520060c2b878f0f00bac695984730c3fb2",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 16512,
+          "offset": 8772,
+          "sha256": "c58e0adb868e371aed711b2b83639acbf2757a8aae10a4490b07ab9654da7b80",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 16641,
+          "offset": 4902,
+          "sha256": "71843c9db890876b33a639210af5ad9f249c8b64adc90a021d60b9a9537441a4",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 16770,
+          "offset": 24510,
+          "sha256": "3cd05fe952ad216e186276714cf4dbf413f85a4eb3ec94179b9f57fa4a612764",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 16899,
+          "offset": 52632,
+          "sha256": "7ad6d8ca130b8656aacc02b4420ef46e901106426da5ca12f0ceb1f5cc076f2c",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 17028,
+          "offset": 19350,
+          "sha256": "dca2a0bae78db853b4cc91c475116b3a2c111b776bf7d8f8af55149aa685781f",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 17157,
+          "offset": 115584,
+          "sha256": "139256289a5ca8d52fea2bf975a5526dc3cd8a71f8dc83c706f7b22444b0421b",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 17286,
+          "offset": 30057,
+          "sha256": "1aaa730b4ed8570d80b7ea5c33a3f09ab274689c64b1fd2ea885d5c0e40ed99e",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 17415,
+          "offset": 28380,
+          "sha256": "0880314ad76bfee530439a5023f6530926a7bcf14add71cbee275e53e93ad3e6",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 17544,
+          "offset": 97653,
+          "sha256": "a12f011f485ead263e7e509e2c29227f8292ee3bb01fa1ba6dd3bf9c5dd25a42",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 17673,
+          "offset": 111714,
+          "sha256": "d05617657ee79756162050ccd3be23045c712e73a54dcc3e8aa25f5667876c7d",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 17802,
+          "offset": 10965,
+          "sha256": "75201977fef85b6863977bf8ba859ffb68ac10b631bd46354030cbd4dac2ba25",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 17931,
+          "offset": 92364,
+          "sha256": "e237bf7e323aa555c357d49433725adbf412f65866e4d76da28bcccdced2204d",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 18060,
+          "offset": 119196,
+          "sha256": "ea4596613e48262c4660a7689056501bd528e5ab08222a0c0f2a94953be74d81",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 18189,
+          "offset": 22704,
+          "sha256": "9b8ddfe664a809545c8b854b4b7485cdc2cd8adef8627a3ef6dc8921eeda3be7",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 18318,
+          "offset": 57663,
+          "sha256": "a3bc3bfc376bc63db37b448e28b94e7206debad272ed72e5b41128db56caef73",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 18447,
+          "offset": 69918,
+          "sha256": "c81f138baf10542eda80379f4a956341a5abb2b9582a595fbd1a8ea678df00f0",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 18576,
+          "offset": 8385,
+          "sha256": "b8d4003b2acdbd8eae62be0a797716422c37236101749dfab2187a077b4d4146",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 18705,
+          "offset": 103458,
+          "sha256": "b5cc71c636c277c871d8d0325e110ac5554342fefdf382d8a82610615b419462",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 18834,
+          "offset": 101265,
+          "sha256": "50d4c1ef1e048a2d13c4d83e92554a4128e0e1b4a0d48acab95d487f51aa52f2",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 18963,
+          "offset": 51987,
+          "sha256": "261b59ec99121c7d40c815185d1c4767307709c91ff6be4ca0981d7d51e353b7",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 19092,
+          "offset": 58566,
+          "sha256": "d28c0815e7ac1eceb01e13b8b68a6113d52a8e37789268e13760d702e7572f5c",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 19221,
+          "offset": 64371,
+          "sha256": "3896b3c31a25e3f4cc7270b561404073d5520a439a6959171e59ab9098a32395",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 19350,
+          "offset": 88365,
+          "sha256": "d31694b14b2459d0b2ded1a1b42da1245946c4941585e2c3a3e8c8aeccf29fc7",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 19479,
+          "offset": 73401,
+          "sha256": "c3e6b2a6aa41bd50ac0e43cf747e1659dc5dc2701926e583633e7448ec3e99a4",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 19608,
+          "offset": 112101,
+          "sha256": "722b53a4a3cd7b6625d9ab8cf1c6437be8af30fe64d33806055eeac58313e93a",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 19737,
+          "offset": 60759,
+          "sha256": "c42c144aac51d587a67dc3d0d5e3fbc7506cbfb1e1f6f8f86a937034c91eae50",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 19866,
+          "offset": 72756,
+          "sha256": "f8b90687a62585b879ba3699f437d882d4299be4231fda22a256365768852c9c",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 19995,
+          "offset": 35088,
+          "sha256": "dc9bacdcca001b965a51d0374863dbc72c96e7f10995155086afbb117c474181",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 20124,
+          "offset": 111843,
+          "sha256": "61ee7ce3345079efa71cba78addccc722c300c4467bcfe4a63dbb43c75267d56",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 20253,
+          "offset": 101652,
+          "sha256": "587e72145cd5264c93ccf8baf21461f2f46ef8b53f89c3c7048831b2eb68f101",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 20382,
+          "offset": 79593,
+          "sha256": "d3ff459bcabf3715cb8bbe8ae0e4934ec9e8766112148051d179e26f114370fe",
+          "source": "sources/pg1519.txt"
+        },
+        {
+          "eval_offset": 20511,
+          "offset": 106683,
+          "sha256": "e1ee093198f7941f6eb8d578bde112f6930d3541420e1bd4dcbdeb5b87d5f1e6",
+          "source": "sources/pg1519.txt"
+        }
+      ],
+      "sources": [
+        {
+          "candidates": 950,
+          "eligible_examined": 160,
+          "eligible_for_sampling": 950,
+          "rejected_duplicate_during_sampling": 0,
+          "rejected_old": 0,
+          "seed": 2026121401,
+          "selected": 160,
+          "source": "sources/pg1519.txt",
+          "source_bytes": 122588,
+          "source_sha256": "25bf254ea51cf58c5cade8f1a4ebfd6d7d5772a6f13113935dcf4e87bd08002f"
+        }
+      ]
+    }
+  },
+  "exclusion_substring_bytes": 64,
+  "files": {
+    "eval_code.bin": "4c4b80b7b3ba9c1d2f74f40f2dc3ab21a3c035ef896400df6149c39f1c37e15e",
+    "eval_math.bin": "32ee679d4a7ef69690edc072a184d3d8d46de9ca51468a6a7e4c97f69cd0343a",
+    "eval_text.bin": "636edf42521c31f2facb0b08b6d13532bc8d5ed178979ba9a88cdf5b17bc4a33",
+    "train_code.bin": "9893c6d57a4d0ec892f5ed8f38c63227ac1f720afbf070635290e03a9d82b552",
+    "train_math.bin": "c09e3d03bfae4f29d3aeeeb9a55cb56b24e9e858284035ef286efe8ff065d62b",
+    "train_text.bin": "3b58f112febfaf014c54223b09f9d8c89c428c51dc39af609df03a72f3d3ccd2"
+  },
+  "format_version": 1,
+  "math_generation": {
+    "accepted_lines": 4531,
+    "base_draws": 4096,
+    "excluded_old_expressions": 549,
+    "seed": 2026121404
+  },
+  "raw_sources": {
+    "sources/cpython312/inspect.py": "07ff418cda6eb3f187cdb83b51e7da34e9524ed3cb68235dbcd0efcbde49014c",
+    "sources/cpython312/pathlib.py": "cd1557dedcaa1be0459cd59760c5ebac83a3e412e0e1b5bc0b1a82a19563a090",
+    "sources/cpython312/statistics.py": "c9c338ebe856c3eac401d1a92cf50431e8b6cbf99ff2976cf8eb47e1fca5d86f",
+    "sources/pg1519.txt": "959dd69cc60e8a10885f4f9e0b62147b4770d7a69cf39d6acec82538ddf27cca"
+  },
+  "source_origins": {
+    "sources/cpython312/inspect.py": "CPython 3.12.10 standard library",
+    "sources/cpython312/pathlib.py": "CPython 3.12.10 standard library",
+    "sources/cpython312/statistics.py": "CPython 3.12.10 standard library",
+    "sources/pg1519.txt": "https://www.gutenberg.org/cache/epub/1519/pg1519.txt"
+  },
+  "train_bytes_per_domain": 1350000
+}

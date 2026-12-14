@@ -1,0 +1,6 @@
+Training smoke/s2191_d512_m1024_a12.json
+Saved smoke/s2191_d512_m1024_a12.json forward/backward passed, peak allocated 1.27 GiB
+Training smoke/s2191_d768_m1024_a6.json
+Saved smoke/s2191_d768_m1024_a6.json forward/backward passed, peak allocated 2.38 GiB
+Training smoke/s2191_d768_m1024_T.json
+Saved smoke/s2191_d768_m1024_T.json forward/backward passed, peak allocated 2.22 GiB

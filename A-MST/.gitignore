@@ -1,0 +1,15 @@
+# Reconstructed inputs and local-only replay outputs
+.audit/
+*.bin
+*.zip
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
+.verify-env/
+checkpoints/
+round2/sources/

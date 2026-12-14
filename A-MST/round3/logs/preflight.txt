@@ -1,0 +1,4 @@
+Training smoke seed=2081 shared=8
+Saved s2081_d8.json old=6.843863 new=7.070705 train=0.40s
+Training smoke seed=2081 shared=10
+Saved s2081_d10.json old=6.644222 new=6.801730 train=0.14s

@@ -1,0 +1,262 @@
+<local-python> -B round4/prepare_data.py
+R4 数据冻结完成
+<local-python> -B round4/train_scaling.py --write-design
+Verified design: 41 cells, SHA-256 16d319f512eaf3af21a0397190bff6c059fc14a250e195708db10eda26f7bc87
+<local-python> -B round4/train_scaling.py --smoke --min-free-gib 3.25
+Verified existing smoke/s2191_d512_m1024_a12.json
+Verified existing smoke/s2191_d768_m1024_a6.json
+Verified existing smoke/s2191_d768_m1024_T.json
+<local-python> -B round4/train_scaling.py --phase fit --min-free-gib 3.25
+Training fit/s2091_d256_m3072_a12.json
+Saved fit/s2091_d256_m3072_a12.json device training 25.44s
+Training fit/s2091_d256_m3072_a10.json
+Saved fit/s2091_d256_m3072_a10.json device training 25.25s
+Training fit/s2091_d256_m3072_a8.json
+Saved fit/s2091_d256_m3072_a8.json device training 25.56s
+Training fit/s2091_d256_m3072_a6.json
+Saved fit/s2091_d256_m3072_a6.json device training 23.70s
+Training fit/s2091_d256_m3072_T.json
+Saved fit/s2091_d256_m3072_T.json device training 23.87s
+Training fit/s2092_d256_m3072_a12.json
+Saved fit/s2092_d256_m3072_a12.json device training 23.60s
+Training fit/s2092_d256_m3072_T.json
+Saved fit/s2092_d256_m3072_T.json device training 23.86s
+Training fit/s2092_d256_m3072_a6.json
+Saved fit/s2092_d256_m3072_a6.json device training 23.89s
+Training fit/s2092_d256_m3072_a8.json
+Saved fit/s2092_d256_m3072_a8.json device training 23.81s
+Training fit/s2092_d256_m3072_a10.json
+Saved fit/s2092_d256_m3072_a10.json device training 23.86s
+Training fit/s2093_d256_m3072_a8.json
+Saved fit/s2093_d256_m3072_a8.json device training 23.44s
+Training fit/s2093_d256_m3072_a6.json
+Saved fit/s2093_d256_m3072_a6.json device training 22.65s
+Training fit/s2093_d256_m3072_T.json
+Saved fit/s2093_d256_m3072_T.json device training 23.63s
+Training fit/s2093_d256_m3072_a12.json
+Saved fit/s2093_d256_m3072_a12.json device training 22.66s
+Training fit/s2093_d256_m3072_a10.json
+Saved fit/s2093_d256_m3072_a10.json device training 23.62s
+Training fit/s2091_d384_m3072_a12.json
+Saved fit/s2091_d384_m3072_a12.json device training 38.43s
+Training fit/s2091_d384_m3072_T.json
+Saved fit/s2091_d384_m3072_T.json device training 38.57s
+Training fit/s2091_d384_m3072_a6.json
+Saved fit/s2091_d384_m3072_a6.json device training 43.23s
+Training fit/s2091_d384_m3072_a8.json
+Saved fit/s2091_d384_m3072_a8.json device training 43.39s
+Training fit/s2091_d384_m3072_a10.json
+Saved fit/s2091_d384_m3072_a10.json device training 42.51s
+Training fit/s2092_d384_m3072_a8.json
+Saved fit/s2092_d384_m3072_a8.json device training 38.11s
+Training fit/s2092_d384_m3072_a6.json
+Saved fit/s2092_d384_m3072_a6.json device training 43.96s
+Training fit/s2092_d384_m3072_T.json
+Saved fit/s2092_d384_m3072_T.json device training 42.76s
+Training fit/s2092_d384_m3072_a12.json
+Saved fit/s2092_d384_m3072_a12.json device training 39.57s
+Training fit/s2092_d384_m3072_a10.json
+Saved fit/s2092_d384_m3072_a10.json device training 38.27s
+Training fit/s2093_d384_m3072_a8.json
+Saved fit/s2093_d384_m3072_a8.json device training 37.17s
+Training fit/s2093_d384_m3072_a10.json
+Saved fit/s2093_d384_m3072_a10.json device training 37.07s
+Training fit/s2093_d384_m3072_a12.json
+Saved fit/s2093_d384_m3072_a12.json device training 37.78s
+Training fit/s2093_d384_m3072_T.json
+Saved fit/s2093_d384_m3072_T.json device training 43.11s
+Training fit/s2093_d384_m3072_a6.json
+Saved fit/s2093_d384_m3072_a6.json device training 43.00s
+Training fit/s2091_d512_m3072_a8.json
+Saved fit/s2091_d512_m3072_a8.json device training 62.88s
+Training fit/s2091_d512_m3072_a6.json
+Saved fit/s2091_d512_m3072_a6.json device training 62.98s
+Training fit/s2091_d512_m3072_T.json
+Saved fit/s2091_d512_m3072_T.json device training 63.22s
+Training fit/s2091_d512_m3072_a12.json
+Saved fit/s2091_d512_m3072_a12.json device training 63.13s
+Training fit/s2091_d512_m3072_a10.json
+Saved fit/s2091_d512_m3072_a10.json device training 63.16s
+Training fit/s2092_d512_m3072_a8.json
+Saved fit/s2092_d512_m3072_a8.json device training 63.15s
+Training fit/s2092_d512_m3072_a10.json
+Saved fit/s2092_d512_m3072_a10.json device training 62.10s
+Training fit/s2092_d512_m3072_a12.json
+Saved fit/s2092_d512_m3072_a12.json device training 63.29s
+Training fit/s2092_d512_m3072_T.json
+Saved fit/s2092_d512_m3072_T.json device training 62.82s
+Training fit/s2092_d512_m3072_a6.json
+Saved fit/s2092_d512_m3072_a6.json device training 63.19s
+Training fit/s2093_d512_m3072_T.json
+Saved fit/s2093_d512_m3072_T.json device training 58.02s
+Training fit/s2093_d512_m3072_a12.json
+Saved fit/s2093_d512_m3072_a12.json device training 54.92s
+Training fit/s2093_d512_m3072_a10.json
+Saved fit/s2093_d512_m3072_a10.json device training 55.15s
+Training fit/s2093_d512_m3072_a8.json
+Saved fit/s2093_d512_m3072_a8.json device training 54.89s
+Training fit/s2093_d512_m3072_a6.json
+Saved fit/s2093_d512_m3072_a6.json device training 55.29s
+Training fit/s2091_d512_m1024_a8.json
+Saved fit/s2091_d512_m1024_a8.json device training 56.54s
+Training fit/s2091_d512_m1024_a10.json
+Saved fit/s2091_d512_m1024_a10.json device training 67.77s
+Training fit/s2091_d512_m1024_a12.json
+Saved fit/s2091_d512_m1024_a12.json device training 61.44s
+Training fit/s2091_d512_m1024_T.json
+Saved fit/s2091_d512_m1024_T.json device training 57.15s
+Training fit/s2091_d512_m1024_a6.json
+Saved fit/s2091_d512_m1024_a6.json device training 61.38s
+Training fit/s2092_d512_m1024_T.json
+Saved fit/s2092_d512_m1024_T.json device training 60.69s
+Training fit/s2092_d512_m1024_a12.json
+Saved fit/s2092_d512_m1024_a12.json device training 57.55s
+Training fit/s2092_d512_m1024_a10.json
+Saved fit/s2092_d512_m1024_a10.json device training 55.11s
+Training fit/s2092_d512_m1024_a8.json
+Saved fit/s2092_d512_m1024_a8.json device training 56.75s
+Training fit/s2092_d512_m1024_a6.json
+Saved fit/s2092_d512_m1024_a6.json device training 55.87s
+Training fit/s2093_d512_m1024_T.json
+Saved fit/s2093_d512_m1024_T.json device training 57.40s
+Training fit/s2093_d512_m1024_a6.json
+Saved fit/s2093_d512_m1024_a6.json device training 54.04s
+Training fit/s2093_d512_m1024_a8.json
+Saved fit/s2093_d512_m1024_a8.json device training 62.72s
+Training fit/s2093_d512_m1024_a10.json
+Saved fit/s2093_d512_m1024_a10.json device training 54.85s
+Training fit/s2093_d512_m1024_a12.json
+Saved fit/s2093_d512_m1024_a12.json device training 62.44s
+Training fit/s2091_d384_m1024_T.json
+Saved fit/s2091_d384_m1024_T.json device training 37.93s
+Training fit/s2091_d384_m1024_a12.json
+Saved fit/s2091_d384_m1024_a12.json device training 38.13s
+Training fit/s2091_d384_m1024_a10.json
+Saved fit/s2091_d384_m1024_a10.json device training 44.38s
+Training fit/s2091_d384_m1024_a8.json
+Saved fit/s2091_d384_m1024_a8.json device training 42.81s
+Training fit/s2091_d384_m1024_a6.json
+Saved fit/s2091_d384_m1024_a6.json device training 42.05s
+Training fit/s2092_d384_m1024_T.json
+Saved fit/s2092_d384_m1024_T.json device training 41.80s
+Training fit/s2092_d384_m1024_a6.json
+Saved fit/s2092_d384_m1024_a6.json device training 39.95s
+Training fit/s2092_d384_m1024_a8.json
+Saved fit/s2092_d384_m1024_a8.json device training 40.73s
+Training fit/s2092_d384_m1024_a10.json
+Saved fit/s2092_d384_m1024_a10.json device training 37.42s
+Training fit/s2092_d384_m1024_a12.json
+Saved fit/s2092_d384_m1024_a12.json device training 42.61s
+Training fit/s2093_d384_m1024_a10.json
+Saved fit/s2093_d384_m1024_a10.json device training 37.97s
+Training fit/s2093_d384_m1024_a8.json
+Saved fit/s2093_d384_m1024_a8.json device training 37.75s
+Training fit/s2093_d384_m1024_a6.json
+Saved fit/s2093_d384_m1024_a6.json device training 37.87s
+Training fit/s2093_d384_m1024_T.json
+Saved fit/s2093_d384_m1024_T.json device training 41.83s
+Training fit/s2093_d384_m1024_a12.json
+Saved fit/s2093_d384_m1024_a12.json device training 50.98s
+Training fit/s2091_d256_m1024_T.json
+Saved fit/s2091_d256_m1024_T.json device training 25.37s
+Training fit/s2091_d256_m1024_a6.json
+Saved fit/s2091_d256_m1024_a6.json device training 25.28s
+Training fit/s2091_d256_m1024_a8.json
+Saved fit/s2091_d256_m1024_a8.json device training 25.10s
+Training fit/s2091_d256_m1024_a10.json
+Saved fit/s2091_d256_m1024_a10.json device training 24.72s
+Training fit/s2091_d256_m1024_a12.json
+Saved fit/s2091_d256_m1024_a12.json device training 25.16s
+Training fit/s2092_d256_m1024_a10.json
+Saved fit/s2092_d256_m1024_a10.json device training 25.24s
+Training fit/s2092_d256_m1024_a8.json
+Saved fit/s2092_d256_m1024_a8.json device training 25.05s
+Training fit/s2092_d256_m1024_a6.json
+Saved fit/s2092_d256_m1024_a6.json device training 24.58s
+Training fit/s2092_d256_m1024_T.json
+Saved fit/s2092_d256_m1024_T.json device training 25.66s
+Training fit/s2092_d256_m1024_a12.json
+Saved fit/s2092_d256_m1024_a12.json device training 26.32s
+Training fit/s2093_d256_m1024_a10.json
+Saved fit/s2093_d256_m1024_a10.json device training 25.32s
+Training fit/s2093_d256_m1024_a12.json
+Saved fit/s2093_d256_m1024_a12.json device training 25.27s
+Training fit/s2093_d256_m1024_T.json
+Saved fit/s2093_d256_m1024_T.json device training 25.02s
+Training fit/s2093_d256_m1024_a6.json
+Saved fit/s2093_d256_m1024_a6.json device training 31.72s
+Training fit/s2093_d256_m1024_a8.json
+Saved fit/s2093_d256_m1024_a8.json device training 38.09s
+Training fit/s2091_d384_m2048_a10.json
+Saved fit/s2091_d384_m2048_a10.json device training 39.34s
+Training fit/s2091_d384_m2048_a8.json
+Saved fit/s2091_d384_m2048_a8.json device training 46.85s
+Training fit/s2091_d384_m2048_a6.json
+Saved fit/s2091_d384_m2048_a6.json device training 46.64s
+Training fit/s2091_d384_m2048_T.json
+Saved fit/s2091_d384_m2048_T.json device training 43.68s
+Training fit/s2091_d384_m2048_a12.json
+Saved fit/s2091_d384_m2048_a12.json device training 42.99s
+Training fit/s2092_d384_m2048_a10.json
+Saved fit/s2092_d384_m2048_a10.json device training 43.00s
+Training fit/s2092_d384_m2048_a12.json
+Saved fit/s2092_d384_m2048_a12.json device training 44.72s
+Training fit/s2092_d384_m2048_T.json
+Saved fit/s2092_d384_m2048_T.json device training 42.40s
+Training fit/s2092_d384_m2048_a6.json
+Saved fit/s2092_d384_m2048_a6.json device training 49.23s
+Training fit/s2092_d384_m2048_a8.json
+Saved fit/s2092_d384_m2048_a8.json device training 50.14s
+Training fit/s2093_d384_m2048_a6.json
+Saved fit/s2093_d384_m2048_a6.json device training 43.16s
+Training fit/s2093_d384_m2048_T.json
+Saved fit/s2093_d384_m2048_T.json device training 52.17s
+Training fit/s2093_d384_m2048_a12.json
+Saved fit/s2093_d384_m2048_a12.json device training 45.66s
+Training fit/s2093_d384_m2048_a10.json
+Saved fit/s2093_d384_m2048_a10.json device training 38.66s
+Training fit/s2093_d384_m2048_a8.json
+Saved fit/s2093_d384_m2048_a8.json device training 37.89s
+<local-python> -B round4/train_scaling.py --phase equal --min-free-gib 3.25
+Training equal/s2091_d592_m3072_T.json
+Saved equal/s2091_d592_m3072_T.json device training 86.35s
+Training equal/s2092_d592_m3072_T.json
+Saved equal/s2092_d592_m3072_T.json device training 79.54s
+Training equal/s2093_d592_m3072_T.json
+Saved equal/s2093_d592_m3072_T.json device training 72.42s
+<local-python> -B round4/fit_scaling.py --predict
+d=768 预测已冻结。
+<local-python> -B round4/train_scaling.py --phase holdout --min-free-gib 3.25
+Training holdout/s2091_d768_m3072_a12.json
+Saved holdout/s2091_d768_m3072_a12.json device training 133.32s
+Training holdout/s2091_d768_m3072_a10.json
+Saved holdout/s2091_d768_m3072_a10.json device training 117.56s
+Training holdout/s2091_d768_m3072_a8.json
+Saved holdout/s2091_d768_m3072_a8.json device training 132.86s
+Training holdout/s2091_d768_m3072_a6.json
+Saved holdout/s2091_d768_m3072_a6.json device training 122.82s
+Training holdout/s2091_d768_m3072_T.json
+Saved holdout/s2091_d768_m3072_T.json device training 125.44s
+Training holdout/s2092_d768_m3072_a12.json
+Saved holdout/s2092_d768_m3072_a12.json device training 126.63s
+Training holdout/s2092_d768_m3072_T.json
+Saved holdout/s2092_d768_m3072_T.json device training 123.42s
+Training holdout/s2092_d768_m3072_a6.json
+Saved holdout/s2092_d768_m3072_a6.json device training 137.08s
+Training holdout/s2092_d768_m3072_a8.json
+Saved holdout/s2092_d768_m3072_a8.json device training 135.82s
+Training holdout/s2092_d768_m3072_a10.json
+Saved holdout/s2092_d768_m3072_a10.json device training 117.67s
+Training holdout/s2093_d768_m3072_a8.json
+Saved holdout/s2093_d768_m3072_a8.json device training 135.16s
+Training holdout/s2093_d768_m3072_a6.json
+Saved holdout/s2093_d768_m3072_a6.json device training 125.03s
+Training holdout/s2093_d768_m3072_T.json
+Saved holdout/s2093_d768_m3072_T.json device training 118.73s
+Training holdout/s2093_d768_m3072_a12.json
+Saved holdout/s2093_d768_m3072_a12.json device training 122.08s
+Training holdout/s2093_d768_m3072_a10.json
+Saved holdout/s2093_d768_m3072_a10.json device training 115.80s
+<local-python> -B round4/fit_scaling.py --evaluate
+R4 留出检验已写入。
+<local-python> -B round4/compare.py

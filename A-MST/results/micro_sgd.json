@@ -1,0 +1,716 @@
+{
+  "commit": "98433df7c86d8c70b2421fd9debefd87615ca590",
+  "source_file": "A-Net-Architecture-98433df7c86d8c70b2421fd9debefd87615ca590/experiments/anet_v2/lang50m/model.py",
+  "model_sha256": "196C9957A9347E6D2F53E2F5EE9A2E29E036B2F699BAD96699CB80A06BAB4007",
+  "torch_version": "2.9.1+cpu",
+  "device": "cpu",
+  "threads": 1,
+  "interop_threads": 1,
+  "dtype": "torch.float64",
+  "sdpa_backend": "math",
+  "model_config": {
+    "vocab": 13,
+    "d": 8,
+    "heads": 2,
+    "ffn": 16,
+    "shared_blocks": 1,
+    "workflows": 2,
+    "own_blocks": 2,
+    "tasks": 3,
+    "workflow_map": [
+      0,
+      1,
+      0
+    ],
+    "task_embedding": false
+  },
+  "small_step_relative_error_limit": 0.02,
+  "observed_norm_ratio_limits": [
+    3.9,
+    4.1
+  ],
+  "results": [
+    {
+      "seed": 2031,
+      "sequences": [
+        [
+          [
+            6,
+            5,
+            6,
+            6,
+            2,
+            4
+          ],
+          [
+            8,
+            7,
+            0,
+            8,
+            12,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            6,
+            2,
+            3,
+            10,
+            10
+          ],
+          [
+            4,
+            7,
+            2,
+            9,
+            10,
+            5
+          ]
+        ],
+        [
+          [
+            7,
+            10,
+            10,
+            0,
+            7,
+            11
+          ],
+          [
+            4,
+            12,
+            2,
+            2,
+            12,
+            6
+          ]
+        ]
+      ],
+      "pairs": [
+        {
+          "tasks": [
+            0,
+            1
+          ],
+          "predicted_second_order_coefficient_norm": 1.7372859955875855,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 1.7372859955875857e-06,
+              "measured_difference_norm": 1.7364047755398733e-06,
+              "residual_norm": 2.0679323150617937e-09,
+              "relative_error": 0.0011903234817491155
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 4.343214988968964e-07,
+              "measured_difference_norm": 4.342113512263922e-07,
+              "residual_norm": 2.586041067202436e-10,
+              "relative_error": 0.0005954209206245939
+            }
+          ],
+          "observed_norm_ratio": 3.998985219146273,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        },
+        {
+          "tasks": [
+            0,
+            2
+          ],
+          "predicted_second_order_coefficient_norm": 2.1165712949889937,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 2.116571294988994e-06,
+              "measured_difference_norm": 2.117088194767106e-06,
+              "residual_norm": 3.09297101592654e-09,
+              "relative_error": 0.0014613119923005584
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 5.291428237472485e-07,
+              "measured_difference_norm": 5.292074018872793e-07,
+              "residual_norm": 3.865213410488429e-10,
+              "relative_error": 0.0007304669433322402
+            }
+          ],
+          "observed_norm_ratio": 4.000488631143606,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "seed": 2032,
+      "sequences": [
+        [
+          [
+            6,
+            6,
+            10,
+            11,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            8,
+            0,
+            7,
+            8
+          ]
+        ],
+        [
+          [
+            10,
+            8,
+            6,
+            7,
+            5,
+            6
+          ],
+          [
+            9,
+            2,
+            9,
+            2,
+            10,
+            0
+          ]
+        ],
+        [
+          [
+            12,
+            9,
+            2,
+            7,
+            3,
+            0
+          ],
+          [
+            12,
+            4,
+            0,
+            11,
+            5,
+            10
+          ]
+        ]
+      ],
+      "pairs": [
+        {
+          "tasks": [
+            0,
+            1
+          ],
+          "predicted_second_order_coefficient_norm": 0.6624031982204214,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 6.624031982204216e-07,
+              "measured_difference_norm": 6.623813977536457e-07,
+              "residual_norm": 4.948280620867451e-10,
+              "relative_error": 0.0007470194338072713
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 1.656007995551054e-07,
+              "measured_difference_norm": 1.6559808018246675e-07,
+              "residual_norm": 6.18438729415007e-11,
+              "relative_error": 0.0003734515359083245
+            }
+          ],
+          "observed_norm_ratio": 3.999934039233974,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        },
+        {
+          "tasks": [
+            0,
+            2
+          ],
+          "predicted_second_order_coefficient_norm": 1.1001421180264814,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 1.100142118026481e-06,
+              "measured_difference_norm": 1.100199663354096e-06,
+              "residual_norm": 1.0069908242476103e-09,
+              "relative_error": 0.0009153279451331501
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 2.7503552950662024e-07,
+              "measured_difference_norm": 2.750427619688145e-07,
+              "residual_norm": 1.2589275784927502e-10,
+              "relative_error": 0.00045773270847992287
+            }
+          ],
+          "observed_norm_ratio": 4.000104040108647,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "seed": 2033,
+      "sequences": [
+        [
+          [
+            5,
+            3,
+            8,
+            1,
+            5,
+            0
+          ],
+          [
+            12,
+            0,
+            6,
+            12,
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            11,
+            12,
+            5,
+            8,
+            9,
+            2
+          ],
+          [
+            3,
+            2,
+            12,
+            12,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            11,
+            6,
+            7,
+            6,
+            8
+          ],
+          [
+            7,
+            7,
+            7,
+            0,
+            9,
+            0
+          ]
+        ]
+      ],
+      "pairs": [
+        {
+          "tasks": [
+            0,
+            1
+          ],
+          "predicted_second_order_coefficient_norm": 1.0243305728653667,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 1.0243305728653668e-06,
+              "measured_difference_norm": 1.0243220058678396e-06,
+              "residual_norm": 1.466321509928629e-09,
+              "relative_error": 0.0014314924778891234
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 2.560826432163417e-07,
+              "measured_difference_norm": 2.5608161059561823e-07,
+              "residual_norm": 1.8328333964814725e-10,
+              "relative_error": 0.0007157194933094598
+            }
+          ],
+          "observed_norm_ratio": 3.999982675387651,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        },
+        {
+          "tasks": [
+            0,
+            2
+          ],
+          "predicted_second_order_coefficient_norm": 2.0979751096980093,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 2.0979751096980092e-06,
+              "measured_difference_norm": 2.0971047394259442e-06,
+              "residual_norm": 2.426809677186716e-09,
+              "relative_error": 0.0011567390222928053
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 5.244937774245023e-07,
+              "measured_difference_norm": 5.243851261845685e-07,
+              "residual_norm": 3.032710030800924e-10,
+              "relative_error": 0.0005782165892783093
+            }
+          ],
+          "observed_norm_ratio": 3.9991689975734044,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "seed": 2034,
+      "sequences": [
+        [
+          [
+            10,
+            3,
+            3,
+            0,
+            2,
+            9
+          ],
+          [
+            12,
+            6,
+            1,
+            10,
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            5,
+            5,
+            7,
+            11,
+            7
+          ],
+          [
+            8,
+            6,
+            5,
+            0,
+            11,
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            9,
+            8,
+            1,
+            5,
+            9
+          ],
+          [
+            7,
+            10,
+            10,
+            3,
+            0,
+            2
+          ]
+        ]
+      ],
+      "pairs": [
+        {
+          "tasks": [
+            0,
+            1
+          ],
+          "predicted_second_order_coefficient_norm": 0.7930246471991396,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 7.930246471991398e-07,
+              "measured_difference_norm": 7.928660335661514e-07,
+              "residual_norm": 3.590834967637868e-10,
+              "relative_error": 0.0004528024419316892
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 1.9825616179978495e-07,
+              "measured_difference_norm": 1.9823633591330658e-07,
+              "residual_norm": 4.488848251384163e-11,
+              "relative_error": 0.0002264165819934194
+            }
+          ],
+          "observed_norm_ratio": 3.999599921544607,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        },
+        {
+          "tasks": [
+            0,
+            2
+          ],
+          "predicted_second_order_coefficient_norm": 1.5589091745954369,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 1.558909174595437e-06,
+              "measured_difference_norm": 1.5584548695386465e-06,
+              "residual_norm": 1.627941814131084e-09,
+              "relative_error": 0.0010442826565271591
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 3.897272936488593e-07,
+              "measured_difference_norm": 3.89670556556068e-07,
+              "residual_norm": 2.0348841092547556e-10,
+              "relative_error": 0.0005221302542613727
+            }
+          ],
+          "observed_norm_ratio": 3.9994165412762133,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "seed": 2035,
+      "sequences": [
+        [
+          [
+            10,
+            4,
+            0,
+            6,
+            8,
+            10
+          ],
+          [
+            9,
+            11,
+            2,
+            1,
+            11,
+            11
+          ]
+        ],
+        [
+          [
+            8,
+            12,
+            6,
+            4,
+            10,
+            5
+          ],
+          [
+            12,
+            12,
+            2,
+            8,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            2,
+            1,
+            9,
+            2,
+            5
+          ],
+          [
+            7,
+            0,
+            7,
+            10,
+            3,
+            11
+          ]
+        ]
+      ],
+      "pairs": [
+        {
+          "tasks": [
+            0,
+            1
+          ],
+          "predicted_second_order_coefficient_norm": 0.772211704321047,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 7.722117043210468e-07,
+              "measured_difference_norm": 7.71958299171382e-07,
+              "residual_norm": 6.356555704834638e-10,
+              "relative_error": 0.0008231623101884379
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 1.930529260802617e-07,
+              "measured_difference_norm": 1.9302124535130496e-07,
+              "residual_norm": 7.94625572543379e-11,
+              "relative_error": 0.0004116102193721807
+            }
+          ],
+          "observed_norm_ratio": 3.9993436876152813,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        },
+        {
+          "tasks": [
+            0,
+            2
+          ],
+          "predicted_second_order_coefficient_norm": 1.595526375205818,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 1.5955263752058177e-06,
+              "measured_difference_norm": 1.5949554290850937e-06,
+              "residual_norm": 1.9806920636581213e-09,
+              "relative_error": 0.0012414035232746424
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 3.988815938014544e-07,
+              "measured_difference_norm": 3.9881028025772525e-07,
+              "residual_norm": 2.475886593031056e-10,
+              "relative_error": 0.0006207071550820775
+            }
+          ],
+          "observed_norm_ratio": 3.9992836394648035,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "seed": 2036,
+      "sequences": [
+        [
+          [
+            5,
+            2,
+            9,
+            0,
+            7,
+            10
+          ],
+          [
+            7,
+            10,
+            1,
+            6,
+            12,
+            11
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            9,
+            9,
+            1,
+            11
+          ],
+          [
+            0,
+            10,
+            2,
+            12,
+            1,
+            7
+          ]
+        ],
+        [
+          [
+            6,
+            1,
+            12,
+            9,
+            2,
+            7
+          ],
+          [
+            2,
+            9,
+            6,
+            11,
+            0,
+            6
+          ]
+        ]
+      ],
+      "pairs": [
+        {
+          "tasks": [
+            0,
+            1
+          ],
+          "predicted_second_order_coefficient_norm": 1.4771277264497424,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 1.4771277264497423e-06,
+              "measured_difference_norm": 1.4772016040524785e-06,
+              "residual_norm": 1.588180411631603e-09,
+              "relative_error": 0.0010751815047496092
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 3.692819316124356e-07,
+              "measured_difference_norm": 3.6929115259633416e-07,
+              "residual_norm": 1.9851943513397234e-10,
+              "relative_error": 0.0005375823135108601
+            }
+          ],
+          "observed_norm_ratio": 4.000100174799428,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        },
+        {
+          "tasks": [
+            0,
+            2
+          ],
+          "predicted_second_order_coefficient_norm": 0.7291066822481698,
+          "step_results": [
+            {
+              "step_size": 0.001,
+              "predicted_difference_norm": 7.291066822481698e-07,
+              "measured_difference_norm": 7.290399330682419e-07,
+              "residual_norm": 4.0945160706509624e-10,
+              "relative_error": 0.0005615798305435487
+            },
+            {
+              "step_size": 0.0005,
+              "predicted_difference_norm": 1.8227667056204244e-07,
+              "measured_difference_norm": 1.8226832718038104e-07,
+              "residual_norm": 5.1182371306039976e-11,
+              "relative_error": 0.0002807949648642434
+            }
+          ],
+          "observed_norm_ratio": 3.9998168872573827,
+          "predicted_norm_ratio": 4.0,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "checks": 12,
+    "failures": 0
+  }
+}

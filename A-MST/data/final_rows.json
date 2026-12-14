@@ -1,0 +1,683 @@
+{
+  "commit": "98433df7c86d8c70b2421fd9debefd87615ca590",
+  "summary_source": "experiments/anet_v2/results/final_research/summary.json",
+  "archive_verification": {
+    "evidence_manifest": "experiments/anet_v2/results/final_research/SHA256SUMS.txt",
+    "evidence_files_verified": 86,
+    "corpus_files_verified": 12,
+    "training_rows_by_directory": {
+      "bugfix_short_rerun": 6,
+      "routing_depth_followup": 36,
+      "routing_depth_extended": 24,
+      "final_research": 31
+    },
+    "training_rows_total": 97,
+    "final_rows": 9,
+    "final_code_training_sha256": "4152aef7dcb3d5bc4a3ec0ec793ff6e5b125d38fcb0f9268d2159919a19b5d35",
+    "final_holdout_sha256": {
+      "argparse.py": "8327343b9f2dee0859c4ba825a00295ee6646f5b011861c11abbab4a49c3dac2",
+      "dataclasses.py": "e430579a38255fa4ddeecb878464d2442e52028bcc723c96a951fb70e5f704cf",
+      "functools.py": "79364464125db3a6ef2da42619402a95c273b59de05ede47348faac566bec809"
+    },
+    "final_code_holdout_overlap": {
+      "by_width_and_file": {
+        "64": {
+          "argparse.py": {
+            "overlapping_windows": 23,
+            "total_windows": 117262
+          },
+          "dataclasses.py": {
+            "overlapping_windows": 216,
+            "total_windows": 73566
+          },
+          "functools.py": {
+            "overlapping_windows": 639,
+            "total_windows": 45448
+          }
+        },
+        "128": {
+          "argparse.py": {
+            "overlapping_windows": 0,
+            "total_windows": 117198
+          },
+          "dataclasses.py": {
+            "overlapping_windows": 37,
+            "total_windows": 73502
+          },
+          "functools.py": {
+            "overlapping_windows": 0,
+            "total_windows": 45384
+          }
+        },
+        "256": {
+          "argparse.py": {
+            "overlapping_windows": 0,
+            "total_windows": 117070
+          },
+          "dataclasses.py": {
+            "overlapping_windows": 0,
+            "total_windows": 73374
+          },
+          "functools.py": {
+            "overlapping_windows": 0,
+            "total_windows": 45256
+          }
+        }
+      },
+      "total_by_width": {
+        "64": {
+          "overlapping_windows": 878,
+          "total_windows": 236276
+        },
+        "128": {
+          "overlapping_windows": 37,
+          "total_windows": 236084
+        },
+        "256": {
+          "overlapping_windows": 0,
+          "total_windows": 235700
+        }
+      },
+      "total_across_widths": {
+        "overlapping_windows": 915,
+        "total_windows": 708060
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "8+4",
+      "source": "experiments/anet_v2/results/final_research/runs/stage3/current-shared-depth-s2031/raw_runs.jsonl",
+      "arch": "anet_shared_depth",
+      "seed": 2031,
+      "params": {
+        "unique_trainable": 50177024,
+        "reference_parameters": 75002496,
+        "active_parameters_one_forward": 37501632,
+        "shared_parameter_elements": 24825472,
+        "sharing_ratio": 0.49475776004571337,
+        "storage_bytes_fp32": 200708096,
+        "storage_mb_fp32": 200.708096
+      },
+      "bits_per_byte": {
+        "text": 2.9527271026043156,
+        "code": 2.42326711807254,
+        "math": 1.8831581913767845
+      },
+      "bits_per_byte_mean": 2.419717470684547,
+      "heldout_code_bpc": {
+        "argparse.py": 2.3854550554495053,
+        "dataclasses.py": 2.60585746965965,
+        "functools.py": 2.4102872692440194
+      },
+      "bpc_curve": [
+        {
+          "step": 192,
+          "bits_per_byte": {
+            "text": 3.528213643103612,
+            "code": 3.298693250490071,
+            "math": 2.7540252443017263
+          }
+        },
+        {
+          "step": 384,
+          "bits_per_byte": {
+            "text": 3.432570720098847,
+            "code": 3.074750719597168,
+            "math": 2.642739329718963
+          }
+        },
+        {
+          "step": 768,
+          "bits_per_byte": {
+            "text": 3.0378393215175694,
+            "code": 2.5660988557993556,
+            "math": 1.9766287929193687
+          }
+        },
+        {
+          "step": 900,
+          "bits_per_byte": {
+            "text": 2.9527271026043156,
+            "code": 2.42326711807254,
+            "math": 1.8831581913767845
+          }
+        }
+      ],
+      "train_seconds": 55.65594219992636,
+      "train_peak_allocated_bytes": 1572923392,
+      "peak_allocated_bytes": 1572923392,
+      "peak_reserved_bytes": 1677721600,
+      "text_batch1_p50_us": 5128.943920135498,
+      "text_batch16_p50_us": 13404.608249664307
+    },
+    {
+      "model": "8+4",
+      "source": "experiments/anet_v2/results/final_research/runs/stage3/current-shared-depth-s2032/raw_runs.jsonl",
+      "arch": "anet_shared_depth",
+      "seed": 2032,
+      "params": {
+        "unique_trainable": 50177024,
+        "reference_parameters": 75002496,
+        "active_parameters_one_forward": 37501632,
+        "shared_parameter_elements": 24825472,
+        "sharing_ratio": 0.49475776004571337,
+        "storage_bytes_fp32": 200708096,
+        "storage_mb_fp32": 200.708096
+      },
+      "bits_per_byte": {
+        "text": 3.0083422846975827,
+        "code": 2.438506672748144,
+        "math": 1.836560326241363
+      },
+      "bits_per_byte_mean": 2.427803094562363,
+      "heldout_code_bpc": {
+        "argparse.py": 2.4195285334106864,
+        "dataclasses.py": 2.6193303153560015,
+        "functools.py": 2.445383313051568
+      },
+      "bpc_curve": [
+        {
+          "step": 192,
+          "bits_per_byte": {
+            "text": 3.5113030190008994,
+            "code": 3.25007177729067,
+            "math": 2.74973397619306
+          }
+        },
+        {
+          "step": 384,
+          "bits_per_byte": {
+            "text": 3.423759550145458,
+            "code": 3.0761444669997604,
+            "math": 2.529091216228334
+          }
+        },
+        {
+          "step": 768,
+          "bits_per_byte": {
+            "text": 3.0661726721270237,
+            "code": 2.5515369385655484,
+            "math": 1.8586055095838505
+          }
+        },
+        {
+          "step": 900,
+          "bits_per_byte": {
+            "text": 3.0083422846975827,
+            "code": 2.438506672748144,
+            "math": 1.836560326241363
+          }
+        }
+      ],
+      "train_seconds": 58.45889390009688,
+      "train_peak_allocated_bytes": 1572923392,
+      "peak_allocated_bytes": 1572923392,
+      "peak_reserved_bytes": 1677721600,
+      "text_batch1_p50_us": 3229.871988296509,
+      "text_batch16_p50_us": 15446.320056915283
+    },
+    {
+      "model": "8+4",
+      "source": "experiments/anet_v2/results/final_research/runs/stage3/current-shared-depth-s2033/raw_runs.jsonl",
+      "arch": "anet_shared_depth",
+      "seed": 2033,
+      "params": {
+        "unique_trainable": 50177024,
+        "reference_parameters": 75002496,
+        "active_parameters_one_forward": 37501632,
+        "shared_parameter_elements": 24825472,
+        "sharing_ratio": 0.49475776004571337,
+        "storage_bytes_fp32": 200708096,
+        "storage_mb_fp32": 200.708096
+      },
+      "bits_per_byte": {
+        "text": 2.9591074697704096,
+        "code": 2.4442753320216495,
+        "math": 1.827935705869365
+      },
+      "bits_per_byte_mean": 2.410439502553808,
+      "heldout_code_bpc": {
+        "argparse.py": 2.4009370024732353,
+        "dataclasses.py": 2.6951670025594043,
+        "functools.py": 2.4227652468999246
+      },
+      "bpc_curve": [
+        {
+          "step": 192,
+          "bits_per_byte": {
+            "text": 3.5384315967445286,
+            "code": 3.24861372557492,
+            "math": 2.746688464415919
+          }
+        },
+        {
+          "step": 384,
+          "bits_per_byte": {
+            "text": 3.4549691042114112,
+            "code": 3.0726307066582477,
+            "math": 2.596328590306813
+          }
+        },
+        {
+          "step": 768,
+          "bits_per_byte": {
+            "text": 3.088530072773887,
+            "code": 2.5744313894362607,
+            "math": 1.8872883719355198
+          }
+        },
+        {
+          "step": 900,
+          "bits_per_byte": {
+            "text": 2.9591074697704096,
+            "code": 2.4442753320216495,
+            "math": 1.827935705869365
+          }
+        }
+      ],
+      "train_seconds": 56.7799692999688,
+      "train_peak_allocated_bytes": 1572923392,
+      "peak_allocated_bytes": 1572923392,
+      "peak_reserved_bytes": 1677721600,
+      "text_batch1_p50_us": 3503.664016723633,
+      "text_batch16_p50_us": 13226.960182189941
+    },
+    {
+      "model": "10+2",
+      "source": "experiments/anet_v2/results/final_research/runs/stage3/selected-shared-depth-s2031/raw_runs.jsonl",
+      "arch": "anet_shared_depth",
+      "seed": 2031,
+      "params": {
+        "unique_trainable": 43970656,
+        "reference_parameters": 75002496,
+        "active_parameters_one_forward": 37501632,
+        "shared_parameter_elements": 31031840,
+        "sharing_ratio": 0.7057397551676281,
+        "storage_bytes_fp32": 175882624,
+        "storage_mb_fp32": 175.882624
+      },
+      "bits_per_byte": {
+        "text": 2.9558418545966942,
+        "code": 2.4597927074714576,
+        "math": 1.841791866497959
+      },
+      "bits_per_byte_mean": 2.41914214285537,
+      "heldout_code_bpc": {
+        "argparse.py": 2.447053436574097,
+        "dataclasses.py": 2.6448411726908203,
+        "functools.py": 2.4773580953234027
+      },
+      "bpc_curve": [
+        {
+          "step": 192,
+          "bits_per_byte": {
+            "text": 3.5662636523232476,
+            "code": 3.3228790502930523,
+            "math": 2.7595555356211356
+          }
+        },
+        {
+          "step": 384,
+          "bits_per_byte": {
+            "text": 3.443253732025962,
+            "code": 3.1186302355521844,
+            "math": 2.597444637323057
+          }
+        },
+        {
+          "step": 768,
+          "bits_per_byte": {
+            "text": 3.054402592260335,
+            "code": 2.581500744899109,
+            "math": 1.892905144730916
+          }
+        },
+        {
+          "step": 900,
+          "bits_per_byte": {
+            "text": 2.9558418545966942,
+            "code": 2.4597927074714576,
+            "math": 1.841791866497959
+          }
+        }
+      ],
+      "train_seconds": 58.3048033999512,
+      "train_peak_allocated_bytes": 1498970112,
+      "peak_allocated_bytes": 1498970112,
+      "peak_reserved_bytes": 1591738368,
+      "text_batch1_p50_us": 8465.487957000732,
+      "text_batch16_p50_us": 15715.136051177979
+    },
+    {
+      "model": "10+2",
+      "source": "experiments/anet_v2/results/final_research/runs/stage3/selected-shared-depth-s2032/raw_runs.jsonl",
+      "arch": "anet_shared_depth",
+      "seed": 2032,
+      "params": {
+        "unique_trainable": 43970656,
+        "reference_parameters": 75002496,
+        "active_parameters_one_forward": 37501632,
+        "shared_parameter_elements": 31031840,
+        "sharing_ratio": 0.7057397551676281,
+        "storage_bytes_fp32": 175882624,
+        "storage_mb_fp32": 175.882624
+      },
+      "bits_per_byte": {
+        "text": 3.0420431106508743,
+        "code": 2.4781075441210674,
+        "math": 1.8693227804550172
+      },
+      "bits_per_byte_mean": 2.4631578117423194,
+      "heldout_code_bpc": {
+        "argparse.py": 2.4388389862252735,
+        "dataclasses.py": 2.6773124000826356,
+        "functools.py": 2.4523758524634083
+      },
+      "bpc_curve": [
+        {
+          "step": 192,
+          "bits_per_byte": {
+            "text": 3.508555699342956,
+            "code": 3.2736875062008357,
+            "math": 2.7696962432544177
+          }
+        },
+        {
+          "step": 384,
+          "bits_per_byte": {
+            "text": 3.442155708791528,
+            "code": 3.134930648011371,
+            "math": 2.6971675735473006
+          }
+        },
+        {
+          "step": 768,
+          "bits_per_byte": {
+            "text": 3.1032033745715255,
+            "code": 2.586967961581315,
+            "math": 1.9187490636673956
+          }
+        },
+        {
+          "step": 900,
+          "bits_per_byte": {
+            "text": 3.0420431106508743,
+            "code": 2.4781075441210674,
+            "math": 1.8693227804550172
+          }
+        }
+      ],
+      "train_seconds": 57.70464199996786,
+      "train_peak_allocated_bytes": 1498970112,
+      "peak_allocated_bytes": 1498970112,
+      "peak_reserved_bytes": 1591738368,
+      "text_batch1_p50_us": 3513.5520696640015,
+      "text_batch16_p50_us": 14484.047889709473
+    },
+    {
+      "model": "10+2",
+      "source": "experiments/anet_v2/results/final_research/runs/stage3/selected-shared-depth-s2033/raw_runs.jsonl",
+      "arch": "anet_shared_depth",
+      "seed": 2033,
+      "params": {
+        "unique_trainable": 43970656,
+        "reference_parameters": 75002496,
+        "active_parameters_one_forward": 37501632,
+        "shared_parameter_elements": 31031840,
+        "sharing_ratio": 0.7057397551676281,
+        "storage_bytes_fp32": 175882624,
+        "storage_mb_fp32": 175.882624
+      },
+      "bits_per_byte": {
+        "text": 2.9671493785247547,
+        "code": 2.4733076373224745,
+        "math": 1.8288644379814218
+      },
+      "bits_per_byte_mean": 2.4231071512762172,
+      "heldout_code_bpc": {
+        "argparse.py": 2.417763518460544,
+        "dataclasses.py": 2.6829788500667333,
+        "functools.py": 2.4334736864619693
+      },
+      "bpc_curve": [
+        {
+          "step": 192,
+          "bits_per_byte": {
+            "text": 3.5321073991122063,
+            "code": 3.2448730341255936,
+            "math": 2.7549631860847366
+          }
+        },
+        {
+          "step": 384,
+          "bits_per_byte": {
+            "text": 3.470772246033893,
+            "code": 3.051580632131918,
+            "math": 2.6058284475873172
+          }
+        },
+        {
+          "step": 768,
+          "bits_per_byte": {
+            "text": 3.112402709367912,
+            "code": 2.5763390553961614,
+            "math": 1.8847780271722008
+          }
+        },
+        {
+          "step": 900,
+          "bits_per_byte": {
+            "text": 2.9671493785247547,
+            "code": 2.4733076373224745,
+            "math": 1.8288644379814218
+          }
+        }
+      ],
+      "train_seconds": 59.65687499998603,
+      "train_peak_allocated_bytes": 1498970112,
+      "peak_allocated_bytes": 1498970112,
+      "peak_reserved_bytes": 1591738368,
+      "text_batch1_p50_us": 4597.071886062622,
+      "text_batch16_p50_us": 13610.22424697876
+    },
+    {
+      "model": "Transformer",
+      "source": "experiments/anet_v2/results/final_research/runs/stage3/transformer12-s2031/raw_runs.jsonl",
+      "arch": "transformer37",
+      "seed": 2031,
+      "params": {
+        "unique_trainable": 37503168,
+        "reference_parameters": 37503168,
+        "active_parameters_one_forward": 37503168,
+        "shared_parameter_elements": 0,
+        "sharing_ratio": 0.0,
+        "storage_bytes_fp32": 150012672,
+        "storage_mb_fp32": 150.012672
+      },
+      "bits_per_byte": {
+        "text": 3.056020742625773,
+        "code": 2.5542283466636952,
+        "math": 1.937991867106266
+      },
+      "bits_per_byte_mean": 2.5160803187985783,
+      "heldout_code_bpc": {
+        "argparse.py": 2.531975597459882,
+        "dataclasses.py": 2.7333203303565456,
+        "functools.py": 2.5496571337950873
+      },
+      "bpc_curve": [
+        {
+          "step": 192,
+          "bits_per_byte": {
+            "text": 3.5732517889792255,
+            "code": 3.3446530341933935,
+            "math": 2.8130115701232783
+          }
+        },
+        {
+          "step": 384,
+          "bits_per_byte": {
+            "text": 3.4829681377458526,
+            "code": 3.11560899052708,
+            "math": 2.757297592596223
+          }
+        },
+        {
+          "step": 768,
+          "bits_per_byte": {
+            "text": 3.2326658431534723,
+            "code": 2.7254919380632465,
+            "math": 1.9756306658076888
+          }
+        },
+        {
+          "step": 900,
+          "bits_per_byte": {
+            "text": 3.056020742625773,
+            "code": 2.5542283466636952,
+            "math": 1.937991867106266
+          }
+        }
+      ],
+      "train_seconds": 59.83449629996903,
+      "train_peak_allocated_bytes": 1416132608,
+      "peak_allocated_bytes": 1416132608,
+      "peak_reserved_bytes": 1501560832,
+      "text_batch1_p50_us": 3718.4159755706787,
+      "text_batch16_p50_us": 14463.167667388916
+    },
+    {
+      "model": "Transformer",
+      "source": "experiments/anet_v2/results/final_research/runs/stage3/transformer12-s2032/raw_runs.jsonl",
+      "arch": "transformer37",
+      "seed": 2032,
+      "params": {
+        "unique_trainable": 37503168,
+        "reference_parameters": 37503168,
+        "active_parameters_one_forward": 37503168,
+        "shared_parameter_elements": 0,
+        "sharing_ratio": 0.0,
+        "storage_bytes_fp32": 150012672,
+        "storage_mb_fp32": 150.012672
+      },
+      "bits_per_byte": {
+        "text": 3.158541578605578,
+        "code": 2.563963673990629,
+        "math": 1.9893997946158137
+      },
+      "bits_per_byte_mean": 2.57063501573734,
+      "heldout_code_bpc": {
+        "argparse.py": 2.5178865035289593,
+        "dataclasses.py": 2.775470921920703,
+        "functools.py": 2.559488375846407
+      },
+      "bpc_curve": [
+        {
+          "step": 192,
+          "bits_per_byte": {
+            "text": 3.545655418425249,
+            "code": 3.327805596516608,
+            "math": 2.8027861352370493
+          }
+        },
+        {
+          "step": 384,
+          "bits_per_byte": {
+            "text": 3.4867340074552655,
+            "code": 3.197325781761747,
+            "math": 2.783042122758769
+          }
+        },
+        {
+          "step": 768,
+          "bits_per_byte": {
+            "text": 3.254226224601442,
+            "code": 2.721737488001851,
+            "math": 2.020557341128146
+          }
+        },
+        {
+          "step": 900,
+          "bits_per_byte": {
+            "text": 3.158541578605578,
+            "code": 2.563963673990629,
+            "math": 1.9893997946158137
+          }
+        }
+      ],
+      "train_seconds": 58.86677369993413,
+      "train_peak_allocated_bytes": 1416132608,
+      "peak_allocated_bytes": 1416132608,
+      "peak_reserved_bytes": 1501560832,
+      "text_batch1_p50_us": 3904.8320055007935,
+      "text_batch16_p50_us": 15085.63232421875
+    },
+    {
+      "model": "Transformer",
+      "source": "experiments/anet_v2/results/final_research/runs/stage3/transformer12-s2033/raw_runs.jsonl",
+      "arch": "transformer37",
+      "seed": 2033,
+      "params": {
+        "unique_trainable": 37503168,
+        "reference_parameters": 37503168,
+        "active_parameters_one_forward": 37503168,
+        "shared_parameter_elements": 0,
+        "sharing_ratio": 0.0,
+        "storage_bytes_fp32": 150012672,
+        "storage_mb_fp32": 150.012672
+      },
+      "bits_per_byte": {
+        "text": 3.050262832267946,
+        "code": 2.52137885203044,
+        "math": 1.8891031242682919
+      },
+      "bits_per_byte_mean": 2.4869149361888927,
+      "heldout_code_bpc": {
+        "argparse.py": 2.486353871454228,
+        "dataclasses.py": 2.761683726335105,
+        "functools.py": 2.482474570587439
+      },
+      "bpc_curve": [
+        {
+          "step": 192,
+          "bits_per_byte": {
+            "text": 3.5720817050140803,
+            "code": 3.3245040627662594,
+            "math": 2.7995579004924984
+          }
+        },
+        {
+          "step": 384,
+          "bits_per_byte": {
+            "text": 3.4766449548111704,
+            "code": 3.156413723257778,
+            "math": 2.7646301159114213
+          }
+        },
+        {
+          "step": 768,
+          "bits_per_byte": {
+            "text": 3.185445151447084,
+            "code": 2.6823064924923172,
+            "math": 1.9758575367215745
+          }
+        },
+        {
+          "step": 900,
+          "bits_per_byte": {
+            "text": 3.050262832267946,
+            "code": 2.52137885203044,
+            "math": 1.8891031242682919
+          }
+        }
+      ],
+      "train_seconds": 58.9281891999417,
+      "train_peak_allocated_bytes": 1416132608,
+      "peak_allocated_bytes": 1416132608,
+      "peak_reserved_bytes": 1501560832,
+      "text_batch1_p50_us": 2962.88001537323,
+      "text_batch16_p50_us": 13094.064235687256
+    }
+  ]
+}

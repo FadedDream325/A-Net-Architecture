@@ -4,6 +4,12 @@
 
 A-Net v2 is a research prototype for organizing multitask model parameters into task workflows. It investigates how parameter ownership, cross-workflow calls, gradient isolation, and result reuse affect accuracy, parameter storage, and actual execution cost.
 
+## Mathematical Foundations & Research
+
+[A-MST research guide](A-MST/README.md) connects the A-Net architecture to parameter sharing, optimizer history and cross-scale prediction. Four rounds document both local gains and failed predictions. At 900 updates on the largest R4 subset, different splits led at widths 512 and 768, with three paired seeds per cell.
+
+[Mathematical foundations](A-MST/A-MST_PROOF_REGISTER.md) · [Experimental validation](A-MST/A-MST_EXPERIMENT_REGISTER.md) · [Scaling analysis](A-MST/round4/SCALING_RESULTS.md) · [Reproducibility](A-MST/reproducibility/REPRODUCTION.md)
+
 ## Core mechanisms
 
 ![A-Net v2 architecture](experiments/anet_v2/figures/workflow-architecture.svg)

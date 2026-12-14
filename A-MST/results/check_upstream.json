@@ -1,0 +1,259 @@
+{
+  "source_commit": "98433df7c86d8c70b2421fd9debefd87615ca590",
+  "archive_sha256": "4699cdb7a2ef2612df0284fd16222f583949f65e11bbc003a215c83f061e146b",
+  "source_sha256": {
+    "experiments/anet_v2/core/accounting.py": "29d5c1aae999d0691e02f2c3a9ba1022b0bd46d1d225e9874421ddf2c921016c",
+    "experiments/anet_v2/core/models.py": "f52917a41c3a465ebded2621c7216682a2071200a2134177b1e61f05a9edc7a1",
+    "experiments/anet_v2/core/parameter_block.py": "36073b192ea224108da650d38da82a5e6ecaad1756bb37b410a700f2b6bd0d6f",
+    "experiments/anet_v2/core/result_cache.py": "ba9ed8c13e6281661353217c747cc383aa8ce6f0c3215a5a41500aefa4f027a4",
+    "experiments/anet_v2/core/workflow.py": "ef59db36b952603153eac8f5afacbe831a4294024cf896d1d732f57c9a07ffb7",
+    "experiments/anet_v2/lang50m/model.py": "196c9957a9347e6d2f53e2f5ee9a2e29e036b2f699bad96699cb80a06bab4007"
+  },
+  "torch_version": "2.9.1+cpu",
+  "v2_workflow_cpu": {
+    "config": {
+      "num_tasks": 3,
+      "in_dim": 6,
+      "hidden_dim": 16,
+      "workflow_out_dim": 8,
+      "out_dims": [
+        2,
+        1,
+        5
+      ],
+      "share_mode": "block",
+      "active_mode": "pair",
+      "cache_enabled": true
+    },
+    "seed": 2026,
+    "task": 0,
+    "input_shape": [
+      7,
+      6
+    ],
+    "execution_checks": {
+      "cache_off": {
+        "output_shape": [
+          7,
+          2
+        ],
+        "calls": [
+          {
+            "block_id": "prel1",
+            "caller": "L1_pre",
+            "executed": true,
+            "cached": false,
+            "params": 112,
+            "flops": 192,
+            "kind": "prel1"
+          },
+          {
+            "block_id": "w0.cross",
+            "caller": "w0",
+            "executed": true,
+            "cached": false,
+            "params": 136,
+            "flops": 256,
+            "kind": "cross"
+          },
+          {
+            "block_id": "w0.own",
+            "caller": "w0",
+            "executed": true,
+            "cached": false,
+            "params": 136,
+            "flops": 256,
+            "kind": "own"
+          },
+          {
+            "block_id": "w0.cross",
+            "caller": "w1",
+            "executed": true,
+            "cached": false,
+            "params": 136,
+            "flops": 256,
+            "kind": "cross"
+          },
+          {
+            "block_id": "w1.own",
+            "caller": "w1",
+            "executed": true,
+            "cached": false,
+            "params": 136,
+            "flops": 256,
+            "kind": "own"
+          }
+        ],
+        "unique": 737,
+        "active_from_selected_elements": 540,
+        "active_cost_summary": 547,
+        "theoretical_flops_one_head": 1248,
+        "theoretical_flops_cost_summary": 1280,
+        "executed_flops_one_head": 1248,
+        "executed_flops_cost_summary": 1280,
+        "extra_head_flops": 32
+      },
+      "cold_cache": {
+        "output_shape": [
+          7,
+          2
+        ],
+        "calls": [
+          {
+            "block_id": "prel1",
+            "caller": "L1_pre",
+            "executed": true,
+            "cached": false,
+            "params": 112,
+            "flops": 192,
+            "kind": "prel1"
+          },
+          {
+            "block_id": "w0.cross",
+            "caller": "w0",
+            "executed": true,
+            "cached": false,
+            "params": 136,
+            "flops": 256,
+            "kind": "cross"
+          },
+          {
+            "block_id": "w0.own",
+            "caller": "w0",
+            "executed": true,
+            "cached": false,
+            "params": 136,
+            "flops": 256,
+            "kind": "own"
+          },
+          {
+            "block_id": "w0.cross",
+            "caller": "w1",
+            "executed": false,
+            "cached": true,
+            "params": 136,
+            "flops": 256,
+            "kind": "cross"
+          },
+          {
+            "block_id": "w1.own",
+            "caller": "w1",
+            "executed": true,
+            "cached": false,
+            "params": 136,
+            "flops": 256,
+            "kind": "own"
+          }
+        ],
+        "unique": 737,
+        "active_from_selected_elements": 540,
+        "active_cost_summary": 547,
+        "theoretical_flops_one_head": 1248,
+        "theoretical_flops_cost_summary": 1280,
+        "executed_flops_one_head": 992,
+        "executed_flops_cost_summary": 1024,
+        "extra_head_flops": 32
+      }
+    },
+    "gradient_presence_by_isolation": {
+      "none": {
+        "prel1": true,
+        "primary_own": true,
+        "auxiliary_own": true,
+        "unselected_own": false,
+        "shared_cross": true,
+        "gates": true
+      },
+      "detach_aux": {
+        "prel1": true,
+        "primary_own": true,
+        "auxiliary_own": false,
+        "unselected_own": false,
+        "shared_cross": true,
+        "gates": true
+      },
+      "detach_shared": {
+        "prel1": true,
+        "primary_own": true,
+        "auxiliary_own": true,
+        "unselected_own": false,
+        "shared_cross": false,
+        "gates": true
+      },
+      "detach_both": {
+        "prel1": true,
+        "primary_own": true,
+        "auxiliary_own": false,
+        "unselected_own": false,
+        "shared_cross": false,
+        "gates": true
+      }
+    },
+    "single_active_workflow_gate_gradient_present": false
+  },
+  "language_meta": {
+    "shared_depth_8_4": {
+      "parameter_numel": 50177024,
+      "active_upstream": 37501632,
+      "active_task_rows_and_slots": 37501632,
+      "active_upstream_minus_task_rows_and_slots": 0,
+      "reference_upstream": 75002496
+    },
+    "shared_depth_10_2": {
+      "parameter_numel": 43970656,
+      "active_upstream": 37501632,
+      "active_task_rows_and_slots": 37501632,
+      "active_upstream_minus_task_rows_and_slots": 0,
+      "reference_upstream": 75002496
+    },
+    "shared_depth_10_2_task_embedding": {
+      "parameter_numel": 43972192,
+      "active_upstream": 37502144,
+      "active_task_rows_and_slots": 37502144,
+      "active_upstream_minus_task_rows_and_slots": 0,
+      "reference_upstream": 75004032
+    },
+    "transformer12": {
+      "parameter_numel": 37503168,
+      "active_upstream": 37503168,
+      "active_task_rows_and_slots": 37502144,
+      "active_upstream_minus_task_rows_and_slots": 1024,
+      "reference_upstream": 37503168
+    },
+    "transformer16": {
+      "parameter_numel": 49915904,
+      "active_upstream": 49915904,
+      "active_task_rows_and_slots": 49914880,
+      "active_upstream_minus_task_rows_and_slots": 1024,
+      "reference_upstream": 49915904
+    },
+    "sparse": {
+      "parameter_numel": 50177033,
+      "active_upstream": 37501632,
+      "active_task_rows_and_slots": 37501634,
+      "active_upstream_minus_task_rows_and_slots": -2,
+      "reference_upstream": 56383401
+    },
+    "no_terminal": {
+      "parameter_numel": 50177024,
+      "active_upstream": 25088896,
+      "active_task_rows_and_slots": 25088896,
+      "active_upstream_minus_task_rows_and_slots": 0,
+      "reference_upstream": 50177024
+    },
+    "l1_workflow_10_2": {
+      "parameter_numel": 50177024,
+      "active_upstream": 37501632,
+      "active_task_rows_and_slots": 37501632,
+      "active_upstream_minus_task_rows_and_slots": 0,
+      "reference_upstream": 50177024
+    },
+    "isolated_2_10": {
+      "parameter_numel": 99827968,
+      "active_upstream": 37501632,
+      "active_task_rows_and_slots": 37501632,
+      "active_upstream_minus_task_rows_and_slots": 0,
+      "reference_upstream": 99827968
+    }
+  }
+}
